@@ -1,0 +1,7 @@
+[
+  { "id": "placeholder-quote-1", "text": "Placeholder quote 1. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
+  { "id": "placeholder-quote-2", "text": "Placeholder quote 2. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
+  { "id": "placeholder-quote-3", "text": "Placeholder quote 3. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
+  { "id": "placeholder-quote-4", "text": "Placeholder quote 4. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
+  { "id": "placeholder-quote-5", "text": "Placeholder quote 5. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false }
+]
