@@ -10,9 +10,12 @@ import { colors, radius, spacing } from '@/theme';
 
 import { DateSwitcher } from './date-switcher';
 import { greeting } from './greeting';
+import { InboxButton } from './inbox-button';
 import { MIC_BUTTON_SPACE, MicButton } from './mic-button';
+import { TodayCard } from './today-card';
 
-export function Home() {
+/** `saved` changes each time a capture is saved, and brings up the message. */
+export function Home({ saved }: { saved?: string }) {
   const insets = useSafeAreaInsets();
   const [dayOffset, setDayOffset] = useState(0);
   const { now, picks, failed, refresh } = usePicks(dayOffset);
@@ -30,18 +33,18 @@ export function Home() {
           },
         ]}>
         <View style={styles.header}>
-          <AppText>
-            {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}
-          </AppText>
-          <AppText variant="title" accessibilityRole="header">
-            {greeting(now)}
-          </AppText>
+          <View style={styles.greeting}>
+            <AppText>
+              {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}
+            </AppText>
+            <AppText variant="title" accessibilityRole="header">
+              {greeting(now)}
+            </AppText>
+          </View>
+          <InboxButton />
         </View>
 
-        <Card label="Today">
-          <AppText variant="heading">Nothing waiting on you</AppText>
-          <AppText>Promises and people to contact will show here.</AppText>
-        </Card>
+        <TodayCard />
 
         {picks && (
           <>
@@ -84,7 +87,7 @@ export function Home() {
         {__DEV__ && <DateSwitcher now={now} offset={dayOffset} onChange={setDayOffset} />}
       </ScrollView>
 
-      <MicButton bottom={insets.bottom} />
+      <MicButton bottom={insets.bottom} saved={saved} />
     </View>
   );
 }
@@ -92,7 +95,14 @@ export function Home() {
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.noir },
   content: { gap: spacing.md, width: '100%', maxWidth: 640, alignSelf: 'center' },
-  header: { paddingHorizontal: spacing.xs, paddingBottom: spacing.xs },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.md,
+    paddingHorizontal: spacing.xs,
+    paddingBottom: spacing.xs,
+  },
+  greeting: { flex: 1 },
   inset: {
     backgroundColor: colors.noir,
     borderRadius: radius.md,

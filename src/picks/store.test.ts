@@ -1,18 +1,8 @@
-import { DatabaseSync } from 'node:sqlite';
+import { migrate, type Database } from '@/db/migrate';
+import { openTestDatabase } from '@/db/test-database';
 
 import { addDays } from './dates';
-import { getPicks, migrate, type PicksDatabase } from './store';
-
-/** Runs the real SQL against an in-memory SQLite database. */
-function openDatabase(): PicksDatabase {
-  const db = new DatabaseSync(':memory:');
-  return {
-    execAsync: async (sql: string) => db.exec(sql),
-    getAllAsync: async (sql: string, ...params: string[]) => db.prepare(sql).all(...params),
-    getFirstAsync: async (sql: string, ...params: string[]) => db.prepare(sql).get(...params) ?? null,
-    runAsync: async (sql: string, ...params: (string | number)[]) => db.prepare(sql).run(...params),
-  } as unknown as PicksDatabase;
-}
+import { getPicks } from './store';
 
 const ids = {
   quotes: ['q1', 'q2', 'q3', 'q4', 'q5'],
@@ -21,9 +11,9 @@ const ids = {
 };
 const monday = new Date(2027, 0, 4, 12);
 
-let db: PicksDatabase;
+let db: Database;
 beforeEach(async () => {
-  db = openDatabase();
+  db = openTestDatabase();
   await migrate(db);
 });
 

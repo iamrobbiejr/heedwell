@@ -10,8 +10,10 @@ import { StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { PressScale } from '@/components/press-scale';
-import { migrate } from '@/picks/store';
-import { colors, radius, spacing } from '@/theme';
+import { DATABASE_NAME, migrate } from '@/db/migrate';
+import { ReminderListener } from '@/promises/reminder-listener';
+import { StartUp } from '@/start-up';
+import { colors, radius, spacing, type } from '@/theme';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -29,8 +31,31 @@ export default function RootLayout() {
   return (
     <View style={styles.root}>
       <StatusBar style="light" />
-      <SQLiteProvider databaseName="heedwell.db" onInit={migrate}>
-        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.noir } }} />
+      <SQLiteProvider databaseName={DATABASE_NAME} onInit={migrate}>
+        <StartUp />
+        <Stack
+          screenOptions={{
+            contentStyle: { backgroundColor: colors.noir },
+            headerStyle: { backgroundColor: colors.noir },
+            headerShadowVisible: false,
+            headerTintColor: colors.white,
+            headerTitleStyle: { fontFamily: type.heading.fontFamily },
+            headerBackButtonDisplayMode: 'minimal',
+          }}>
+          <Stack.Screen name="index" options={{ headerShown: false }} />
+          {/* Swiping it away would skip saving, so it closes with its own buttons. */}
+          <Stack.Screen
+            name="record"
+            options={{ headerShown: false, presentation: 'fullScreenModal', gestureEnabled: false }}
+          />
+          <Stack.Screen name="type" options={{ title: 'Type it' }} />
+          <Stack.Screen name="inbox" options={{ title: 'Inbox' }} />
+          <Stack.Screen name="hints" options={{ title: 'Hints' }} />
+          <Stack.Screen name="promises/index" options={{ title: 'Promises' }} />
+          <Stack.Screen name="promises/[id]" options={{ title: 'Promise' }} />
+          <Stack.Screen name="promises/form" options={{ title: 'New promise' }} />
+        </Stack>
+        <ReminderListener />
       </SQLiteProvider>
     </View>
   );
