@@ -1,0 +1,104 @@
+import { useState } from 'react';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import { AppText } from '@/components/app-text';
+import { Card } from '@/components/card';
+import { PressScale } from '@/components/press-scale';
+import { usePicks } from '@/picks/use-picks';
+import { colors, radius, spacing } from '@/theme';
+
+import { DateSwitcher } from './date-switcher';
+import { greeting } from './greeting';
+import { MIC_BUTTON_SPACE, MicButton } from './mic-button';
+
+export function Home() {
+  const insets = useSafeAreaInsets();
+  const [dayOffset, setDayOffset] = useState(0);
+  const { now, picks, failed, refresh } = usePicks(dayOffset);
+
+  return (
+    <View style={styles.screen}>
+      <ScrollView
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: insets.top + spacing.lg,
+            paddingBottom: insets.bottom + MIC_BUTTON_SPACE + spacing.md,
+            paddingLeft: insets.left + spacing.md,
+            paddingRight: insets.right + spacing.md,
+          },
+        ]}>
+        <View style={styles.header}>
+          <AppText>
+            {now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}
+          </AppText>
+          <AppText variant="title" accessibilityRole="header">
+            {greeting(now)}
+          </AppText>
+        </View>
+
+        <Card label="Today">
+          <AppText variant="heading">Nothing waiting on you</AppText>
+          <AppText>Promises and people to contact will show here.</AppText>
+        </Card>
+
+        {picks && (
+          <>
+            <Card key={picks.quote.id} label="Quote of the day">
+              <AppText variant="heading" selectable>
+                {picks.quote.text}
+              </AppText>
+              <AppText>{picks.quote.author}</AppText>
+            </Card>
+
+            <Card key={picks.scripture.id} label="Scripture of the week">
+              <AppText variant="heading" selectable>
+                {picks.scripture.text}
+              </AppText>
+              <AppText>
+                {picks.scripture.reference}, {picks.scripture.translation}
+              </AppText>
+            </Card>
+
+            <Card key={picks.lesson.id} label="Life lesson of the week">
+              <AppText variant="heading">{picks.lesson.title}</AppText>
+              <AppText selectable>{picks.lesson.body}</AppText>
+              <View style={styles.inset}>
+                <AppText variant="label">This week</AppText>
+                <AppText variant="strong">{picks.lesson.action}</AppText>
+              </View>
+            </Card>
+          </>
+        )}
+
+        {failed && (
+          <Card label="Quote, scripture and lesson">
+            <AppText variant="heading">These didn’t load</AppText>
+            <PressScale onPress={refresh} style={styles.inset}>
+              <AppText variant="strong">Try again</AppText>
+            </PressScale>
+          </Card>
+        )}
+
+        {__DEV__ && <DateSwitcher now={now} offset={dayOffset} onChange={setDayOffset} />}
+      </ScrollView>
+
+      <MicButton bottom={insets.bottom} />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.noir },
+  content: { gap: spacing.md, width: '100%', maxWidth: 640, alignSelf: 'center' },
+  header: { paddingHorizontal: spacing.xs, paddingBottom: spacing.xs },
+  inset: {
+    backgroundColor: colors.noir,
+    borderRadius: radius.md,
+    borderCurve: 'continuous',
+    paddingHorizontal: spacing.md,
+    paddingVertical: 12,
+    marginTop: spacing.xs,
+  },
+});
