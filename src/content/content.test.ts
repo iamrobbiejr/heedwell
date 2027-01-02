@@ -31,8 +31,9 @@ it('ships only quotes checked against their source', () => {
   expect(quotes.filter((quote) => !quote.verified)).toEqual([]);
 });
 
-it('has a quote and a word for every day of a year and a lesson for every week', () => {
+it('has a quote and a word for every day of a year and a scripture and lesson for every week', () => {
   expect(quotes.length).toBeGreaterThanOrEqual(365);
   expect(words.length).toBeGreaterThanOrEqual(365);
+  expect(scriptures.length).toBeGreaterThanOrEqual(52);
   expect(lessons.length).toBeGreaterThanOrEqual(52);
 });
