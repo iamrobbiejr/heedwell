@@ -13,7 +13,9 @@
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSSpeechRecognitionUsageDescription": "Heedwell turns your recordings into text on this phone.",
-        "NSMicrophoneUsageDescription": "Heedwell uses the microphone only while you record something to remember."
+        "NSMicrophoneUsageDescription": "Heedwell uses the microphone only while you record something to remember.",
+        "NSContactsUsageDescription": "Heedwell reads only the person you pick, to fill in their name and number.",
+        "NSFaceIDUsageDescription": "Heedwell uses Face ID only to open the app when you turn on the lock."
       }
     },
     "android": {
@@ -26,7 +28,11 @@
       "package": "com.heedwell.app",
       "permissions": [
         "android.permission.RECORD_AUDIO",
-        "android.permission.MODIFY_AUDIO_SETTINGS"
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.READ_CONTACTS"
+      ],
+      "blockedPermissions": [
+        "android.permission.WRITE_CONTACTS"
       ]
     },
     "web": {
@@ -66,7 +72,56 @@
           "enableRemoteNotifications": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      [
+        "expo-sharing",
+        {
+          "ios": {
+            "enabled": true,
+            "activationRule": {
+              "supportsText": true,
+              "supportsWebUrlWithMaxCount": 1,
+              "supportsImageWithMaxCount": 5
+            }
+          },
+          "android": {
+            "enabled": true,
+            "singleShareMimeTypes": [
+              "image/*",
+              "text/plain"
+            ],
+            "multipleShareMimeTypes": [
+              "image/*"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "widgets": [
+            {
+              "name": "RecordWidget",
+              "displayName": "Record",
+              "description": "Opens Heedwell straight into recording.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall"
+                ],
+                "initialLayout": "./src/widgets/record-widget.ios.tsx"
+              },
+              "android": {
+                "minWidth": 110,
+                "minHeight": 80,
+                "targetCellWidth": 2,
+                "targetCellHeight": 1,
+                "initialLayout": "./src/widgets/record-widget.android.tsx"
+              }
+            }
+          ]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 
 import { transcribePending } from '@/captures';
-import { deleteAudio, recordingOptions, toMediaUri } from '@/captures/media';
+import { deleteMedia, recordingOptions, toMediaUri } from '@/captures/media';
 import { deleteCapture, finishVoiceCapture, setCaptureMedia, startVoiceCapture } from '@/captures/store';
 import { haptics } from '@/components/haptics';
 import { dataChanged } from '@/db/use-live';
@@ -45,7 +45,7 @@ export function useRecording() {
       transcribePending(db);
     } else {
       await deleteCapture(db, recording.id);
-      deleteAudio(recording.mediaUri);
+      deleteMedia(recording.mediaUri);
     }
     dataChanged();
     setStatus(keep ? 'saved' : 'discarded');

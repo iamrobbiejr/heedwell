@@ -4,12 +4,15 @@ import { Platform } from 'react-native';
 
 import type { Database } from '@/db/migrate';
 import { dataChanged } from '@/db/use-live';
+import { loadFacts } from '@/nudges/facts';
+import { planNudges, type NudgeKind } from '@/nudges/plan-nudges';
 
 import { planReminders } from './plan-reminders';
-import { readReminderData } from './reminder-data';
+import { readNudge, readReminderData } from './reminder-data';
 import { completePromise, openPromises, snoozePromise } from './store';
 
 const CHANNEL = 'promises';
+const NUDGES = 'nudges';
 const DONE = 'done';
 const SNOOZE = 'snooze';
 
@@ -28,6 +31,10 @@ async function prepare() {
       name: 'Promise reminders',
       importance: AndroidImportance.HIGH,
     });
+    await Notifications.setNotificationChannelAsync(NUDGES, {
+      name: 'Suggestions and check-in',
+      importance: AndroidImportance.DEFAULT,
+    });
   }
   const quietly = { opensAppToForeground: false };
   await Notifications.setNotificationCategoryAsync('promise', [
@@ -38,17 +45,16 @@ async function prepare() {
 
 let queue: Promise<unknown> = Promise.resolve();
 
-/** Brings the phone's schedule in line with the saved promises. Runs one at a time. */
+/** Brings the phone's schedule in line with what is saved. Runs one at a time. */
 export function syncReminders(db: Database): Promise<void> {
   const result = queue.then(async () => {
     await prepare();
     const scheduled = await Notifications.getAllScheduledNotificationsAsync();
-    const plan = planReminders(
-      await openPromises(db),
-      scheduled.map((request) => request.identifier),
-      Date.now()
-    );
-    for (const identifier of plan.cancel) {
+    const identifiers = scheduled.map((request) => request.identifier);
+    const now = Date.now();
+    const plan = planReminders(await openPromises(db), identifiers, now);
+    const nudges = planNudges(await loadFacts(db, new Date(now)), identifiers, now);
+    for (const identifier of [...plan.cancel, ...nudges.cancel]) {
       await Notifications.cancelScheduledNotificationAsync(identifier);
     }
     for (const { identifier, title, body, category, data } of plan.schedule) {
@@ -60,6 +66,17 @@ export function syncReminders(db: Database): Promise<void> {
           date: data.remindAt,
           channelId: CHANNEL,
         },
+      });
+    }
+    for (const { identifier, title, body, kind, when } of nudges.schedule) {
+      const { DATE, DAILY } = Notifications.SchedulableTriggerInputTypes;
+      await Notifications.scheduleNotificationAsync({
+        identifier,
+        content: { title, body, data: { nudge: kind }, sound: true },
+        trigger:
+          'at' in when
+            ? { type: DATE, date: when.at, channelId: NUDGES }
+            : { type: DAILY, ...when, channelId: NUDGES },
       });
     }
   });
@@ -77,6 +94,12 @@ export async function clearDelivered(promiseId: number) {
   }
 }
 
+/** Part of deleting everything. */
+export async function clearReminders() {
+  await Notifications.cancelAllScheduledNotificationsAsync();
+  await Notifications.dismissAllNotificationsAsync();
+}
+
 export async function remindersAllowed() {
   return (await Notifications.getPermissionsAsync()).granted;
 }
@@ -89,22 +112,26 @@ export async function askForReminders() {
   return (await Notifications.requestPermissionsAsync()).granted;
 }
 
+export type Tapped = { promiseId: number } | { nudge: NudgeKind };
+
 /**
- * Carries out Done or Snooze. Returns the promise to open if the reminder itself
- * was tapped. Safe to call twice for the same tap.
+ * Carries out Done or Snooze. Returns what to open if the notification itself was
+ * tapped. Safe to call twice for the same tap.
  */
 export async function handleResponse(
   db: Database,
   response: Notifications.NotificationResponse
-): Promise<number | null> {
+): Promise<Tapped | null> {
   const { identifier, content } = response.notification.request;
+  const nudge = readNudge(content);
+  if (nudge) return { nudge };
   const data = readReminderData(content);
   if (!data) return null;
   const { promiseId, remindAt } = data;
 
   if (response.actionIdentifier === DONE) await completePromise(db, promiseId);
   else if (response.actionIdentifier === SNOOZE) await snoozePromise(db, promiseId, remindAt);
-  else return promiseId;
+  else return { promiseId };
 
   await syncReminders(db);
   await Notifications.dismissNotificationAsync(identifier);

@@ -1,7 +1,7 @@
 import type { Database } from '@/db/migrate';
 
 export type Transcript =
-  /** Typed, so there is nothing to transcribe. */
+  /** Typed or a picture, so there is nothing to transcribe. */
   | 'none'
   | 'pending'
   | 'done'
@@ -11,7 +11,7 @@ export type Transcript =
 
 export type Capture = {
   id: number;
-  type: 'voice' | 'text';
+  type: 'voice' | 'text' | 'image';
   text: string;
   /** Path inside the app's document folder. The folder itself can move on iOS. */
   mediaUri: string | null;
@@ -49,6 +49,22 @@ export async function addTextCapture(db: Database, text: string, now = Date.now(
   return result.lastInsertRowId;
 }
 
+export async function addPictureCapture(
+  db: Database,
+  mediaUri: string,
+  note: string,
+  now = Date.now()
+) {
+  const result = await db.runAsync(
+    `INSERT INTO Capture (type, text, mediaUri, createdAt, status, transcript)
+      VALUES ('image', ?, ?, ?, 'inbox', 'none')`,
+    note.trim(),
+    mediaUri,
+    now
+  );
+  return result.lastInsertRowId;
+}
+
 /** Recordings that were still running when the phone closed the app. Run once, on opening. */
 export async function recoverRecordings(db: Database, hasAudio: (mediaUri: string) => boolean) {
   const rows = await db.getAllAsync<Capture>(`SELECT * FROM Capture WHERE status = 'recording'`);
@@ -79,7 +95,7 @@ export async function setCaptureText(db: Database, id: number, text: string) {
   await db.runAsync('UPDATE Capture SET text = ? WHERE id = ?', text, id);
 }
 
-/** Removes the row only. The caller removes the recording. */
+/** Removes the row only. The caller removes the recording or picture. */
 export async function deleteCapture(db: Database, id: number) {
   await db.runAsync('DELETE FROM Capture WHERE id = ?', id);
 }

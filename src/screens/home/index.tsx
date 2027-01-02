@@ -12,8 +12,11 @@ import { colors, radius, spacing } from '@/theme';
 
 import { DateSwitcher } from './date-switcher';
 import { greeting } from './greeting';
+import { HintCard } from './hint-card';
 import { InboxButton } from './inbox-button';
 import { MIC_BUTTON_SPACE, MicButton } from './mic-button';
+import { PeopleCard } from './people-card';
+import { Places } from './places';
 import { TodayCard } from './today-card';
 
 const capitalise = (word: string) => word.charAt(0).toUpperCase() + word.slice(1);
@@ -50,6 +53,9 @@ export function Home({ saved }: { saved?: string }) {
         </View>
 
         <TodayCard />
+        <PeopleCard />
+        <HintCard />
+        <Places />
 
         {picks && (
           <>

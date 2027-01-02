@@ -14,8 +14,13 @@ export function ReminderListener() {
     if (!response) return;
     Notifications.clearLastNotificationResponse();
     handleResponse(db, response).then(
-      (promiseId) => {
-        if (promiseId) router.push({ pathname: '/promises/[id]', params: { id: promiseId } });
+      (tapped) => {
+        if (!tapped) return;
+        if ('promiseId' in tapped) {
+          router.push({ pathname: '/promises/[id]', params: { id: tapped.promiseId } });
+        } else if (tapped.nudge === 'checkin') router.push('/record');
+        else if (tapped.nudge === 'hint') router.push('/hints');
+        else router.dismissTo('/');
       },
       (error) => console.error('Could not answer the reminder', error)
     );

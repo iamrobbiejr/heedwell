@@ -6,7 +6,9 @@ import { transcribePending } from '@/captures';
 import { hasAudio } from '@/captures/media';
 import { recoverRecordings } from '@/captures/store';
 import { dataChanged } from '@/db/use-live';
-import { syncReminders } from '@/promises/reminders';
+import { catchUp as catchUpNudges } from '@/nudges/catch-up';
+// Importing the widget registers its latest layout with the phone.
+import '@/widgets/record-widget';
 
 /** Picks up what was left unfinished, on opening and each time the app returns. */
 export function StartUp() {
@@ -15,7 +17,7 @@ export function StartUp() {
   useEffect(() => {
     const catchUp = () => {
       transcribePending(db);
-      void syncReminders(db);
+      void catchUpNudges(db);
     };
 
     recoverRecordings(db, hasAudio)

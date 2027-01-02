@@ -8,4 +8,6 @@ export const recordingOptions = (): RecordingOptions => ({
 export const toMediaUri = (fileUri: string) => fileUri;
 export const toFileUri = (mediaUri: string) => mediaUri;
 export const hasAudio = (_mediaUri: string) => true;
-export const deleteAudio = (_mediaUri: string | null) => {};
+export const deleteMedia = (_mediaUri: string | null) => {};
+export const savePicture = async (uri: string, _mimeType: string | null) => uri;
+export const deleteAllMedia = (_mediaUris: readonly (string | null)[]) => {};

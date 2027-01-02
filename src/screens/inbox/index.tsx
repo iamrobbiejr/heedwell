@@ -20,7 +20,7 @@ export function Inbox() {
       {captures?.length === 0 && (
         <Card label="Inbox">
           <AppText variant="heading">All sorted</AppText>
-          <AppText>Anything you record or type lands here until you sort it.</AppText>
+          <AppText>Anything you record, type or share lands here until you sort it.</AppText>
         </Card>
       )}
       {captures?.map((capture) => (

@@ -6,9 +6,9 @@ import { StyleSheet, View } from 'react-native';
 import { getCapture } from '@/captures/store';
 import { AppText } from '@/components/app-text';
 import { Button } from '@/components/button';
+import { CaptureMedia } from '@/components/capture-media';
 import { Card } from '@/components/card';
 import { haptics } from '@/components/haptics';
-import { PlayButton } from '@/components/play-button';
 import { Screen } from '@/components/screen';
 import type { Database } from '@/db/migrate';
 import { dataChanged, useLive } from '@/db/use-live';
@@ -27,7 +27,7 @@ export function PromiseDetailsScreen({ id }: { id: number }) {
     async (database: Database) => {
       const promise = await getPromise(database, id);
       const capture = promise?.captureId ? await getCapture(database, promise.captureId) : null;
-      return { promise, mediaUri: capture?.mediaUri };
+      return { promise, capture };
     },
     [id]
   );
@@ -43,7 +43,7 @@ export function PromiseDetailsScreen({ id }: { id: number }) {
   }
   if (!data) return <Screen />;
 
-  const { promise, mediaUri } = data;
+  const { promise, capture } = data;
   if (!promise || promise.status !== 'open') {
     return (
       <Screen>
@@ -84,7 +84,7 @@ export function PromiseDetailsScreen({ id }: { id: number }) {
           {promise.title}
         </AppText>
         {promise.note !== '' && <AppText selectable>{promise.note}</AppText>}
-        {mediaUri && <PlayButton mediaUri={mediaUri} />}
+        {capture && <CaptureMedia {...capture} />}
       </Card>
 
       {mustChoose(promise) ? (

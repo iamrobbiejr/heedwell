@@ -60,6 +60,26 @@ const migrations = [
       wordRound INTEGER NOT NULL
     );
   `,
+  `
+    CREATE TABLE IF NOT EXISTS Person (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL,
+      phone TEXT NOT NULL DEFAULT '',
+      rhythmDays INTEGER NOT NULL,
+      lastContactedAt INTEGER,
+      snoozedUntil INTEGER,
+      createdAt INTEGER NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS PersonSuggestion (
+      date TEXT NOT NULL,
+      personId INTEGER NOT NULL,
+      PRIMARY KEY (date, personId)
+    );
+    CREATE TABLE IF NOT EXISTS Setting (
+      key TEXT PRIMARY KEY NOT NULL,
+      value TEXT NOT NULL
+    );
+  `,
 ];
 
 export async function migrate(db: Database) {

@@ -6,10 +6,15 @@ import { AppText } from '@/components/app-text';
 import { Button } from '@/components/button';
 import { colors, spacing } from '@/theme';
 
-export type DateTimeFieldProps = { label: string; value: Date; onChange: (value: Date) => void };
+export type DateTimeFieldProps = {
+  label: string;
+  value: Date;
+  onChange: (value: Date) => void;
+  mode?: 'datetime' | 'date' | 'time';
+};
 
 /** Android shows one dialog for the date and one for the time. */
-export function DateTimeField({ label, value, onChange }: DateTimeFieldProps) {
+export function DateTimeField({ label, value, onChange, mode = 'datetime' }: DateTimeFieldProps) {
   const [open, setOpen] = useState<'date' | 'time' | null>(null);
 
   const pick = (picked: Date) => {
@@ -25,24 +30,28 @@ export function DateTimeField({ label, value, onChange }: DateTimeFieldProps) {
     <View style={styles.field}>
       <AppText variant="label">{label}</AppText>
       <View style={styles.row}>
-        <Button
-          variant="inset"
-          style={styles.button}
-          title={value.toLocaleDateString(undefined, {
-            weekday: 'short',
-            day: 'numeric',
-            month: 'short',
-          })}
-          detail="Change date"
-          onPress={() => setOpen('date')}
-        />
-        <Button
-          variant="inset"
-          style={styles.button}
-          title={value.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}
-          detail="Change time"
-          onPress={() => setOpen('time')}
-        />
+        {mode !== 'time' && (
+          <Button
+            variant="inset"
+            style={styles.button}
+            title={value.toLocaleDateString(undefined, {
+              weekday: 'short',
+              day: 'numeric',
+              month: 'short',
+            })}
+            detail="Change date"
+            onPress={() => setOpen('date')}
+          />
+        )}
+        {mode !== 'date' && (
+          <Button
+            variant="inset"
+            style={styles.button}
+            title={value.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}
+            detail="Change time"
+            onPress={() => setOpen('time')}
+          />
+        )}
       </View>
       {open && (
         <DateTimePicker

@@ -4,17 +4,19 @@ import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { transcribePending } from '@/captures';
-import { deleteAudio } from '@/captures/media';
+import { deleteMedia } from '@/captures/media';
 import { deleteCapture, setCaptureText, setTranscript, type Capture } from '@/captures/store';
 import { AppText } from '@/components/app-text';
 import { Button } from '@/components/button';
+import { CaptureMedia } from '@/components/capture-media';
 import { Card } from '@/components/card';
 import { confirm } from '@/components/confirm';
 import { haptics } from '@/components/haptics';
-import { PlayButton } from '@/components/play-button';
 import { TextField } from '@/components/text-field';
 import { dataChanged } from '@/db/use-live';
 import { addHint } from '@/hints/store';
+import { catchUp } from '@/nudges/catch-up';
+import { askForReminders } from '@/promises/reminders';
 import { whenText } from '@/promises/wording';
 import { spacing } from '@/theme';
 
@@ -42,21 +44,26 @@ export function CaptureCard({ capture, now }: { capture: Capture; now: number })
     await addHint(db, capture.id, text);
     haptics.saved();
     dataChanged();
+    // The hint is saved already, so a refusal here only means no nudge.
+    await askForReminders().catch((error) => console.warn('Could not ask about reminders', error));
+    void catchUp(db);
   };
 
   const remove = async () => {
-    const message = capture.mediaUri
-      ? 'This removes the text and the recording from your phone.'
-      : 'This removes it from your phone.';
+    const message = {
+      voice: 'This removes the text and the recording from your phone.',
+      image: 'This removes the picture and your note from Heedwell.',
+      text: 'This removes it from your phone.',
+    }[capture.type];
     if (!(await confirm('Delete this?', message, 'Delete'))) return;
     await deleteCapture(db, capture.id);
-    deleteAudio(capture.mediaUri);
+    deleteMedia(capture.mediaUri);
     dataChanged();
   };
 
   return (
     <Card label={whenText(capture.createdAt, now)}>
-      {capture.mediaUri && <PlayButton mediaUri={capture.mediaUri} />}
+      <CaptureMedia {...capture} />
       {note && <AppText accessibilityLiveRegion="polite">{note}</AppText>}
       {capture.transcript === 'failed' && text === '' && (
         <Button
@@ -69,7 +76,12 @@ export function CaptureCard({ capture, now }: { capture: Capture; now: number })
           }}
         />
       )}
-      <TextField label="Text" value={text} onChangeText={change} multiline />
+      <TextField
+        label={capture.type === 'image' ? 'Note' : 'Text'}
+        value={text}
+        onChangeText={change}
+        multiline
+      />
       <View style={styles.row}>
         <Button
           variant="inset"

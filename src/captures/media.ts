@@ -1,5 +1,5 @@
 import { IOSOutputFormat, AudioQuality, type RecordingOptions } from 'expo-audio';
-import { File, Paths } from 'expo-file-system';
+import { Directory, File, Paths } from 'expo-file-system';
 
 /**
  * One 16 kHz mono file serves for playback and for transcription. Speech
@@ -42,8 +42,42 @@ export function hasAudio(mediaUri: string) {
   return file.exists && (file.size ?? 0) > 0;
 }
 
-export function deleteAudio(mediaUri: string | null) {
+const PICTURES = 'Pictures';
+const extensions: Record<string, string> = {
+  'image/png': 'png',
+  'image/gif': 'gif',
+  'image/webp': 'webp',
+  'image/heic': 'heic',
+  'image/heif': 'heif',
+};
+
+/** Keeps a copy, because the app that shared the picture can take its own away. */
+export async function savePicture(uri: string, mimeType: string | null, now = Date.now()) {
+  const folder = new Directory(Paths.document, PICTURES);
+  folder.create({ intermediates: true, idempotent: true });
+  const name = `picture-${now}-${Math.random().toString(36).slice(2, 8)}`;
+  const copy = new File(folder, `${name}.${extensions[mimeType ?? ''] ?? 'jpg'}`);
+  // Android gives "file:/path". The file library expects three slashes.
+  await new File(uri.replace(/^file:\/(?!\/)/, 'file:///')).copy(copy);
+  return toMediaUri(copy.uri);
+}
+
+export function deleteMedia(mediaUri: string | null) {
   if (!mediaUri) return;
   const file = new File(toFileUri(mediaUri));
   if (file.exists) file.delete();
+}
+
+/** Every recording and picture, including any the database has lost track of. */
+export function deleteAllMedia(mediaUris: readonly (string | null)[]) {
+  mediaUris.forEach(deleteMedia);
+  const folders = new Set(mediaUris.map((uri) => uri?.split('/').slice(0, -1).join('/')));
+  for (const name of [...folders, PICTURES, 'Audio']) {
+    if (!name) continue;
+    const folder = new Directory(Paths.document, name);
+    if (!folder.exists) continue;
+    for (const item of folder.list()) {
+      if (item instanceof File && /^(capture|picture)-/.test(item.name)) item.delete();
+    }
+  }
 }

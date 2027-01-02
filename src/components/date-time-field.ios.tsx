@@ -6,15 +6,15 @@ import { colors, spacing } from '@/theme';
 
 import type { DateTimeFieldProps } from './date-time-field';
 
-export function DateTimeField({ label, value, onChange }: DateTimeFieldProps) {
+export function DateTimeField({ label, value, onChange, mode = 'datetime' }: DateTimeFieldProps) {
   return (
     <View style={styles.field}>
       <AppText variant="label">{label}</AppText>
       <DateTimePicker
-        mode="datetime"
+        mode={mode}
         display="compact"
         value={value}
-        minimumDate={new Date()}
+        minimumDate={mode === 'time' ? undefined : new Date()}
         accentColor={colors.cobalt}
         themeVariant="dark"
         onValueChange={(_event, picked) => onChange(picked)}
