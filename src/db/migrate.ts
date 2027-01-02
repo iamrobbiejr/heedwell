@@ -53,6 +53,13 @@ const migrations = [
       status TEXT NOT NULL DEFAULT 'unused'
     );
   `,
+  `
+    CREATE TABLE IF NOT EXISTS DailyWord (
+      date TEXT PRIMARY KEY NOT NULL,
+      wordId TEXT NOT NULL,
+      wordRound INTEGER NOT NULL
+    );
+  `,
 ];
 
 export async function migrate(db: Database) {

@@ -1,9 +1,10 @@
-import { lessons, quotes, scriptures } from '.';
+import { lessons, quotes, scriptures, words } from '.';
 
 const lists: [string, readonly object[], string[]][] = [
-  ['quotes', quotes, ['id', 'text', 'author', 'source']],
+  ['quotes', quotes, ['id', 'text', 'meaning', 'author', 'source']],
   ['scriptures', scriptures, ['id', 'reference', 'text', 'translation']],
   ['lessons', lessons, ['id', 'title', 'body', 'author', 'source', 'action']],
+  ['words', words, ['id', 'word', 'partOfSpeech', 'meaning', 'example']],
 ];
 
 describe.each(lists)('%s', (_name, entries, fields) => {
@@ -28,4 +29,10 @@ describe.each(lists)('%s', (_name, entries, fields) => {
 
 it('ships only quotes checked against their source', () => {
   expect(quotes.filter((quote) => !quote.verified)).toEqual([]);
+});
+
+it('has a quote and a word for every day of a year and a lesson for every week', () => {
+  expect(quotes.length).toBeGreaterThanOrEqual(365);
+  expect(words.length).toBeGreaterThanOrEqual(365);
+  expect(lessons.length).toBeGreaterThanOrEqual(52);
 });

@@ -1,7 +1,48 @@
 [
   {
+    "id": "g11-it-s-no-use-going-back",
+    "text": "It’s no use going back to yesterday, because I was a different person then.",
+    "meaning": "We change every day, so there is no need to keep living in the past.",
+    "author": "Lewis Carroll",
+    "source": "Alice’s Adventures in Wonderland",
+    "verified": true
+  },
+  {
+    "id": "g15-i-know-not-all-that-may",
+    "text": "I know not all that may be coming, but be it what it will, I’ll go to it laughing.",
+    "meaning": "We can’t know what is ahead, but we can choose the spirit we meet it with.",
+    "author": "Herman Melville",
+    "source": "Moby-Dick",
+    "verified": true
+  },
+  {
+    "id": "g23-you-have-seen-how-a-man",
+    "text": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+    "meaning": "No one can take away a person’s dignity for good. Douglass fought to win his back.",
+    "author": "Frederick Douglass",
+    "source": "Narrative of the Life of Frederick Douglass",
+    "verified": true
+  },
+  {
+    "id": "g26-the-mind-is-its-own-place",
+    "text": "The mind is its own place, and in itself Can make a Heaven of Hell, a Hell of Heaven.",
+    "meaning": "How we think can turn a hard place into a good one, or ruin a good one.",
+    "author": "John Milton",
+    "source": "Paradise Lost",
+    "verified": true
+  },
+  {
+    "id": "g33-it-is-to-the-credit-of",
+    "text": "It is to the credit of human nature that, except where its selfishness is brought into play, it loves more readily than it hates.",
+    "meaning": "Most people would rather love than hate when they get the chance.",
+    "author": "Nathaniel Hawthorne",
+    "source": "The Scarlet Letter",
+    "verified": true
+  },
+  {
     "id": "g45-isn-t-it-nice-to-think",
     "text": "Isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?",
+    "meaning": "Whatever went wrong today, tomorrow gives you a fresh start.",
     "author": "L. M. Montgomery",
     "source": "Anne of Green Gables",
     "verified": true
@@ -9,6 +50,7 @@
   {
     "id": "g45-it-s-been-my-experience-that",
     "text": "It’s been my experience that you can nearly always enjoy things if you make up your mind firmly that you will.",
+    "meaning": "Enjoying something is partly a choice you make before it begins.",
     "author": "L. M. Montgomery",
     "source": "Anne of Green Gables",
     "verified": true
@@ -16,6 +58,7 @@
   {
     "id": "g45-kindred-spirits-are-not-so-scarce",
     "text": "Kindred spirits are not so scarce as I used to think.",
+    "meaning": "There are more people who understand you than you might think.",
     "author": "L. M. Montgomery",
     "source": "Anne of Green Gables",
     "verified": true
@@ -23,6 +66,31 @@
   {
     "id": "g45-i-m-so-glad-i-live",
     "text": "I’m so glad I live in a world where there are Octobers.",
+    "meaning": "Notice the seasons and small things that make you glad to be alive.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-isn-t-it-splendid-to-think",
+    "text": "Isn’t it splendid to think of all the things there are to find out about?",
+    "meaning": "The world is full of things to learn, and that is a reason to be glad.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-next-to-trying-and-winning-the",
+    "text": "Next to trying and winning, the best thing is trying and failing.",
+    "meaning": "Failing at something worthwhile still beats never trying.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-looking-forward-to-things-is-half",
+    "text": "Looking forward to things is half the pleasure of them.",
+    "meaning": "Let yourself enjoy the waiting, not only the day itself.",
     "author": "L. M. Montgomery",
     "source": "Anne of Green Gables",
     "verified": true
@@ -30,6 +98,7 @@
   {
     "id": "g46-i-will-honour-christmas-in-my",
     "text": "I will honour Christmas in my heart, and try to keep it all the year.",
+    "meaning": "The warmth and generosity of Christmas can last all year if we choose to keep it.",
     "author": "Charles Dickens",
     "source": "A Christmas Carol",
     "verified": true
@@ -37,6 +106,7 @@
   {
     "id": "g46-there-is-nothing-in-the-world",
     "text": "There is nothing in the world so irresistibly contagious as laughter and good-humour.",
+    "meaning": "Good humour spreads from person to person, so yours can lift a whole room.",
     "author": "Charles Dickens",
     "source": "A Christmas Carol",
     "verified": true
@@ -44,6 +114,23 @@
   {
     "id": "g46-no-space-of-regret-can-make",
     "text": "No space of regret can make amends for one life’s opportunity misused!",
+    "meaning": "Regret can’t give back a chance we missed, so use the one in front of you.",
+    "author": "Charles Dickens",
+    "source": "A Christmas Carol",
+    "verified": true
+  },
+  {
+    "id": "g46-mankind-was-my-business",
+    "text": "Mankind was my business.",
+    "meaning": "Caring for people is the most important work we have.",
+    "author": "Charles Dickens",
+    "source": "A Christmas Carol",
+    "verified": true
+  },
+  {
+    "id": "g46-it-is-good-to-be-children",
+    "text": "It is good to be children sometimes, and never better than at Christmas.",
+    "meaning": "It does us good to play and be silly now and then.",
     "author": "Charles Dickens",
     "source": "A Christmas Carol",
     "verified": true
@@ -51,13 +138,63 @@
   {
     "id": "g47-i-believe-the-nicest-and-sweetest",
     "text": "I believe the nicest and sweetest days are not those on which anything very splendid or wonderful or exciting happens but just those that bring simple little pleasures, following one another softly, like pearls slipping off a string.",
+    "meaning": "The best days are often quiet ones, made of small pleasures.",
     "author": "L. M. Montgomery",
     "source": "Anne of Avonlea",
     "verified": true
   },
   {
+    "id": "g47-we-should-regret-our-mistakes-and",
+    "text": "We should regret our mistakes and learn from them, but never carry them forward into the future with us.",
+    "meaning": "Learn from what went wrong, then put it down.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Avonlea",
+    "verified": true
+  },
+  {
+    "id": "g51-humor-is-the-spiciest-condiment-in",
+    "text": "Humor is the spiciest condiment in the feast of existence.",
+    "meaning": "Laughter adds flavour to life, even on ordinary days.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of the Island",
+    "verified": true
+  },
+  {
+    "id": "g55-true-courage-is-in-facing-danger",
+    "text": "True courage is in facing danger when you are afraid.",
+    "meaning": "Being brave doesn’t mean having no fear. It means going on with it.",
+    "author": "L. Frank Baum",
+    "source": "The Wonderful Wizard of Oz",
+    "verified": true
+  },
+  {
+    "id": "g55-experience-is-the-only-thing-that",
+    "text": "Experience is the only thing that brings knowledge, and the longer you are on earth the more experience you are sure to get.",
+    "meaning": "Be patient with yourself. Living teaches us as we go.",
+    "author": "L. Frank Baum",
+    "source": "The Wonderful Wizard of Oz",
+    "verified": true
+  },
+  {
+    "id": "g55-there-is-no-place-like-home",
+    "text": "There is no place like home.",
+    "meaning": "Nothing else feels like the place where you are loved.",
+    "author": "L. Frank Baum",
+    "source": "The Wonderful Wizard of Oz",
+    "verified": true
+  },
+  {
+    "id": "g84-nothing-contributes-so-much-to-tranquillise",
+    "text": "Nothing contributes so much to tranquillise the mind as a steady purpose.",
+    "meaning": "Having one clear aim can settle a restless mind.",
+    "author": "Mary Shelley",
+    "source": "Frankenstein",
+    "verified": true
+  },
+  {
     "id": "g100-they-do-not-love-that-do",
     "text": "They do not love that do not show their love.",
+    "meaning": "Love needs to be shown. People can’t feel what we keep hidden.",
     "author": "William Shakespeare",
     "source": "The Two Gentlemen of Verona",
     "verified": true
@@ -65,6 +202,7 @@
   {
     "id": "g100-love-sought-is-good-but-given",
     "text": "Love sought is good, but given unsought is better.",
+    "meaning": "It is good to be loved when you ask for it, and even better when it comes freely.",
     "author": "William Shakespeare",
     "source": "Twelfth Night",
     "verified": true
@@ -72,6 +210,7 @@
   {
     "id": "g100-i-can-no-other-answer-make",
     "text": "I can no other answer make but thanks, And thanks, and ever thanks.",
+    "meaning": "Sometimes a heartfelt thank you is all we can give, and it is enough.",
     "author": "William Shakespeare",
     "source": "Twelfth Night",
     "verified": true
@@ -79,6 +218,7 @@
   {
     "id": "g100-how-far-that-little-candle-throws",
     "text": "How far that little candle throws his beams! So shines a good deed in a naughty world.",
+    "meaning": "One small good deed can shine a long way in a dark place.",
     "author": "William Shakespeare",
     "source": "The Merchant of Venice",
     "verified": true
@@ -86,6 +226,7 @@
   {
     "id": "g100-i-count-myself-in-nothing-else",
     "text": "I count myself in nothing else so happy As in a soul rememb’ring my good friends.",
+    "meaning": "Remembering good friends is a kind of happiness on its own.",
     "author": "William Shakespeare",
     "source": "Richard II",
     "verified": true
@@ -93,6 +234,7 @@
   {
     "id": "g100-love-all-trust-a-few-do",
     "text": "Love all, trust a few, Do wrong to none.",
+    "meaning": "Be kind to everyone, choose carefully whom you rely on, and harm no one.",
     "author": "William Shakespeare",
     "source": "All’s Well That Ends Well",
     "verified": true
@@ -100,6 +242,7 @@
   {
     "id": "g100-my-bounty-is-as-boundless-as",
     "text": "My bounty is as boundless as the sea, My love as deep; the more I give to thee, The more I have, for both are infinite.",
+    "meaning": "Love doesn’t run out. Giving it away leaves you with more.",
     "author": "William Shakespeare",
     "source": "Romeo and Juliet",
     "verified": true
@@ -107,6 +250,7 @@
   {
     "id": "g100-love-looks-not-with-the-eyes",
     "text": "Love looks not with the eyes, but with the mind.",
+    "meaning": "Love sees who a person is, not only how they look.",
     "author": "William Shakespeare",
     "source": "A Midsummer Night’s Dream",
     "verified": true
@@ -114,13 +258,183 @@
   {
     "id": "g100-love-comforteth-like-sunshine-after-rain",
     "text": "Love comforteth like sunshine after rain.",
+    "meaning": "Being loved after a hard time feels like the sun coming out.",
     "author": "William Shakespeare",
     "source": "Venus and Adonis",
     "verified": true
   },
   {
+    "id": "g100-our-doubts-are-traitors-and-make",
+    "text": "Our doubts are traitors, And make us lose the good we oft might win By fearing to attempt.",
+    "meaning": "Doubt can cost us good things simply because we never try.",
+    "author": "William Shakespeare",
+    "source": "Measure for Measure",
+    "verified": true
+  },
+  {
+    "id": "g100-the-quality-of-mercy-is-not",
+    "text": "The quality of mercy is not strain’d, It droppeth as the gentle rain from heaven Upon the place beneath.",
+    "meaning": "Mercy can’t be forced. It falls freely, like rain.",
+    "author": "William Shakespeare",
+    "source": "The Merchant of Venice",
+    "verified": true
+  },
+  {
+    "id": "g100-this-above-all-to-thine-own",
+    "text": "This above all: to thine own self be true.",
+    "meaning": "Be honest with yourself first, and honesty with others will follow.",
+    "author": "William Shakespeare",
+    "source": "Hamlet",
+    "verified": true
+  },
+  {
+    "id": "g100-there-is-nothing-either-good-or",
+    "text": "There is nothing either good or bad but thinking makes it so.",
+    "meaning": "How we think about something shapes how it feels.",
+    "author": "William Shakespeare",
+    "source": "Hamlet",
+    "verified": true
+  },
+  {
+    "id": "g100-give-every-man-thine-ear-but",
+    "text": "Give every man thine ear, but few thy voice.",
+    "meaning": "Listen to everyone, and be careful with what you say.",
+    "author": "William Shakespeare",
+    "source": "Hamlet",
+    "verified": true
+  },
+  {
+    "id": "g100-sweet-are-the-uses-of-adversity",
+    "text": "Sweet are the uses of adversity.",
+    "meaning": "Hard times can leave us with something good.",
+    "author": "William Shakespeare",
+    "source": "As You Like It",
+    "verified": true
+  },
+  {
+    "id": "g100-the-fool-doth-think-he-is",
+    "text": "The fool doth think he is wise, but the wise man knows himself to be a fool.",
+    "meaning": "The wiser we get, the more we see how much we don’t know.",
+    "author": "William Shakespeare",
+    "source": "As You Like It",
+    "verified": true
+  },
+  {
+    "id": "g100-love-is-not-love-which-alters",
+    "text": "Love is not love Which alters when it alteration finds.",
+    "meaning": "Real love stays when people and circumstances change.",
+    "author": "William Shakespeare",
+    "source": "Sonnet 116",
+    "verified": true
+  },
+  {
+    "id": "g100-better-three-hours-too-soon-than",
+    "text": "Better three hours too soon than a minute too late.",
+    "meaning": "Being early is a way to show you care.",
+    "author": "William Shakespeare",
+    "source": "The Merry Wives of Windsor",
+    "verified": true
+  },
+  {
+    "id": "g100-a-friend-should-bear-his-friend",
+    "text": "A friend should bear his friend’s infirmities.",
+    "meaning": "Good friends are patient with each other’s weaknesses.",
+    "author": "William Shakespeare",
+    "source": "Julius Caesar",
+    "verified": true
+  },
+  {
+    "id": "g100-knowledge-the-wing-wherewith-we-fly",
+    "text": "Knowledge the wing wherewith we fly to heaven.",
+    "meaning": "Learning lifts us higher than we could go without it.",
+    "author": "William Shakespeare",
+    "source": "Henry VI, Part 2",
+    "verified": true
+  },
+  {
+    "id": "g100-speak-low-if-you-speak-love",
+    "text": "Speak low, if you speak love.",
+    "meaning": "Love doesn’t need to be loud. Say it gently.",
+    "author": "William Shakespeare",
+    "source": "Much Ado About Nothing",
+    "verified": true
+  },
+  {
+    "id": "g100-how-poor-are-they-that-have",
+    "text": "How poor are they that have not patience! What wound did ever heal but by degrees?",
+    "meaning": "Healing takes time, so be patient with it.",
+    "author": "William Shakespeare",
+    "source": "Othello",
+    "verified": true
+  },
+  {
+    "id": "g100-he-is-well-paid-that-is",
+    "text": "He is well paid that is well satisfied.",
+    "meaning": "Feeling good about what you did is a reward in itself.",
+    "author": "William Shakespeare",
+    "source": "The Merchant of Venice",
+    "verified": true
+  },
+  {
+    "id": "g100-tis-not-enough-to-help-the",
+    "text": "‘Tis not enough to help the feeble up, But to support him after.",
+    "meaning": "Real help doesn’t stop after the first hand up.",
+    "author": "William Shakespeare",
+    "source": "Timon of Athens",
+    "verified": true
+  },
+  {
+    "id": "g100-have-more-than-thou-showest-speak",
+    "text": "Have more than thou showest, Speak less than thou knowest.",
+    "meaning": "You don’t need to show off all you have or say all you know.",
+    "author": "William Shakespeare",
+    "source": "King Lear",
+    "verified": true
+  },
+  {
+    "id": "g102-courage-is-resistance-to-fear-mastery",
+    "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+    "meaning": "Brave people feel afraid too. They act anyway.",
+    "author": "Mark Twain",
+    "source": "Pudd’nhead Wilson",
+    "verified": true
+  },
+  {
+    "id": "g102-habit-is-habit-and-not-to",
+    "text": "Habit is habit, and not to be flung out of the window by any man, but coaxed down-stairs a step at a time.",
+    "meaning": "Change a habit gently, one small step after another.",
+    "author": "Mark Twain",
+    "source": "Pudd’nhead Wilson",
+    "verified": true
+  },
+  {
+    "id": "g102-nothing-so-needs-reforming-as-other",
+    "text": "Nothing so needs reforming as other people’s habits.",
+    "meaning": "A joke with a point: we notice others’ faults much faster than our own.",
+    "author": "Mark Twain",
+    "source": "Pudd’nhead Wilson",
+    "verified": true
+  },
+  {
     "id": "g113-where-you-tend-a-rose-my",
     "text": "Where you tend a rose, my lad, A thistle cannot grow.",
+    "meaning": "Fill your life with good things and the bad ones have less room to grow.",
+    "author": "Frances Hodgson Burnett",
+    "source": "The Secret Garden",
+    "verified": true
+  },
+  {
+    "id": "g113-thoughts-just-mere-thoughts-are-as",
+    "text": "Thoughts—just mere thoughts—are as powerful as electric batteries—as good for one as sunlight is, or as bad for one as poison.",
+    "meaning": "What you keep thinking about can heal you or harm you.",
+    "author": "Frances Hodgson Burnett",
+    "source": "The Secret Garden",
+    "verified": true
+  },
+  {
+    "id": "g113-at-first-people-refuse-to-believe",
+    "text": "At first people refuse to believe that a strange new thing can be done, then they begin to hope it can be done, then they see it can be done—then it is done and all the world wonders why it was not done centuries ago.",
+    "meaning": "New ideas always look impossible before they look obvious.",
     "author": "Frances Hodgson Burnett",
     "source": "The Secret Garden",
     "verified": true
@@ -128,6 +442,15 @@
   {
     "id": "g141-we-have-all-a-better-guide",
     "text": "We have all a better guide in ourselves, if we would attend to it, than any other person can be.",
+    "meaning": "You often know what is right already, if you stop and listen to yourself.",
+    "author": "Jane Austen",
+    "source": "Mansfield Park",
+    "verified": true
+  },
+  {
+    "id": "g141-if-one-scheme-of-happiness-fails",
+    "text": "If one scheme of happiness fails, human nature turns to another.",
+    "meaning": "When one plan for happiness fails, we can find another.",
     "author": "Jane Austen",
     "source": "Mansfield Park",
     "verified": true
@@ -135,6 +458,7 @@
   {
     "id": "g145-what-do-we-live-for-if",
     "text": "What do we live for, if it is not to make life less difficult to each other?",
+    "meaning": "We are here to make things a little easier for each other.",
     "author": "George Eliot",
     "source": "Middlemarch",
     "verified": true
@@ -142,6 +466,7 @@
   {
     "id": "g145-the-growing-good-of-the-world",
     "text": "The growing good of the world is partly dependent on unhistoric acts.",
+    "meaning": "The world gets better through quiet, good acts that nobody writes about.",
     "author": "George Eliot",
     "source": "Middlemarch",
     "verified": true
@@ -149,13 +474,31 @@
   {
     "id": "g145-people-are-almost-always-better-than",
     "text": "People are almost always better than their neighbors think they are.",
+    "meaning": "Most people are kinder than their reputation, so give them a chance.",
     "author": "George Eliot",
     "source": "Middlemarch",
     "verified": true
   },
   {
+    "id": "g145-it-is-a-narrow-mind-which",
+    "text": "It is a narrow mind which cannot look at a subject from various points of view.",
+    "meaning": "Try to see things the way someone else sees them.",
+    "author": "George Eliot",
+    "source": "Middlemarch",
+    "verified": true
+  },
+  {
+    "id": "g146-if-nature-has-made-you-for",
+    "text": "If Nature has made you for a giver, your hands are born open, and so is your heart.",
+    "meaning": "Some people are natural givers. Their hands follow their hearts.",
+    "author": "Frances Hodgson Burnett",
+    "source": "A Little Princess",
+    "verified": true
+  },
+  {
     "id": "g158-there-is-no-charm-equal-to",
     "text": "There is no charm equal to tenderness of heart.",
+    "meaning": "A soft, caring heart is more attractive than any other quality.",
     "author": "Jane Austen",
     "source": "Emma",
     "verified": true
@@ -163,6 +506,15 @@
   {
     "id": "g158-if-i-loved-you-less-i",
     "text": "If I loved you less, I might be able to talk about it more.",
+    "meaning": "The deepest feelings can be the hardest to put into words.",
+    "author": "Jane Austen",
+    "source": "Emma",
+    "verified": true
+  },
+  {
+    "id": "g158-it-is-such-a-happiness-when",
+    "text": "It is such a happiness when good people get together.",
+    "meaning": "Time with good company is one of life’s simple joys.",
     "author": "Jane Austen",
     "source": "Emma",
     "verified": true
@@ -170,6 +522,7 @@
   {
     "id": "g161-it-is-not-time-or-opportunity",
     "text": "It is not time or opportunity that is to determine intimacy;—it is disposition alone.",
+    "meaning": "Closeness depends on how well two people fit, not on how long they have known each other.",
     "author": "Jane Austen",
     "source": "Sense and Sensibility",
     "verified": true
@@ -177,13 +530,31 @@
   {
     "id": "g161-know-your-own-happiness-you-want",
     "text": "Know your own happiness. You want nothing but patience—or give it a more fascinating name, call it hope.",
+    "meaning": "Know what makes you happy, and be patient while it comes.",
     "author": "Jane Austen",
     "source": "Sense and Sensibility",
     "verified": true
   },
   {
+    "id": "g161-i-wish-as-well-as-every",
+    "text": "I wish as well as every body else to be perfectly happy; but, like every body else it must be in my own way.",
+    "meaning": "Everyone wants to be happy, but happiness looks different for each of us.",
+    "author": "Jane Austen",
+    "source": "Sense and Sensibility",
+    "verified": true
+  },
+  {
+    "id": "g174-nowadays-people-know-the-price-of",
+    "text": "Nowadays people know the price of everything and the value of nothing.",
+    "meaning": "What something costs and what it is worth are not the same.",
+    "author": "Oscar Wilde",
+    "source": "The Picture of Dorian Gray",
+    "verified": true
+  },
+  {
     "id": "g205-if-you-have-built-castles-in",
     "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+    "meaning": "Big dreams are fine. The next step is the practical work that holds them up.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -191,6 +562,7 @@
   {
     "id": "g205-goodness-is-the-only-investment-that",
     "text": "Goodness is the only investment that never fails.",
+    "meaning": "Doing good always pays back in some way.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -198,6 +570,7 @@
   {
     "id": "g205-could-a-greater-miracle-take-place",
     "text": "Could a greater miracle take place than for us to look through each other’s eyes for an instant?",
+    "meaning": "Seeing life through someone else’s eyes, even briefly, can change how we treat them.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -205,6 +578,7 @@
   {
     "id": "g205-i-had-three-chairs-in-my",
     "text": "I had three chairs in my house; one for solitude, two for friendship, three for society.",
+    "meaning": "A good life has room for time alone, for close friends and for company.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -212,6 +586,7 @@
   {
     "id": "g205-only-that-day-dawns-to-which",
     "text": "Only that day dawns to which we are awake.",
+    "meaning": "A day only counts if we are awake to it and paying attention.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -219,6 +594,7 @@
   {
     "id": "g205-however-mean-your-life-is-meet",
     "text": "However mean your life is, meet it and live it; do not shun it and call it hard names.",
+    "meaning": "Face the life you have with courage instead of hiding from it or cursing it.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -226,6 +602,7 @@
   {
     "id": "g205-to-affect-the-quality-of-the",
     "text": "To affect the quality of the day, that is the highest of arts.",
+    "meaning": "You can make a day better by the spirit you bring to it.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -233,6 +610,95 @@
   {
     "id": "g205-our-life-is-frittered-away-by",
     "text": "Our life is frittered away by detail.",
+    "meaning": "Small details can eat up our time, so keep life simple.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-things-do-not-change-we-change",
+    "text": "Things do not change; we change.",
+    "meaning": "When life feels different, it may be because we have grown.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-if-a-man-does-not-keep",
+    "text": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.",
+    "meaning": "People move through life in their own way, and that deserves respect.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-rather-than-love-than-money-than",
+    "text": "Rather than love, than money, than fame, give me truth.",
+    "meaning": "Honesty is worth more than anything that looks good from outside.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-heaven-is-under-our-feet-as",
+    "text": "Heaven is under our feet as well as over our heads.",
+    "meaning": "There is wonder right where you are standing.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-a-man-is-rich-in-proportion",
+    "text": "A man is rich in proportion to the number of things which he can afford to let alone.",
+    "meaning": "The less you need, the freer and richer you are.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-time-is-but-the-stream-i",
+    "text": "Time is but the stream I go a-fishing in.",
+    "meaning": "Time keeps flowing. What matters is what we draw from it.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-love-your-life-poor-as-it",
+    "text": "Love your life, poor as it is.",
+    "meaning": "Even a hard life has things in it worth loving.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-if-one-advances-confidently-in-the",
+    "text": "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+    "meaning": "Start living towards what you hope for, and more becomes possible.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-public-opinion-is-a-weak-tyrant",
+    "text": "Public opinion is a weak tyrant compared with our own private opinion.",
+    "meaning": "What you think of yourself shapes your life more than what others think.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-it-is-never-too-late-to",
+    "text": "It is never too late to give up our prejudices.",
+    "meaning": "You can let go of an unfair belief at any age.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-books-are-the-treasured-wealth-of",
+    "text": "Books are the treasured wealth of the world.",
+    "meaning": "Books keep the best of what people have learned and pass it on.",
     "author": "Henry David Thoreau",
     "source": "Walden",
     "verified": true
@@ -240,6 +706,7 @@
   {
     "id": "g216-he-who-lightly-promises-is-sure",
     "text": "He who lightly promises is sure to keep but little faith.",
+    "meaning": "Be slow to promise, so the promises you make are ones you can keep.",
     "author": "Laozi",
     "source": "The Tao Teh King, translated by James Legge",
     "verified": true
@@ -247,6 +714,7 @@
   {
     "id": "g216-the-journey-of-a-thousand-li",
     "text": "The journey of a thousand li commenced with a single step.",
+    "meaning": "Even the longest journey starts with one small step, so take it.",
     "author": "Laozi",
     "source": "The Tao Teh King, translated by James Legge",
     "verified": true
@@ -254,6 +722,7 @@
   {
     "id": "g216-he-who-knows-other-men-is",
     "text": "He who knows other men is discerning; he who knows himself is intelligent.",
+    "meaning": "Understanding others is useful, but understanding yourself goes deeper.",
     "author": "Laozi",
     "source": "The Tao Teh King, translated by James Legge",
     "verified": true
@@ -261,6 +730,7 @@
   {
     "id": "g216-he-who-is-satisfied-with-his",
     "text": "He who is satisfied with his lot is rich.",
+    "meaning": "Being content with what you have is its own kind of wealth.",
     "author": "Laozi",
     "source": "The Tao Teh King, translated by James Legge",
     "verified": true
@@ -268,13 +738,63 @@
   {
     "id": "g216-all-difficult-things-in-the-world",
     "text": "All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small.",
+    "meaning": "Deal with things while they are small, before they grow hard.",
     "author": "Laozi",
     "source": "The Tao Teh King, translated by James Legge",
     "verified": true
   },
   {
+    "id": "g216-he-who-overcomes-others-is-strong",
+    "text": "He who overcomes others is strong; he who overcomes himself is mighty.",
+    "meaning": "Mastering your own temper and habits takes more strength than beating someone else.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-the-softest-thing-in-the-world",
+    "text": "The softest thing in the world dashes against and overcomes the hardest.",
+    "meaning": "Gentleness can succeed where force fails, as water wears down stone.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-let-it-be-still-and-it",
+    "text": "Let it be still, and it will gradually become clear.",
+    "meaning": "When things are confused, waiting quietly can help you see.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g271-if-we-see-cruelty-or-wrong",
+    "text": "If we see cruelty or wrong that we have the power to stop, and do nothing, we make ourselves sharers in the guilt.",
+    "meaning": "If you can stop something cruel, looking away makes you part of it.",
+    "author": "Anna Sewell",
+    "source": "Black Beauty",
+    "verified": true
+  },
+  {
+    "id": "g271-there-is-no-religion-without-love",
+    "text": "There is no religion without love.",
+    "meaning": "Faith that doesn’t make us kinder has missed the point.",
+    "author": "Anna Sewell",
+    "source": "Black Beauty",
+    "verified": true
+  },
+  {
+    "id": "g289-there-is-nothing-absolute-nothing-half",
+    "text": "There is nothing—absolute nothing—half so much worth doing as simply messing about in boats.",
+    "meaning": "Time spent on something you simply enjoy isn’t wasted.",
+    "author": "Kenneth Grahame",
+    "source": "The Wind in the Willows",
+    "verified": true
+  },
+  {
     "id": "g507-our-deeds-determine-us-as-much",
     "text": "Our deeds determine us, as much as we determine our deeds.",
+    "meaning": "Our choices shape us, just as we shape our choices.",
     "author": "George Eliot",
     "source": "Adam Bede",
     "verified": true
@@ -282,6 +802,7 @@
   {
     "id": "g514-i-m-not-afraid-of-storms",
     "text": "I’m not afraid of storms, for I’m learning how to sail my ship.",
+    "meaning": "Troubles are less frightening when you see them as practice.",
     "author": "Louisa May Alcott",
     "source": "Little Women",
     "verified": true
@@ -289,6 +810,7 @@
   {
     "id": "g514-love-is-a-great-beautifier",
     "text": "Love is a great beautifier.",
+    "meaning": "Loving and being loved brings out the beauty in people.",
     "author": "Louisa May Alcott",
     "source": "Little Women",
     "verified": true
@@ -296,6 +818,7 @@
   {
     "id": "g514-love-is-the-only-thing-that",
     "text": "Love is the only thing that we can carry with us when we go, and it makes the end so easy.",
+    "meaning": "In the end love is what stays with us, more than anything we own.",
     "author": "Louisa May Alcott",
     "source": "Little Women",
     "verified": true
@@ -303,6 +826,7 @@
   {
     "id": "g514-have-regular-hours-for-work-and",
     "text": "Have regular hours for work and play, make each day both useful and pleasant, and prove that you understand the worth of time by employing it well.",
+    "meaning": "Balance work and rest, and use your time in a way you will be glad of.",
     "author": "Louisa May Alcott",
     "source": "Little Women",
     "verified": true
@@ -310,6 +834,23 @@
   {
     "id": "g514-conceit-spoils-the-finest-genius",
     "text": "Conceit spoils the finest genius.",
+    "meaning": "Talent is easily ruined by thinking too highly of yourself.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-i-do-think-that-families-are",
+    "text": "I do think that families are the most beautiful things in all the world!",
+    "meaning": "The people we belong to are a gift worth noticing.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-work-is-wholesome-and-there-is",
+    "text": "Work is wholesome, and there is plenty for everyone.",
+    "meaning": "Useful work is good for us, and there is always some to share.",
     "author": "Louisa May Alcott",
     "source": "Little Women",
     "verified": true
@@ -317,20 +858,183 @@
   {
     "id": "g575-a-man-that-studieth-revenge-keeps",
     "text": "A man that studieth revenge, keeps his own wounds green, which otherwise would heal, and do well.",
+    "meaning": "Holding on to revenge keeps your own hurt from healing.",
     "author": "Francis Bacon",
     "source": "Essays",
     "verified": true
   },
   {
+    "id": "g575-reading-maketh-a-full-man-conference",
+    "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+    "meaning": "Reading fills the mind, talking sharpens it and writing makes it clear.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g575-a-wise-man-will-make-more",
+    "text": "A wise man will make more opportunities, than he finds.",
+    "meaning": "Don’t only wait for a chance. You can often create one.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g575-prosperity-doth-best-discover-vice-but",
+    "text": "Prosperity doth best discover vice, but adversity doth best discover virtue.",
+    "meaning": "Easy times show our faults, and hard times show our strengths.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g575-in-taking-revenge-a-man-is",
+    "text": "In taking revenge, a man is but even with his enemy; but in passing it over, he is superior.",
+    "meaning": "Getting even makes you equal. Forgiving makes you bigger.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g575-god-almighty-first-planted-a-garden",
+    "text": "God Almighty first planted a garden. And indeed it is the purest of human pleasures.",
+    "meaning": "Growing things is one of the oldest and simplest joys.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g580-there-are-dark-shadows-on-the",
+    "text": "There are dark shadows on the earth, but its lights are stronger in the contrast.",
+    "meaning": "Hard times can make the good ones shine more.",
+    "author": "Charles Dickens",
+    "source": "The Pickwick Papers",
+    "verified": true
+  },
+  {
+    "id": "g599-the-world-is-a-looking-glass",
+    "text": "The world is a looking-glass, and gives back to every man the reflection of his own face.",
+    "meaning": "The world often treats us the way we treat it. Smile, and it smiles back.",
+    "author": "William Makepeace Thackeray",
+    "source": "Vanity Fair",
+    "verified": true
+  },
+  {
+    "id": "g652-few-things-are-impossible-to-diligence",
+    "text": "Few things are impossible to diligence and skill.",
+    "meaning": "With practice and steady effort, most things can be done.",
+    "author": "Samuel Johnson",
+    "source": "Rasselas",
+    "verified": true
+  },
+  {
+    "id": "g652-integrity-without-knowledge-is-weak-and",
+    "text": "Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.",
+    "meaning": "We need both a good heart and a good understanding.",
+    "author": "Samuel Johnson",
+    "source": "Rasselas",
+    "verified": true
+  },
+  {
     "id": "g766-never-do-tomorrow-what-you-can",
     "text": "Never do tomorrow what you can do today. Procrastination is the thief of time. Collar him!",
+    "meaning": "Don’t put it off. If you can do it today, do it.",
     "author": "Charles Dickens",
     "source": "David Copperfield",
     "verified": true
   },
   {
+    "id": "g766-it-s-in-vain-trot-to",
+    "text": "It’s in vain, Trot, to recall the past, unless it works some influence upon the present.",
+    "meaning": "Look back to learn something for today, not to stay there.",
+    "author": "Charles Dickens",
+    "source": "David Copperfield",
+    "verified": true
+  },
+  {
+    "id": "g766-trifles-make-the-sum-of-life",
+    "text": "Trifles make the sum of life.",
+    "meaning": "Life is mostly made of little things, so they are worth doing well.",
+    "author": "Charles Dickens",
+    "source": "David Copperfield",
+    "verified": true
+  },
+  {
+    "id": "g768-proud-people-breed-sad-sorrows-for",
+    "text": "Proud people breed sad sorrows for themselves.",
+    "meaning": "Pride can cost us the very things we want most.",
+    "author": "Emily Brontë",
+    "source": "Wuthering Heights",
+    "verified": true
+  },
+  {
+    "id": "g768-whatever-our-souls-are-made-of",
+    "text": "Whatever our souls are made of, his and mine are the same.",
+    "meaning": "Some people feel like home because you understand each other so deeply.",
+    "author": "Emily Brontë",
+    "source": "Wuthering Heights",
+    "verified": true
+  },
+  {
+    "id": "g935-labour-is-not-only-a-necessity",
+    "text": "Labour is not only a necessity and a duty, but a blessing.",
+    "meaning": "Having useful work to do is something to be thankful for.",
+    "author": "Samuel Smiles",
+    "source": "Self-Help",
+    "verified": true
+  },
+  {
+    "id": "g935-he-who-never-made-a-mistake",
+    "text": "He who never made a mistake never made a discovery.",
+    "meaning": "Mistakes are part of finding something new.",
+    "author": "Samuel Smiles",
+    "source": "Self-Help",
+    "verified": true
+  },
+  {
+    "id": "g935-the-shortest-way-to-do-many",
+    "text": "The shortest way to do many things is to do only one thing at once.",
+    "meaning": "Give one task your full attention, then move to the next.",
+    "author": "Samuel Smiles",
+    "source": "Self-Help",
+    "verified": true
+  },
+  {
+    "id": "g935-to-wait-patiently-however-men-must",
+    "text": "To wait patiently, however, men must work cheerfully.",
+    "meaning": "Waiting is easier when your hands and mind are busy with good work.",
+    "author": "Samuel Smiles",
+    "source": "Self-Help",
+    "verified": true
+  },
+  {
+    "id": "g967-the-pain-of-parting-is-nothing",
+    "text": "The pain of parting is nothing to the joy of meeting again.",
+    "meaning": "Goodbyes hurt, but seeing each other again is worth it.",
+    "author": "Charles Dickens",
+    "source": "Nicholas Nickleby",
+    "verified": true
+  },
+  {
+    "id": "g969-all-our-talents-increase-in-the",
+    "text": "All our talents increase in the using, and every faculty, both good and bad, strengthens by exercise.",
+    "meaning": "Whatever you practise grows, so practise what is good.",
+    "author": "Anne Brontë",
+    "source": "The Tenant of Wildfell Hall",
+    "verified": true
+  },
+  {
+    "id": "g1023-constancy-in-love-is-a-good",
+    "text": "Constancy in love is a good thing, but it means nothing, and is nothing, without constancy in every kind of effort.",
+    "meaning": "Being faithful shows in everything we do, not only in what we feel.",
+    "author": "Charles Dickens",
+    "source": "Bleak House",
+    "verified": true
+  },
+  {
     "id": "g1260-i-would-always-rather-be-happy",
     "text": "I would always rather be happy than dignified.",
+    "meaning": "Being happy matters more than looking impressive.",
     "author": "Charlotte Brontë",
     "source": "Jane Eyre",
     "verified": true
@@ -338,6 +1042,31 @@
   {
     "id": "g1260-life-appears-to-me-too-short",
     "text": "Life appears to me too short to be spent in nursing animosity or registering wrongs.",
+    "meaning": "Life is too short to hold grudges.",
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "verified": true
+  },
+  {
+    "id": "g1260-conventionality-is-not-morality",
+    "text": "Conventionality is not morality.",
+    "meaning": "Following custom isn’t the same as doing right.",
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "verified": true
+  },
+  {
+    "id": "g1260-i-care-for-myself-the-more",
+    "text": "I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.",
+    "meaning": "When no one is there to support you, be a good friend to yourself.",
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "verified": true
+  },
+  {
+    "id": "g1260-even-for-me-life-had-its",
+    "text": "Even for me life had its gleams of sunshine.",
+    "meaning": "Even in a hard season there are bright moments to notice.",
     "author": "Charlotte Brontë",
     "source": "Jane Eyre",
     "verified": true
@@ -345,6 +1074,7 @@
   {
     "id": "g1322-behold-i-do-not-give-lectures",
     "text": "Behold, I do not give lectures or a little charity, When I give I give myself.",
+    "meaning": "The best thing you can offer someone is yourself, not just your advice or money.",
     "author": "Walt Whitman",
     "source": "Leaves of Grass",
     "verified": true
@@ -352,6 +1082,39 @@
   {
     "id": "g1322-i-am-larger-better-than-i",
     "text": "I am larger, better than I thought, I did not know I held so much goodness.",
+    "meaning": "There is more good in you than you may have realised.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1322-not-i-not-any-one-else",
+    "text": "Not I, not any one else can travel that road for you, You must travel it for yourself.",
+    "meaning": "Others can walk beside you, but your life is yours to live.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1322-i-exist-as-i-am-that",
+    "text": "I exist as I am, that is enough.",
+    "meaning": "You don’t have to prove your worth. You are enough.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1322-henceforth-i-ask-not-good-fortune",
+    "text": "Henceforth I ask not good-fortune, I myself am good-fortune.",
+    "meaning": "Stop waiting for luck and trust what you already carry.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1322-a-mouse-is-miracle-enough",
+    "text": "A mouse is miracle enough.",
+    "meaning": "Even the smallest living thing is amazing if you stop to look.",
     "author": "Walt Whitman",
     "source": "Leaves of Grass",
     "verified": true
@@ -359,6 +1122,31 @@
   {
     "id": "g1342-think-only-of-the-past-as",
     "text": "Think only of the past as its remembrance gives you pleasure.",
+    "meaning": "Let the past bring you pleasure, and leave the rest of it behind.",
+    "author": "Jane Austen",
+    "source": "Pride and Prejudice",
+    "verified": true
+  },
+  {
+    "id": "g1342-vanity-and-pride-are-different-things",
+    "text": "Vanity and pride are different things, though the words are often used synonymously.",
+    "meaning": "Respecting yourself isn’t the same as needing others to admire you.",
+    "author": "Jane Austen",
+    "source": "Pride and Prejudice",
+    "verified": true
+  },
+  {
+    "id": "g1342-till-this-moment-i-never-knew",
+    "text": "Till this moment, I never knew myself.",
+    "meaning": "Seeing that we were wrong can teach us who we are.",
+    "author": "Jane Austen",
+    "source": "Pride and Prejudice",
+    "verified": true
+  },
+  {
+    "id": "g1342-my-courage-always-rises-with-every",
+    "text": "My courage always rises with every attempt to intimidate me.",
+    "meaning": "Pressure can bring out a strength you didn’t expect.",
     "author": "Jane Austen",
     "source": "Pride and Prejudice",
     "verified": true
@@ -366,13 +1154,47 @@
   {
     "id": "g1400-take-nothing-on-its-looks-take",
     "text": "Take nothing on its looks; take everything on evidence. There’s no better rule.",
+    "meaning": "Don’t judge by how things look. Find out what is true.",
     "author": "Charles Dickens",
     "source": "Great Expectations",
     "verified": true
   },
   {
+    "id": "g1400-heaven-knows-we-need-never-be",
+    "text": "Heaven knows we need never be ashamed of our tears, for they are rain upon the blinding dust of earth, overlying our hard hearts.",
+    "meaning": "Crying is nothing to be ashamed of. It can soften us.",
+    "author": "Charles Dickens",
+    "source": "Great Expectations",
+    "verified": true
+  },
+  {
+    "id": "g1400-suffering-has-been-stronger-than-all",
+    "text": "Suffering has been stronger than all other teaching, and has taught me to understand what your heart used to be.",
+    "meaning": "Pain can teach us to understand what someone else once felt.",
+    "author": "Charles Dickens",
+    "source": "Great Expectations",
+    "verified": true
+  },
+  {
+    "id": "g1934-i-was-angry-with-my-friend",
+    "text": "I was angry with my friend: I told my wrath, my wrath did end.",
+    "meaning": "Talking honestly with a friend can end anger before it grows.",
+    "author": "William Blake",
+    "source": "Songs of Innocence and of Experience",
+    "verified": true
+  },
+  {
+    "id": "g1998-one-must-still-have-chaos-in",
+    "text": "One must still have chaos in one, to give birth to a dancing star.",
+    "meaning": "Something beautiful can come out of a messy, unsettled time.",
+    "author": "Friedrich Nietzsche",
+    "source": "Thus Spake Zarathustra, translated by Thomas Common",
+    "verified": true
+  },
+  {
     "id": "g2376-success-is-to-be-measured-not",
     "text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.",
+    "meaning": "Success is better measured by what you overcame than by where you ended up.",
     "author": "Booker T. Washington",
     "source": "Up from Slavery",
     "verified": true
@@ -380,6 +1202,7 @@
   {
     "id": "g2376-those-who-are-happiest-are-those",
     "text": "Those who are happiest are those who do the most for others.",
+    "meaning": "Helping other people is one of the surest ways to be happy.",
     "author": "Booker T. Washington",
     "source": "Up from Slavery",
     "verified": true
@@ -387,6 +1210,7 @@
   {
     "id": "g2376-there-is-as-much-dignity-in",
     "text": "There is as much dignity in tilling a field as in writing a poem.",
+    "meaning": "All honest work deserves respect, whatever kind it is.",
     "author": "Booker T. Washington",
     "source": "Up from Slavery",
     "verified": true
@@ -394,6 +1218,31 @@
   {
     "id": "g2376-few-things-help-an-individual-more",
     "text": "Few things help an individual more than to place responsibility upon him, and to let him know that you trust him.",
+    "meaning": "Trusting people with something important helps them grow.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-no-man-who-continues-to-add",
+    "text": "No man who continues to add something to the material, intellectual, and moral well-being of the place in which he lives is long left without proper reward.",
+    "meaning": "Keep making your community better, and good will come back to you.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-i-would-permit-no-man-no",
+    "text": "I would permit no man, no matter what his colour might be, to narrow and degrade my soul by making me hate him.",
+    "meaning": "Hatred harms the one who carries it, so don’t let anyone put it in you.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-i-have-begun-everything-with-the",
+    "text": "I have begun everything with the idea that I could succeed.",
+    "meaning": "Starting with belief gives the work a fair chance.",
     "author": "Booker T. Washington",
     "source": "Up from Slavery",
     "verified": true
@@ -401,6 +1250,7 @@
   {
     "id": "g2397-one-can-never-consent-to-creep",
     "text": "One can never consent to creep when one feels an impulse to soar.",
+    "meaning": "Once you feel you could do more, it is hard to settle for less.",
     "author": "Helen Keller",
     "source": "The Story of My Life",
     "verified": true
@@ -408,6 +1258,7 @@
   {
     "id": "g2397-everything-has-its-wonders-even-darkness",
     "text": "Everything has its wonders, even darkness and silence, and I learn, whatever state I may be in, therein to be content.",
+    "meaning": "There is something good to find in every situation, even a dark one.",
     "author": "Helen Keller",
     "source": "The Story of My Life",
     "verified": true
@@ -415,6 +1266,7 @@
   {
     "id": "g2397-the-best-and-most-beautiful-things",
     "text": "The best and most beautiful things in the world cannot be seen nor even touched, but just felt in the heart.",
+    "meaning": "The things that matter most can’t be seen or held, only felt.",
     "author": "Helen Keller",
     "source": "The Story of My Life",
     "verified": true
@@ -422,6 +1274,23 @@
   {
     "id": "g2397-my-friends-have-made-the-story",
     "text": "My friends have made the story of my life.",
+    "meaning": "Our lives are shaped by the friends who share them.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2397-knowledge-is-happiness",
+    "text": "Knowledge is happiness.",
+    "meaning": "Learning something true can be a deep joy.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2397-literature-is-my-utopia",
+    "text": "Literature is my Utopia.",
+    "meaning": "In books, no one is shut out, and everyone is welcome.",
     "author": "Helen Keller",
     "source": "The Story of My Life",
     "verified": true
@@ -429,6 +1298,7 @@
   {
     "id": "g2428-hope-springs-eternal-in-the-human",
     "text": "Hope springs eternal in the human breast.",
+    "meaning": "People keep hoping, even when times are hard.",
     "author": "Alexander Pope",
     "source": "An Essay on Man",
     "verified": true
@@ -436,6 +1306,23 @@
   {
     "id": "g2428-act-well-your-part-there-all",
     "text": "Act well your part, there all the honour lies.",
+    "meaning": "Whatever your role is, the honour comes from doing it well.",
+    "author": "Alexander Pope",
+    "source": "An Essay on Man",
+    "verified": true
+  },
+  {
+    "id": "g2428-an-honest-man-s-the-noblest",
+    "text": "An honest man’s the noblest work of God.",
+    "meaning": "Simple honesty is one of the finest things a person can have.",
+    "author": "Alexander Pope",
+    "source": "An Essay on Man",
+    "verified": true
+  },
+  {
+    "id": "g2428-just-as-the-twig-is-bent",
+    "text": "Just as the twig is bent, the tree’s inclined.",
+    "meaning": "What we learn when we are young shapes how we grow.",
     "author": "Alexander Pope",
     "source": "An Essay on Man",
     "verified": true
@@ -443,6 +1330,7 @@
   {
     "id": "g2808-in-the-face-of-a-true",
     "text": "In the face of a true friend a man sees as it were a second self.",
+    "meaning": "A true friend knows you so well that it is like meeting another you.",
     "author": "Cicero",
     "source": "On Friendship, translated by E. S. Shuckburgh",
     "verified": true
@@ -450,6 +1338,7 @@
   {
     "id": "g2808-such-friendship-enhances-prosperity-and-relieves",
     "text": "Such friendship enhances prosperity, and relieves adversity of its burden by halving and sharing it.",
+    "meaning": "Friendship makes the good times better and the hard times lighter.",
     "author": "Cicero",
     "source": "On Friendship, translated by E. S. Shuckburgh",
     "verified": true
@@ -457,6 +1346,7 @@
   {
     "id": "g2808-nothing-inspires-love-nothing-conciliates-affection",
     "text": "Nothing inspires love, nothing conciliates affection, like virtue.",
+    "meaning": "Good character draws people in more than anything else.",
     "author": "Cicero",
     "source": "On Friendship, translated by E. S. Shuckburgh",
     "verified": true
@@ -464,13 +1354,31 @@
   {
     "id": "g2808-fire-and-water-themselves-to-use",
     "text": "Fire and water themselves, to use a common expression, are not of more universal use than friendship.",
+    "meaning": "We need friends every day, just as we need water and warmth.",
     "author": "Cicero",
     "source": "On Friendship, translated by E. S. Shuckburgh",
     "verified": true
   },
   {
+    "id": "g2808-friendship-can-only-exist-between-good",
+    "text": "Friendship can only exist between good men.",
+    "meaning": "To have good friends, work on being a good person.",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "verified": true
+  },
+  {
+    "id": "g2895-grief-can-take-care-of-itself",
+    "text": "Grief can take care of itself; but to get the full value of a joy you must have somebody to divide it with.",
+    "meaning": "Good news is better when you share it with someone.",
+    "author": "Mark Twain",
+    "source": "Following the Equator",
+    "verified": true
+  },
+  {
     "id": "g2944-the-only-way-to-have-a",
     "text": "The only way to have a friend is to be one.",
+    "meaning": "If you want good friends, start by being one.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -478,6 +1386,7 @@
   {
     "id": "g2944-a-friend-is-a-person-with",
     "text": "A friend is a person with whom I may be sincere. Before him I may think aloud.",
+    "meaning": "With a real friend you can be honest and say what you think.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -485,6 +1394,7 @@
   {
     "id": "g2944-a-friend-may-well-be-reckoned",
     "text": "A friend may well be reckoned the masterpiece of nature.",
+    "meaning": "A friend is one of the finest things life can give us.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -492,6 +1402,7 @@
   {
     "id": "g2944-we-have-a-great-deal-more",
     "text": "We have a great deal more kindness than is ever spoken.",
+    "meaning": "We feel more kindness than we say, so say a little more of it.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -499,6 +1410,7 @@
   {
     "id": "g2944-nothing-great-was-ever-achieved-without",
     "text": "Nothing great was ever achieved without enthusiasm.",
+    "meaning": "Great things get done by people who care a lot about them.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -506,6 +1418,7 @@
   {
     "id": "g2944-nothing-can-bring-you-peace-but",
     "text": "Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles.",
+    "meaning": "Real peace comes from inside, from living by what you believe.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -513,6 +1426,7 @@
   {
     "id": "g2944-trust-thyself-every-heart-vibrates-to",
     "text": "Trust thyself: every heart vibrates to that iron string.",
+    "meaning": "Believe in yourself. Your own sense of things is worth hearing.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -520,6 +1434,7 @@
   {
     "id": "g2944-happy-is-the-house-that-shelters",
     "text": "Happy is the house that shelters a friend!",
+    "meaning": "A home where friends are welcome is a happy home.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -527,6 +1442,95 @@
   {
     "id": "g2944-what-i-must-do-is-all",
     "text": "What I must do is all that concerns me, not what the people think.",
+    "meaning": "Do what you know is right without worrying what others will say.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-a-foolish-consistency-is-the-hobgoblin",
+    "text": "A foolish consistency is the hobgoblin of little minds.",
+    "meaning": "It is fine to change your mind when you learn something new.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-insist-on-yourself-never-imitate",
+    "text": "Insist on yourself; never imitate.",
+    "meaning": "You have something of your own to offer, so don’t be a copy.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-better-be-a-nettle-in-the",
+    "text": "Better be a nettle in the side of your friend than his echo.",
+    "meaning": "A friend who tells you the truth is worth more than one who always agrees.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-the-essence-of-friendship-is-entireness",
+    "text": "The essence of friendship is entireness, a total magnanimity and trust.",
+    "meaning": "Friendship asks us to be generous and to trust completely.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-all-mankind-love-a-lover",
+    "text": "All mankind love a lover.",
+    "meaning": "Seeing someone in love makes the rest of us happy too.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-it-is-easy-in-the-world",
+    "text": "It is easy in the world to live after the world’s opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude.",
+    "meaning": "The hard and lovely thing is to stay yourself, kindly, among other people.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-for-every-thing-you-have-missed",
+    "text": "For every thing you have missed, you have gained something else; and for every thing you gain, you lose something.",
+    "meaning": "Every loss brings something, and every gain costs something.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-though-we-travel-the-world-over",
+    "text": "Though we travel the world over to find the beautiful, we must carry it with us, or we find it not.",
+    "meaning": "Beauty depends on how we look as much as on where we go.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-our-strength-grows-out-of-our",
+    "text": "Our strength grows out of our weakness.",
+    "meaning": "The places where we struggle are often where we learn to be strong.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-let-us-be-silent-so-we",
+    "text": "Let us be silent,—so we may hear the whisper of the gods.",
+    "meaning": "Quiet lets us hear what matters most.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-the-ancestor-of-every-action-is",
+    "text": "The ancestor of every action is a thought.",
+    "meaning": "What we do begins with what we let ourselves think about.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: First Series",
     "verified": true
@@ -534,6 +1538,7 @@
   {
     "id": "g2945-the-only-gift-is-a-portion",
     "text": "The only gift is a portion of thyself.",
+    "meaning": "A gift means most when there is something of you in it.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: Second Series",
     "verified": true
@@ -541,6 +1546,7 @@
   {
     "id": "g2945-rings-and-other-jewels-are-not",
     "text": "Rings and other jewels are not gifts, but apologies for gifts.",
+    "meaning": "Expensive presents can’t take the place of your time and care.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: Second Series",
     "verified": true
@@ -548,6 +1554,7 @@
   {
     "id": "g2945-the-reward-of-a-thing-well",
     "text": "The reward of a thing well done, is to have done it.",
+    "meaning": "Doing something well is satisfying, even if no one rewards you for it.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: Second Series",
     "verified": true
@@ -555,13 +1562,55 @@
   {
     "id": "g2945-to-fill-the-hour-that-is",
     "text": "To fill the hour,—that is happiness.",
+    "meaning": "Happiness can be as simple as using the present hour well.",
     "author": "Ralph Waldo Emerson",
     "source": "Essays: Second Series",
     "verified": true
   },
   {
+    "id": "g2945-since-our-office-is-with-moments",
+    "text": "Since our office is with moments, let us husband them.",
+    "meaning": "We only ever live in moments, so use them carefully.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-five-minutes-of-today-are-worth",
+    "text": "Five minutes of today are worth as much to me as five minutes in the next millennium.",
+    "meaning": "Today is as valuable as any day to come.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-the-years-teach-much-which-the",
+    "text": "The years teach much which the days never know.",
+    "meaning": "Some lessons only make sense when we look back over a long time.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-patience-and-patience-we-shall-win",
+    "text": "Patience and patience, we shall win at the last.",
+    "meaning": "Keep going gently. Good things can take longer than we hope.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g3296-our-heart-is-restless-until-it",
+    "text": "Our heart is restless, until it repose in Thee.",
+    "meaning": "Augustine says our deepest longing only finds rest in God.",
+    "author": "Saint Augustine",
+    "source": "Confessions, translated by E. B. Pusey",
+    "verified": true
+  },
+  {
     "id": "g3330-recompense-injury-with-justice-and-recompense",
     "text": "Recompense injury with justice, and recompense kindness with kindness.",
+    "meaning": "Treat those who hurt you fairly, and those who help you kindly.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -569,6 +1618,7 @@
   {
     "id": "g3330-what-you-do-not-want-done",
     "text": "What you do not want done to yourself, do not do to others.",
+    "meaning": "Before you act, ask how you would feel if it were done to you.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -576,6 +1626,7 @@
   {
     "id": "g3330-the-superior-man-is-modest-in",
     "text": "The superior man is modest in his speech, but exceeds in his actions.",
+    "meaning": "Let what you do say more than what you claim.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -583,6 +1634,7 @@
   {
     "id": "g3330-to-see-what-is-right-and",
     "text": "To see what is right and not to do it is want of courage.",
+    "meaning": "Knowing what is right isn’t enough. It takes courage to do it.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -590,6 +1642,7 @@
   {
     "id": "g3330-is-it-not-delightful-to-have",
     "text": "Is it not delightful to have friends coming from distant quarters?",
+    "meaning": "It is a joy when friends make the effort to visit.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -597,6 +1650,7 @@
   {
     "id": "g3330-i-will-not-be-afflicted-at",
     "text": "I will not be afflicted at men’s not knowing me; I will be afflicted that I do not know men.",
+    "meaning": "Try to understand others before worrying whether they notice you.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -604,6 +1658,7 @@
   {
     "id": "g3330-he-who-speaks-without-modesty-will",
     "text": "He who speaks without modesty will find it difficult to make his words good.",
+    "meaning": "Big talk is hard to live up to, so speak modestly.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -611,6 +1666,7 @@
   {
     "id": "g3330-if-a-man-take-no-thought",
     "text": "If a man take no thought about what is distant, he will find sorrow near at hand.",
+    "meaning": "Think ahead a little, or trouble may catch you by surprise.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -618,6 +1674,7 @@
   {
     "id": "g3330-he-who-requires-much-from-himself",
     "text": "He who requires much from himself and little from others, will keep himself from being the object of resentment.",
+    "meaning": "Expect a lot of yourself and be gentle with others, and people won’t resent you.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -625,6 +1682,7 @@
   {
     "id": "g3330-to-have-faults-and-not-to",
     "text": "To have faults and not to reform them,—this, indeed, should be pronounced having faults.",
+    "meaning": "Having faults is normal. The real mistake is not trying to fix them.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -632,6 +1690,7 @@
   {
     "id": "g3330-when-we-see-men-of-worth",
     "text": "When we see men of worth, we should think of equalling them.",
+    "meaning": "When you meet a good person, let them inspire you.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -639,6 +1698,87 @@
   {
     "id": "g3330-they-who-know-the-truth-are",
     "text": "They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.",
+    "meaning": "Knowing something is good, loving it is better, and enjoying it is best of all.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-learning-without-thought-is-labour-lost",
+    "text": "Learning without thought is labour lost; thought without learning is perilous.",
+    "meaning": "We need both: to study, and to think about what we study.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-the-cautious-seldom-err",
+    "text": "The cautious seldom err.",
+    "meaning": "Taking a little care first saves a lot of trouble later.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-virtue-is-not-left-to-stand",
+    "text": "Virtue is not left to stand alone. He who practises it will have neighbors.",
+    "meaning": "Live well and you will find good people beside you.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-when-you-know-a-thing-to",
+    "text": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it;—this is knowledge.",
+    "meaning": "Being wise includes saying “I don’t know” when you don’t.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-the-firm-the-enduring-the-simple",
+    "text": "The firm, the enduring, the simple, and the modest are near to virtue.",
+    "meaning": "Goodness tends to be steady and quiet, not showy.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-the-man-of-virtue-makes-the",
+    "text": "The man of virtue makes the difficulty to be overcome his first business, and success only a subsequent consideration.",
+    "meaning": "Put your effort into the hard part, and let the result follow.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-by-nature-men-are-nearly-alike",
+    "text": "By nature, men are nearly alike; by practice, they get to be wide apart.",
+    "meaning": "We start out much the same. Our habits are what make us different.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-the-reason-why-the-ancients-did",
+    "text": "The reason why the ancients did not readily give utterance to their words, was that they feared lest their actions should not come up to them.",
+    "meaning": "Speak carefully, so you can live up to what you say.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-he-acts-before-he-speaks-and",
+    "text": "He acts before he speaks, and afterwards speaks according to his actions.",
+    "meaning": "Do the thing first, then talk about it.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-with-coarse-rice-to-eat-with",
+    "text": "With coarse rice to eat, with water to drink, and my bended arm for a pillow;—I have still joy in the midst of these things.",
+    "meaning": "Joy doesn’t depend on comfort. It can live in a very simple life.",
     "author": "Confucius",
     "source": "The Analects, translated by James Legge",
     "verified": true
@@ -646,6 +1786,7 @@
   {
     "id": "g3794-how-much-better-is-it-to",
     "text": "How much better is it to join kind words to kind actions, and to enhance the value of our gifts by a civil and gracious commendation of them!",
+    "meaning": "A kind word makes a kind act mean much more.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -653,6 +1794,7 @@
   {
     "id": "g3794-how-sweet-how-precious-is-a",
     "text": "How sweet, how precious is a gift, when he who gives does not permit himself to be thanked, and when while he gives he forgets that he has given!",
+    "meaning": "The sweetest gifts are given quietly and then forgotten by the giver.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -660,6 +1802,7 @@
   {
     "id": "g3794-he-who-intends-to-be-grateful",
     "text": "He who intends to be grateful, let him think how he shall repay a kindness while he is receiving it.",
+    "meaning": "When someone helps you, start thinking about how you can help them back.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -667,6 +1810,7 @@
   {
     "id": "g3794-do-not-grow-weary-perform-your",
     "text": "Do not grow weary, perform your duty, and act as becomes a good man.",
+    "meaning": "Keep doing your part, even when you are tired of trying.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -674,6 +1818,7 @@
   {
     "id": "g3794-even-wild-beasts-feel-kindness-nor",
     "text": "Even wild beasts feel kindness, nor is there any animal so savage that good treatment will not tame it and win love from it.",
+    "meaning": "Gentleness can reach almost anyone, even those who seem hard.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -681,6 +1826,23 @@
   {
     "id": "g3794-no-one-writes-down-his-gifts",
     "text": "No one writes down his gifts in a ledger, or like a grasping creditor demands repayment to the day and hour.",
+    "meaning": "Don’t keep a list of what people owe you for your kindness.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-there-is-no-benefit-so-great",
+    "text": "There is no benefit so great that spitefulness can pick no holes in it, none so paltry that it cannot be made more of by friendly interpretation.",
+    "meaning": "Receive small kindnesses warmly, and don’t look for faults in big ones.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-it-does-not-matter-what-the",
+    "text": "It does not matter what the gift was, unless it be given and received with good will.",
+    "meaning": "The spirit behind a gift matters more than the gift.",
     "author": "Seneca",
     "source": "On Benefits, translated by Aubrey Stewart",
     "verified": true
@@ -688,6 +1850,7 @@
   {
     "id": "g4507-the-strong-calm-man-is-always",
     "text": "The strong, calm man is always loved and revered.",
+    "meaning": "People trust and love someone who stays calm and steady.",
     "author": "James Allen",
     "source": "As a Man Thinketh",
     "verified": true
@@ -695,6 +1858,7 @@
   {
     "id": "g4507-dream-lofty-dreams-and-as-you",
     "text": "Dream lofty dreams, and as you dream, so shall you become.",
+    "meaning": "Aim high, because the dreams you hold on to help shape you.",
     "author": "James Allen",
     "source": "As a Man Thinketh",
     "verified": true
@@ -702,6 +1866,55 @@
   {
     "id": "g4507-he-who-has-conquered-doubt-and",
     "text": "He who has conquered doubt and fear has conquered failure.",
+    "meaning": "Beating doubt and fear is half the work of beating failure.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-as-he-thinks-so-he-is",
+    "text": "As he thinks, so he is; as he continues to think, so he remains.",
+    "meaning": "Our usual thoughts shape us, so changing them can change us.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-cherish-your-visions-cherish-your-ideals",
+    "text": "Cherish your visions; cherish your ideals.",
+    "meaning": "Hold on to your hopes and the values behind them.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-calmness-of-mind-is-one-of",
+    "text": "Calmness of mind is one of the beautiful jewels of wisdom.",
+    "meaning": "Staying calm is a sign of wisdom, and it can be learned.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-self-control-is-strength-right-thought",
+    "text": "Self-control is strength; Right Thought is mastery; Calmness is power.",
+    "meaning": "Real power begins with governing yourself.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-the-dreamers-are-the-saviours-of",
+    "text": "The dreamers are the saviours of the world.",
+    "meaning": "The world moves forward because some people imagine something better.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-the-oak-sleeps-in-the-acorn",
+    "text": "The oak sleeps in the acorn; the bird waits in the egg.",
+    "meaning": "Great things begin small and hidden, so give them time.",
     "author": "James Allen",
     "source": "As a Man Thinketh",
     "verified": true
@@ -709,6 +1922,7 @@
   {
     "id": "g6524-by-plucking-her-petals-you-do",
     "text": "By plucking her petals you do not gather the beauty of the flower.",
+    "meaning": "Some beauty is lost when we try to own it or take it apart.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -716,6 +1930,7 @@
   {
     "id": "g6524-we-come-nearest-to-the-great",
     "text": "We come nearest to the great when we are great in humility.",
+    "meaning": "The humbler we are, the closer we come to real greatness.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -723,6 +1938,7 @@
   {
     "id": "g6524-if-you-shed-tears-when-you",
     "text": "If you shed tears when you miss the sun, you also miss the stars.",
+    "meaning": "If you only grieve for what is gone, you may miss the good that is still here.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -730,6 +1946,7 @@
   {
     "id": "g6524-let-life-be-beautiful-like-summer",
     "text": "Let life be beautiful like summer flowers and death like autumn leaves.",
+    "meaning": "Live fully while you can, and let the end come gently and naturally.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -737,6 +1954,7 @@
   {
     "id": "g6524-he-who-wants-to-do-good",
     "text": "He who wants to do good knocks at the gate; he who loves finds the gate open.",
+    "meaning": "Doing good out of duty is hard work, but love makes it come easily.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -744,6 +1962,7 @@
   {
     "id": "g6524-do-not-linger-to-gather-flowers",
     "text": "Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.",
+    "meaning": "Don’t cling to the good moments. Keep going and you will meet more.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -751,6 +1970,7 @@
   {
     "id": "g6524-god-grows-weary-of-great-kingdoms",
     "text": "God grows weary of great kingdoms, but never of little flowers.",
+    "meaning": "Power fades, but small and lovely things never stop mattering.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -758,6 +1978,7 @@
   {
     "id": "g6524-love-is-life-in-its-fulness",
     "text": "Love is life in its fulness like the cup with its wine.",
+    "meaning": "Love is what fills a life, as wine fills a cup.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -765,6 +1986,7 @@
   {
     "id": "g6524-kicks-only-raise-dust-and-not",
     "text": "Kicks only raise dust and not crops from the earth.",
+    "meaning": "Anger and force stir things up but don’t help anything grow.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -772,6 +1994,7 @@
   {
     "id": "g6524-the-leaf-becomes-flower-when-it",
     "text": "The leaf becomes flower when it loves.",
+    "meaning": "Love helps us become the best version of ourselves.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -779,6 +2002,7 @@
   {
     "id": "g6524-we-live-in-this-world-when",
     "text": "We live in this world when we love it.",
+    "meaning": "We only feel truly at home in the world when we love it.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -786,6 +2010,7 @@
   {
     "id": "g6524-be-still-my-heart-these-great",
     "text": "Be still, my heart, these great trees are prayers.",
+    "meaning": "Stop for a moment near something living and let it calm you.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -793,6 +2018,7 @@
   {
     "id": "g6524-they-throw-their-shadows-before-them",
     "text": "They throw their shadows before them who carry their lantern on their back.",
+    "meaning": "Keep your light in front of you. If you leave it behind, you walk in your own shadow.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
@@ -800,13 +2026,167 @@
   {
     "id": "g6524-if-you-shut-your-door-to",
     "text": "If you shut your door to all errors truth will be shut out.",
+    "meaning": "If you never risk being wrong, you will never find out what is true.",
     "author": "Rabindranath Tagore",
     "source": "Stray Birds",
     "verified": true
   },
   {
+    "id": "g6524-we-read-the-world-wrong-and",
+    "text": "We read the world wrong and say that it deceives us.",
+    "meaning": "When life disappoints us, it may be our reading of it that needs another look.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-bird-wishes-it-were-a",
+    "text": "The bird wishes it were a cloud. The cloud wishes it were a bird.",
+    "meaning": "We often want the life someone else has, while they may be wanting ours.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-every-child-comes-with-the-message",
+    "text": "Every child comes with the message that God is not yet discouraged of man.",
+    "meaning": "Each new life is a sign of hope, whatever state the world is in.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-great-earth-makes-herself-hospitable",
+    "text": "The great earth makes herself hospitable with the help of the grass.",
+    "meaning": "Small, humble things are often what make a place feel welcoming.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-rest-belongs-to-the-work-as",
+    "text": "Rest belongs to the work as the eyelids to the eyes.",
+    "meaning": "Rest isn’t the opposite of work. It is part of doing it well.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-what-you-are-you-do-not",
+    "text": "What you are you do not see, what you see is your shadow.",
+    "meaning": "It is hard to see ourselves clearly, so the people close to us can help.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-sparrow-is-sorry-for-the",
+    "text": "The sparrow is sorry for the peacock at the burden of its tail.",
+    "meaning": "What looks like a blessing can also be a weight, and a simple life has its freedom.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-never-be-afraid-of-the-moments",
+    "text": "Never be afraid of the moments—thus sings the voice of the everlasting.",
+    "meaning": "Don’t fear the time passing. Each moment is part of something larger.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-roots-below-the-earth-claim",
+    "text": "The roots below the earth claim no rewards for making the branches fruitful.",
+    "meaning": "The best help is often hidden and asks for no credit.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-roots-are-the-branches-down-in",
+    "text": "Roots are the branches down in the earth. Branches are roots in the air.",
+    "meaning": "What people see and what holds them up are two parts of the same life.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-when-we-rejoice-in-our-fulness",
+    "text": "When we rejoice in our fulness, then we can part with our fruits with joy.",
+    "meaning": "Giving comes easily when we first notice how much we already have.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-a-mind-all-logic-is-like",
+    "text": "A mind all logic is like a knife all blade. It makes the hand bleed that uses it.",
+    "meaning": "Being right isn’t enough. Without warmth, clever thinking can hurt you and others.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-stars-are-not-afraid-to",
+    "text": "The stars are not afraid to appear like fireflies.",
+    "meaning": "You don’t need to look important to be great.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-life-finds-its-wealth-by-the",
+    "text": "Life finds its wealth by the claims of the world, and its worth by the claims of love.",
+    "meaning": "Work may fill our days, but loving people is what gives them value.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-man-does-not-reveal-himself-in",
+    "text": "Man does not reveal himself in his history, he struggles up through it.",
+    "meaning": "Your past isn’t the whole of you. You are still growing through it.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-life-has-become-richer-by-the",
+    "text": "Life has become richer by the love that has been lost.",
+    "meaning": "Even love that ends leaves us with more than we had before it.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-man-is-a-born-child-his",
+    "text": "Man is a born child, his power is the power of growth.",
+    "meaning": "We are never finished. Our real strength is that we can keep learning.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6688-we-could-never-have-loved-the",
+    "text": "We could never have loved the earth so well if we had had no childhood in it.",
+    "meaning": "The places we knew as children stay dear to us all our lives.",
+    "author": "George Eliot",
+    "source": "The Mill on the Floss",
+    "verified": true
+  },
+  {
+    "id": "g7164-where-the-mind-is-without-fear",
+    "text": "Where the mind is without fear and the head is held high.",
+    "meaning": "A hope for a place where people can think freely and live with dignity.",
+    "author": "Rabindranath Tagore",
+    "source": "Gitanjali",
+    "verified": true
+  },
+  {
     "id": "g8545-life-is-short-and-we-have",
     "text": "Life is short and we have never too much time for gladdening the hearts of those who are traveling the dark journey with us. Oh, be swift to love, make haste to be kind!",
+    "meaning": "We don’t have long together, so be quick to love and be kind.",
     "author": "Henri-Frédéric Amiel",
     "source": "Journal, translated by Mrs. Humphry Ward",
     "verified": true
@@ -814,6 +2194,47 @@
   {
     "id": "g8545-kindness-is-the-principle-of-tact",
     "text": "Kindness is the principle of tact, and respect for others the first condition of savoir-vivre.",
+    "meaning": "Good manners start with kindness and respect for other people.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-the-man-who-insists-upon-seeing",
+    "text": "The man who insists upon seeing with perfect clearness before he decides, never decides.",
+    "meaning": "You will never know everything first, so at some point you have to choose.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-learn-to-limit-yourself-to-content",
+    "text": "Learn to limit yourself, to content yourself with some definite thing, and some definite work.",
+    "meaning": "Choosing one thing and staying with it brings peace.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-every-life-is-a-profession-of",
+    "text": "Every life is a profession of faith, and exercises an inevitable and silent propaganda.",
+    "meaning": "The way you live is always teaching someone something.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-to-hope-always-like-god-to",
+    "text": "To hope always, like God; to love always—this is duty.",
+    "meaning": "Keep hoping and keep loving. That is the work.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-order-means-light-and-peace",
+    "text": "Order means light and peace.",
+    "meaning": "A little order in your day can bring calm.",
     "author": "Henri-Frédéric Amiel",
     "source": "Journal, translated by Mrs. Humphry Ward",
     "verified": true
@@ -821,6 +2242,7 @@
   {
     "id": "g9105-we-promise-according-to-our-hopes",
     "text": "We promise according to our hopes; we perform according to our fears.",
+    "meaning": "We promise when we are hopeful, but fear often decides what we actually do.",
     "author": "François de La Rochefoucauld",
     "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
     "verified": true
@@ -828,13 +2250,111 @@
   {
     "id": "g9105-however-rare-true-love-is-true",
     "text": "However rare true love is, true friendship is rarer.",
+    "meaning": "A true friend is even rarer than true love, so value the ones you have.",
     "author": "François de La Rochefoucauld",
     "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
     "verified": true
   },
   {
+    "id": "g9105-perfect-valour-is-to-do-without",
+    "text": "Perfect valour is to do without witnesses what one would do before all the world.",
+    "meaning": "Real courage is doing the right thing when nobody will ever know.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-before-strongly-desiring-anything-we-should",
+    "text": "Before strongly desiring anything we should examine what happiness he has who possesses it.",
+    "meaning": "Look at whether the thing you want has made its owners happy.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-absence-extinguishes-small-passions-and-increases",
+    "text": "Absence extinguishes small passions and increases great ones, as the wind will blow out a candle, and blow in a fire.",
+    "meaning": "Distance shows how strong a love is. Weak feelings fade and deep ones grow.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-we-should-not-judge-of-a",
+    "text": "We should not judge of a man’s merit by his great abilities, but by the use he makes of them.",
+    "meaning": "Talent matters less than what you do with it.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-quarrels-would-not-last-long-if",
+    "text": "Quarrels would not last long if the fault was only on one side.",
+    "meaning": "Most long arguments need both people to own their part.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-we-easily-forget-those-faults-which",
+    "text": "We easily forget those faults which are known only to ourselves.",
+    "meaning": "It is worth remembering the mistakes that no one else has seen.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-if-we-had-no-faults-we",
+    "text": "If we had no faults we should not take so much pleasure in noting those of others.",
+    "meaning": "Enjoying someone’s faults may be a hint about our own.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-few-are-sufficiently-wise-to-prefer",
+    "text": "Few are sufficiently wise to prefer censure which is useful to praise which is treacherous.",
+    "meaning": "Honest criticism helps more than flattery, even though it is harder to hear.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g12242-if-i-can-stop-one-heart",
+    "text": "If I can stop one heart from breaking, I shall not live in vain.",
+    "meaning": "Helping even one person makes a life worthwhile.",
+    "author": "Emily Dickinson",
+    "source": "Poems",
+    "verified": true
+  },
+  {
+    "id": "g12242-we-never-know-how-high-we",
+    "text": "We never know how high we are Till we are called to rise.",
+    "meaning": "Hard moments can show us strength we didn’t know we had.",
+    "author": "Emily Dickinson",
+    "source": "Poems",
+    "verified": true
+  },
+  {
+    "id": "g12242-there-is-no-frigate-like-a",
+    "text": "There is no frigate like a book To take us lands away.",
+    "meaning": "A book can carry you further than any ship.",
+    "author": "Emily Dickinson",
+    "source": "Poems",
+    "verified": true
+  },
+  {
+    "id": "g12242-not-knowing-when-the-dawn-will",
+    "text": "Not knowing when the dawn will come I open every door.",
+    "meaning": "Good things can arrive without warning, so stay open to them.",
+    "author": "Emily Dickinson",
+    "source": "Poems",
+    "verified": true
+  },
+  {
     "id": "g15877-be-not-ashamed-to-be-helped",
     "text": "Be not ashamed to be helped; for it is thy business to do thy duty like a soldier in the assault on a town.",
+    "meaning": "Asking for help isn’t shameful. It helps you get the job done.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -842,6 +2362,7 @@
   {
     "id": "g15877-it-is-peculiar-to-man-to",
     "text": "It is peculiar to man to love even those who do wrong.",
+    "meaning": "People are able to love even those who have wronged them.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -849,6 +2370,7 @@
   {
     "id": "g15877-such-as-are-thy-habitual-thoughts",
     "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+    "meaning": "The thoughts you repeat slowly colour who you are, so choose them well.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -856,6 +2378,7 @@
   {
     "id": "g15877-no-longer-talk-at-all-about",
     "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+    "meaning": "Don’t spend your time discussing goodness. Just be good.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -863,6 +2386,7 @@
   {
     "id": "g15877-if-it-is-not-right-do",
     "text": "If it is not right, do not do it: if it is not true, do not say it.",
+    "meaning": "A simple rule: do only what is right and say only what is true.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -870,6 +2394,7 @@
   {
     "id": "g15877-when-thou-wishest-to-delight-thyself",
     "text": "When thou wishest to delight thyself, think of the virtues of those who live with thee.",
+    "meaning": "To cheer yourself up, think of what you admire in the people around you.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -877,6 +2402,7 @@
   {
     "id": "g15877-do-not-act-as-if-thou",
     "text": "Do not act as if thou wert going to live ten thousand years.",
+    "meaning": "Life is short, so don’t put off what matters.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -884,6 +2410,7 @@
   {
     "id": "g15877-men-exist-for-the-sake-of",
     "text": "Men exist for the sake of one another. Teach them then, or bear with them.",
+    "meaning": "We are here for each other, so help people learn or be patient with them.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -891,6 +2418,7 @@
   {
     "id": "g15877-think-not-so-much-of-what",
     "text": "Think not so much of what thou hast not as of what thou hast.",
+    "meaning": "Be grateful for what you have before counting what you lack.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -898,6 +2426,7 @@
   {
     "id": "g15877-look-within-within-is-the-fountain",
     "text": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+    "meaning": "There is goodness inside you, and it keeps coming if you keep looking.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -905,6 +2434,7 @@
   {
     "id": "g15877-that-which-is-not-good-for",
     "text": "That which is not good for the swarm, neither is it good for the bee.",
+    "meaning": "What hurts the group hurts each person in it too.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -912,6 +2442,63 @@
   {
     "id": "g15877-very-little-indeed-is-necessary-for",
     "text": "Very little indeed is necessary for living a happy life.",
+    "meaning": "It takes very little to be happy.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-nowhere-either-with-more-quiet-or",
+    "text": "Nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul.",
+    "meaning": "You can find calm inside yourself, without going anywhere.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-let-not-future-things-disturb-thee",
+    "text": "Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things.",
+    "meaning": "You will meet tomorrow’s problems with the same good sense you have today.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-adapt-thyself-to-the-things-with",
+    "text": "Adapt thyself to the things with which thy lot has been cast.",
+    "meaning": "Work with the life you have been given instead of fighting it.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-he-often-acts-unjustly-who-does",
+    "text": "He often acts unjustly who does not do a certain thing; not only he who does a certain thing.",
+    "meaning": "Staying silent or doing nothing can also be a wrong.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-occupy-thyself-with-few-things-says",
+    "text": "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil.",
+    "meaning": "Peace often comes from doing fewer things and doing them well.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-how-easy-it-is-to-repel",
+    "text": "How easy it is to repel and to wipe away every impression which is troublesome or unsuitable, and immediately to be in all tranquillity.",
+    "meaning": "You can let a troubling thought pass and come back to calm.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-the-art-of-life-is-more",
+    "text": "The art of life is more like the wrestler’s art than the dancer’s.",
+    "meaning": "Life rarely follows the steps we planned, so be ready to meet surprises.",
     "author": "Marcus Aurelius",
     "source": "Thoughts, translated by George Long",
     "verified": true
@@ -919,6 +2506,7 @@
   {
     "id": "g16739-i-wonder-why-it-is-that",
     "text": "I wonder why it is that we are not all kinder than we are?",
+    "meaning": "It costs us little to be kinder, so why not start today?",
     "author": "Henry Drummond",
     "source": "The Greatest Thing in the World",
     "verified": true
@@ -926,6 +2514,7 @@
   {
     "id": "g16739-there-is-no-happiness-in-having",
     "text": "There is no happiness in having or in getting, but only in giving.",
+    "meaning": "Happiness comes less from getting things and more from giving.",
     "author": "Henry Drummond",
     "source": "The Greatest Thing in the World",
     "verified": true
@@ -933,6 +2522,7 @@
   {
     "id": "g16739-you-will-find-as-you-look",
     "text": "You will find as you look back upon your life that the moments that stand out, the moments when you have really lived, are the moments when you have done things in a spirit of love.",
+    "meaning": "The moments you remember most will be the ones when you acted out of love.",
     "author": "Henry Drummond",
     "source": "The Greatest Thing in the World",
     "verified": true
@@ -940,6 +2530,31 @@
   {
     "id": "g16739-to-love-abundantly-is-to-live",
     "text": "To love abundantly is to live abundantly, and to love forever is to live forever.",
+    "meaning": "The more you love, the more fully you live.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-life-is-not-a-holiday-but",
+    "text": "Life is not a holiday, but an education.",
+    "meaning": "Hard days make more sense when we see life as a place to learn.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-without-distinction-without-calculation-without-procrastination",
+    "text": "Without distinction, without calculation, without procrastination, love.",
+    "meaning": "Love everyone, don’t keep count, and don’t put it off.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-lose-no-chance-of-giving-pleasure",
+    "text": "Lose no chance of giving pleasure.",
+    "meaning": "Take every small chance to make someone happy.",
     "author": "Henry Drummond",
     "source": "The Greatest Thing in the World",
     "verified": true
@@ -947,13 +2562,31 @@
   {
     "id": "g18269-the-heart-has-its-reasons-which",
     "text": "The heart has its reasons, which reason does not know.",
+    "meaning": "Feelings can be true even when we can’t explain them.",
     "author": "Blaise Pascal",
     "source": "Pensées, translated by W. F. Trotter",
     "verified": true
   },
   {
+    "id": "g18269-man-is-but-a-reed-the",
+    "text": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+    "meaning": "We are fragile, but our minds make us remarkable.",
+    "author": "Blaise Pascal",
+    "source": "Pensées, translated by W. F. Trotter",
+    "verified": true
+  },
+  {
+    "id": "g19942-let-us-cultivate-our-garden",
+    "text": "Let us cultivate our garden.",
+    "meaning": "Look after the part of the world that is in your care.",
+    "author": "Voltaire",
+    "source": "Candide",
+    "verified": true
+  },
+  {
     "id": "g20203-resolve-to-perform-what-you-ought",
     "text": "Resolve to perform what you ought; perform without fail what you resolve.",
+    "meaning": "Decide to do what you should, and then really do what you decided.",
     "author": "Benjamin Franklin",
     "source": "Autobiography",
     "verified": true
@@ -961,6 +2594,47 @@
   {
     "id": "g20203-human-felicity-is-produced-not-so",
     "text": "Human felicity is produced not so much by great pieces of good fortune that seldom happen, as by little advantages that occur every day.",
+    "meaning": "Happiness is built from small good things each day more than from rare big luck.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-speak-not-but-what-may-benefit",
+    "text": "Speak not but what may benefit others or yourself; avoid trifling conversation.",
+    "meaning": "Before you speak, ask if it will do anyone good.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-let-all-your-things-have-their",
+    "text": "Let all your things have their places; let each part of your business have its time.",
+    "meaning": "A place for each thing and a time for each task makes life calmer.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-be-not-disturbed-at-trifles-or",
+    "text": "Be not disturbed at trifles, or at accidents common or unavoidable.",
+    "meaning": "Save your energy. Small annoyances and accidents happen to everyone.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-think-innocently-and-justly",
+    "text": "Think innocently and justly.",
+    "meaning": "Assume the best of people, and be fair to them in your own mind.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-he-that-has-once-done-you",
+    "text": "He that has once done you a kindness will be more ready to do you another, than he whom you yourself have obliged.",
+    "meaning": "Let people help you. It can bring them closer to you.",
     "author": "Benjamin Franklin",
     "source": "Autobiography",
     "verified": true
@@ -968,6 +2642,7 @@
   {
     "id": "g31622-although-the-world-is-full-of",
     "text": "Although the world is full of suffering, it is full also of the overcoming of it.",
+    "meaning": "There is a lot of pain in the world, and also a lot of people getting through it.",
     "author": "Helen Keller",
     "source": "Optimism",
     "verified": true
@@ -975,6 +2650,7 @@
   {
     "id": "g31622-no-pessimist-ever-discovered-the-secrets",
     "text": "No pessimist ever discovered the secrets of the stars, or sailed to an uncharted land, or opened a new heaven to the human spirit.",
+    "meaning": "You need hope to discover anything new.",
     "author": "Helen Keller",
     "source": "Optimism",
     "verified": true
@@ -982,6 +2658,7 @@
   {
     "id": "g31622-optimism-is-the-faith-that-leads",
     "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+    "meaning": "Hope gives us the strength to begin and to keep going.",
     "author": "Helen Keller",
     "source": "Optimism",
     "verified": true
@@ -989,6 +2666,7 @@
   {
     "id": "g31622-the-highest-result-of-education-is",
     "text": "The highest result of education is tolerance.",
+    "meaning": "Learning should make us more accepting of other people.",
     "author": "Helen Keller",
     "source": "Optimism",
     "verified": true
@@ -996,6 +2674,23 @@
   {
     "id": "g31622-i-love-the-good-that-others",
     "text": "I love the good that others do; for their activity is an assurance that whether I can help or not, the true and the good will stand sure.",
+    "meaning": "Be glad when others do good, because you don’t have to fix everything alone.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-my-share-in-the-work-of",
+    "text": "My share in the work of the world may be limited; but the fact that it is work makes it precious.",
+    "meaning": "Your part may be small, but it still matters.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-i-demand-that-the-world-be",
+    "text": "I demand that the world be good, and lo, it obeys.",
+    "meaning": "When we look for good in the world, we start to find it.",
     "author": "Helen Keller",
     "source": "Optimism",
     "verified": true
@@ -1003,6 +2698,7 @@
   {
     "id": "g45109-men-are-disturbed-not-by-things",
     "text": "Men are disturbed not by things, but by the views which they take of things.",
+    "meaning": "It is often our view of a thing that upsets us, more than the thing itself.",
     "author": "Epictetus",
     "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
     "verified": true
@@ -1010,6 +2706,23 @@
   {
     "id": "g45109-demand-not-that-events-should-happen",
     "text": "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.",
+    "meaning": "You can’t control everything that happens, but accepting it brings peace.",
+    "author": "Epictetus",
+    "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
+    "verified": true
+  },
+  {
+    "id": "g45109-never-proclaim-yourself-a-philosopher-nor",
+    "text": "Never proclaim yourself a philosopher, nor make much talk among the ignorant about your principles, but show them by actions.",
+    "meaning": "Let people see what you believe from how you live.",
+    "author": "Epictetus",
+    "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
+    "verified": true
+  },
+  {
+    "id": "g45109-if-you-would-improve-be-content",
+    "text": "If you would improve, be content to be thought foolish and dull with regard to externals.",
+    "meaning": "To grow, you have to care less about how you look to others.",
     "author": "Epictetus",
     "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
     "verified": true
@@ -1017,6 +2730,7 @@
   {
     "id": "g58585-you-give-but-little-when-you",
     "text": "You give but little when you give of your possessions. It is when you give of yourself that you truly give.",
+    "meaning": "Money is a small gift. Your time and attention are the real ones.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1024,6 +2738,7 @@
   {
     "id": "g58585-work-is-love-made-visible",
     "text": "Work is love made visible.",
+    "meaning": "When you work with care, people can feel your love in what you make.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1031,6 +2746,7 @@
   {
     "id": "g58585-your-friend-is-your-needs-answered",
     "text": "Your friend is your needs answered.",
+    "meaning": "A good friend gives you what your heart was missing.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1038,6 +2754,7 @@
   {
     "id": "g58585-let-there-be-spaces-in-your",
     "text": "Let there be spaces in your togetherness.",
+    "meaning": "Even close couples need some space to be themselves.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1045,6 +2762,7 @@
   {
     "id": "g58585-in-the-sweetness-of-friendship-let",
     "text": "In the sweetness of friendship let there be laughter, and sharing of pleasures.",
+    "meaning": "Friendship isn’t only for serious times. Laugh and have fun together.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1052,6 +2770,7 @@
   {
     "id": "g58585-in-the-dew-of-little-things",
     "text": "In the dew of little things the heart finds its morning and is refreshed.",
+    "meaning": "Small joys refresh the heart, so look out for them.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1059,6 +2778,7 @@
   {
     "id": "g58585-let-your-best-be-for-your",
     "text": "Let your best be for your friend.",
+    "meaning": "Give your friends your best, not just what is left over.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1066,6 +2786,7 @@
   {
     "id": "g58585-the-deeper-that-sorrow-carves-into",
     "text": "The deeper that sorrow carves into your being, the more joy you can contain.",
+    "meaning": "Great sadness can make room in us for great joy.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1073,6 +2794,7 @@
   {
     "id": "g58585-it-is-well-to-give-when",
     "text": "It is well to give when asked, but it is better to give unasked, through understanding.",
+    "meaning": "Notice what someone needs and help before they have to ask.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1080,6 +2802,7 @@
   {
     "id": "g58585-love-gives-naught-but-itself-and",
     "text": "Love gives naught but itself and takes naught but from itself.",
+    "meaning": "Love isn’t a trade. It gives itself and asks for nothing else.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1087,6 +2810,79 @@
   {
     "id": "g58585-your-daily-life-is-your-temple",
     "text": "Your daily life is your temple and your religion.",
+    "meaning": "What you do each day shows what you truly believe.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-you-pray-in-your-distress-and",
+    "text": "You pray in your distress and in your need; would that you might pray also in the fullness of your joy and in your days of abundance.",
+    "meaning": "Be as quick to give thanks in good times as you are to ask for help in hard ones.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-forget-not-that-the-earth-delights",
+    "text": "Forget not that the earth delights to feel your bare feet and the winds long to play with your hair.",
+    "meaning": "Go outside and enjoy the simple pleasure of being alive.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-beauty-is-eternity-gazing-at-itself",
+    "text": "Beauty is eternity gazing at itself in a mirror.",
+    "meaning": "When something beautiful stops us, we glimpse what lasts.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-your-joy-is-your-sorrow-unmasked",
+    "text": "Your joy is your sorrow unmasked.",
+    "meaning": "The things that make us happiest and saddest often come from the same place.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-think-not-you-can-direct-the",
+    "text": "Think not you can direct the course of love, for love, if it finds you worthy, directs your course.",
+    "meaning": "Love can’t be managed like a project. Let it change you.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-there-are-those-who-give-with",
+    "text": "There are those who give with joy, and that joy is their reward.",
+    "meaning": "When you love to give, the giving itself is enough.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-your-reason-and-your-passion-are",
+    "text": "Your reason and your passion are the rudder and the sails of your seafaring soul.",
+    "meaning": "You need feeling to move you and good sense to steer you.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-and-let-there-be-no-purpose",
+    "text": "And let there be no purpose in friendship save the deepening of the spirit.",
+    "meaning": "A true friend is not a means to something. The friendship is the point.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-love-one-another-but-make-not",
+    "text": "Love one another, but make not a bond of love.",
+    "meaning": "Love should hold people close without tying them down.",
     "author": "Kahlil Gibran",
     "source": "The Prophet",
     "verified": true
@@ -1094,6 +2890,7 @@
   {
     "id": "g64576-mankind-is-born-for-mutual-assistance",
     "text": "Mankind is born for mutual assistance, anger for mutual ruin.",
+    "meaning": "We do better helping each other than fighting.",
     "author": "Seneca",
     "source": "Minor Dialogues, translated by Aubrey Stewart",
     "verified": true
@@ -1101,6 +2898,7 @@
   {
     "id": "g64576-the-greatest-remedy-for-anger-is",
     "text": "The greatest remedy for anger is delay.",
+    "meaning": "When you are angry, wait before you act.",
     "author": "Seneca",
     "source": "Minor Dialogues, translated by Aubrey Stewart",
     "verified": true
@@ -1108,6 +2906,15 @@
   {
     "id": "g64576-courage-loves-a-lofty-path",
     "text": "Courage loves a lofty path.",
+    "meaning": "Courage often means choosing the harder and better way.",
+    "author": "Seneca",
+    "source": "Minor Dialogues, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g64576-fire-tries-gold-misfortune-tries-brave",
+    "text": "Fire tries gold, misfortune tries brave men.",
+    "meaning": "Trouble tests us, and shows what we are made of.",
     "author": "Seneca",
     "source": "Minor Dialogues, translated by Aubrey Stewart",
     "verified": true

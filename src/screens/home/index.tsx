@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppText } from '@/components/app-text';
 import { Backdrop } from '@/components/backdrop';
 import { Card } from '@/components/card';
+import { ExpandableCard } from '@/components/expandable-card';
 import { PressScale } from '@/components/press-scale';
 import { usePicks } from '@/picks/use-picks';
 import { colors, radius, spacing } from '@/theme';
@@ -14,6 +15,8 @@ import { greeting } from './greeting';
 import { InboxButton } from './inbox-button';
 import { MIC_BUTTON_SPACE, MicButton } from './mic-button';
 import { TodayCard } from './today-card';
+
+const capitalise = (word: string) => word.charAt(0).toUpperCase() + word.slice(1);
 
 /** `saved` changes each time a capture is saved, and brings up the message. */
 export function Home({ saved }: { saved?: string }) {
@@ -50,25 +53,57 @@ export function Home({ saved }: { saved?: string }) {
 
         {picks && (
           <>
-            <Card key={picks.quote.id} label="Quote of the day" tinted>
+            <ExpandableCard
+              key={picks.quote.id}
+              label="Quote of the day"
+              summary={picks.quote.text}
+              startOpen
+              tinted>
               <AppText variant="quote" selectable>
                 {picks.quote.text}
               </AppText>
               <AppText>
                 {picks.quote.author}, {picks.quote.source}
               </AppText>
-            </Card>
+              <View style={styles.inset}>
+                <AppText variant="label">What it may be saying</AppText>
+                <AppText variant="strong">{picks.quote.meaning}</AppText>
+              </View>
+            </ExpandableCard>
 
-            <Card key={picks.scripture.id} label="Scripture of the week">
+            <ExpandableCard
+              key={picks.word.id}
+              label="Word of the day"
+              summary={capitalise(picks.word.word)}>
+              <View>
+                <AppText variant="quote" selectable>
+                  {capitalise(picks.word.word)}
+                </AppText>
+                <AppText variant="label">{picks.word.partOfSpeech}</AppText>
+              </View>
+              <AppText variant="strong">{picks.word.meaning}</AppText>
+              <View style={styles.inset}>
+                <AppText variant="label">In a sentence</AppText>
+                <AppText variant="strong">{picks.word.example}</AppText>
+              </View>
+            </ExpandableCard>
+
+            <ExpandableCard
+              key={picks.scripture.id}
+              label="Scripture of the week"
+              summary={picks.scripture.reference}>
               <AppText variant="heading" selectable>
                 {picks.scripture.text}
               </AppText>
               <AppText>
                 {picks.scripture.reference}, {picks.scripture.translation}
               </AppText>
-            </Card>
+            </ExpandableCard>
 
-            <Card key={picks.lesson.id} label="Life lesson of the week">
+            <ExpandableCard
+              key={picks.lesson.id}
+              label="Life lesson of the week"
+              summary={picks.lesson.title}>
               <AppText variant="heading">{picks.lesson.title}</AppText>
               <AppText selectable>{picks.lesson.body}</AppText>
               <AppText variant="label">
@@ -78,12 +113,12 @@ export function Home({ saved }: { saved?: string }) {
                 <AppText variant="label">This week</AppText>
                 <AppText variant="strong">{picks.lesson.action}</AppText>
               </View>
-            </Card>
+            </ExpandableCard>
           </>
         )}
 
         {failed && (
-          <Card label="Quote, scripture and lesson">
+          <Card label="Quote, word, scripture and lesson">
             <AppText variant="heading">These didn’t load</AppText>
             <PressScale onPress={refresh} style={styles.inset}>
               <AppText variant="strong">Try again</AppText>

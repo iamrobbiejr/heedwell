@@ -2,18 +2,28 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 
-import { lessons, quotes, scriptures, type Lesson, type Quote, type Scripture } from '@/content';
+import {
+  lessons,
+  quotes,
+  scriptures,
+  words,
+  type Lesson,
+  type Quote,
+  type Scripture,
+  type Word,
+} from '@/content';
 
 import { addDays, msUntilMidnight } from './dates';
 import { getPicks } from './store';
 
 const ids = {
   quotes: quotes.map((quote) => quote.id),
+  words: words.map((word) => word.id),
   scriptures: scriptures.map((scripture) => scripture.id),
   lessons: lessons.map((lesson) => lesson.id),
 };
 
-export type Picks = { quote: Quote; scripture: Scripture; lesson: Lesson };
+export type Picks = { quote: Quote; word: Word; scripture: Scripture; lesson: Lesson };
 
 type State = { now: Date; picks: Picks | null; failed: boolean };
 
@@ -43,6 +53,7 @@ export function usePicks(dayOffset = 0) {
         failed: false,
         picks: {
           quote: quotes.find((quote) => quote.id === picked.quoteId)!,
+          word: words.find((word) => word.id === picked.wordId)!,
           scripture: scriptures.find((scripture) => scripture.id === picked.scriptureId)!,
           lesson: lessons.find((lesson) => lesson.id === picked.lessonId)!,
         },

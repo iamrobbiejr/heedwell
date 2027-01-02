@@ -16,9 +16,10 @@ it('keeps the picks of someone updating from the first version', async () => {
   `);
   await migrate(db);
   await migrate(db);
-  const ids = { quotes: ['q1', 'q2', 'q3'], scriptures: ['s1', 's2'], lessons: ['l1', 'l2'] };
+  const ids = { quotes: ['q1', 'q2', 'q3'], words: ['w1'], scriptures: ['s1', 's2'], lessons: ['l1', 'l2'] };
   expect(await getPicks(db, new Date(2027, 0, 5, 12), ids)).toEqual({
     quoteId: 'q3',
+    wordId: 'w1',
     scriptureId: 's2',
     lessonId: 'l1',
   });

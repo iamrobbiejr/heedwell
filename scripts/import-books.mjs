@@ -1,7 +1,7 @@
 // Writes src/content/quotes.json and src/content/lessons.json from public domain
 // books on Project Gutenberg.
 //
-// 1. Choose passages in scripts/book-passages.mjs
+// 1. Choose quotes in scripts/quote-passages.txt and lessons in scripts/book-passages.mjs
 // 2. node scripts/import-books.mjs path/to/an/empty/folder
 //
 // Missing books are downloaded into that folder as <number>.txt. A passage is
@@ -9,7 +9,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { books, lessons, quotes } from './book-passages.mjs';
+import { books, lessons } from './book-passages.mjs';
 
 const folder = process.argv[2];
 if (!folder) throw new Error('Pass a folder for the downloaded books');
@@ -75,18 +75,21 @@ async function find(number, passage) {
 const slug = (text) => text.toLowerCase().replace(/[^a-z]+/g, '-').split('-').filter(Boolean).slice(0, 6).join('-');
 
 const quoteEntries = [];
-for (const [number, passages] of Object.entries(quotes)) {
+const quoteLines = readFileSync(new URL('quote-passages.txt', import.meta.url), 'utf8').split(/\r?\n/);
+let number;
+for (const line of quoteLines.slice(quoteLines.findIndex((text) => text.startsWith('## ')))) {
+  if (line.startsWith('## ')) number = line.slice(3).trim();
+  if (!line.includes(' | ')) continue;
   const book = books[number];
-  for (const passage of passages) {
-    const [text, source = book.title] = Array.isArray(passage) ? passage : [passage];
-    quoteEntries.push({
-      id: `g${number}-${slug(text)}`,
-      text: await find(number, text),
-      author: book.author,
-      source: book.translator ? `${source}, translated by ${book.translator}` : source,
-      verified: true,
-    });
-  }
+  const [text, meaning, source = book.title] = line.split(' | ');
+  quoteEntries.push({
+    id: `g${number}-${slug(text)}`,
+    text: await find(number, text),
+    meaning: typeset(meaning),
+    author: book.author,
+    source: book.translator ? `${source}, translated by ${book.translator}` : source,
+    verified: true,
+  });
 }
 
 const lessonEntries = [];

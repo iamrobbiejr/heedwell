@@ -6,13 +6,9 @@ import { AppText } from '@/components/app-text';
 import { colors, gradients, motion, radius, shadows, spacing } from '@/theme';
 
 /** Give it a `key` that changes with its content, so new content fades in. */
-export function Card({
-  label,
-  tinted = false,
-  children,
-}: PropsWithChildren<{ label: string; tinted?: boolean }>) {
+export function Card({ label, children }: PropsWithChildren<{ label: string }>) {
   return (
-    <Animated.View entering={FadeIn.duration(motion.fade)} style={[styles.card, tinted && styles.tinted]}>
+    <Animated.View entering={FadeIn.duration(motion.fade)} style={cardStyles.card}>
       <AppText variant="label" accessibilityRole="header">
         {label}
       </AppText>
@@ -21,7 +17,7 @@ export function Card({
   );
 }
 
-const styles = StyleSheet.create({
+export const cardStyles = StyleSheet.create({
   card: {
     backgroundImage: gradients.glass,
     borderColor: colors.hairline,

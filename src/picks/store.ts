@@ -5,11 +5,12 @@ import { dateKey, weekKey } from './dates';
 
 export type ContentIds = {
   quotes: readonly string[];
+  words: readonly string[];
   scriptures: readonly string[];
   lessons: readonly string[];
 };
 
-export type PickIds = { quoteId: string; scriptureId: string; lessonId: string };
+export type PickIds = { quoteId: string; wordId: string; scriptureId: string; lessonId: string };
 
 /** Keeps the saved entry while it still exists in the app, otherwise chooses a new one. */
 function keepOrChoose(
@@ -21,25 +22,31 @@ function keepOrChoose(
   return saved && ids.includes(saved.id) ? saved : choose(ids, history, random);
 }
 
-async function dailyPick(db: Database, date: string, ids: ContentIds, random?: () => number) {
-  type Row = { date: string; quoteId: string; quoteRound: number };
+async function dailyPick(
+  db: Database,
+  kind: 'quote' | 'word',
+  date: string,
+  ids: readonly string[],
+  random?: () => number
+) {
+  const table = kind === 'quote' ? 'DailyPick' : 'DailyWord';
+  type Row = Choice & { date: string };
   // INSERT OR REPLACE gives a row a new rowid, so rowid order is the order shown.
-  const rows = await db.getAllAsync<Row>('SELECT * FROM DailyPick ORDER BY rowid');
-  const toChoice = (row: Row): Choice => ({ id: row.quoteId, round: row.quoteRound });
-
+  const rows = await db.getAllAsync<Row>(
+    `SELECT date, ${kind}Id AS id, ${kind}Round AS round FROM ${table} ORDER BY rowid`
+  );
   const saved = rows.find((row) => row.date === date);
-  const savedChoice = saved && toChoice(saved);
-  const quote = keepOrChoose(ids.quotes, savedChoice, rows.map(toChoice), random);
+  const pick = keepOrChoose(ids, saved, rows, random);
 
-  if (quote !== savedChoice) {
+  if (pick !== saved) {
     await db.runAsync(
-      'INSERT OR REPLACE INTO DailyPick (date, quoteId, quoteRound) VALUES (?, ?, ?)',
+      `INSERT OR REPLACE INTO ${table} (date, ${kind}Id, ${kind}Round) VALUES (?, ?, ?)`,
       date,
-      quote.id,
-      quote.round
+      pick.id,
+      pick.round
     );
   }
-  return quote.id;
+  return pick.id;
 }
 
 async function weeklyPick(db: Database, week: string, ids: ContentIds, random?: () => number) {
@@ -87,7 +94,8 @@ export function getPicks(
   random?: () => number
 ): Promise<PickIds> {
   const result = queue.then(async () => ({
-    quoteId: await dailyPick(db, dateKey(now), ids, random),
+    quoteId: await dailyPick(db, 'quote', dateKey(now), ids.quotes, random),
+    wordId: await dailyPick(db, 'word', dateKey(now), ids.words, random),
     ...(await weeklyPick(db, weekKey(now), ids, random)),
   }));
   queue = result.catch(() => undefined);

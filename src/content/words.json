@@ -1,0 +1,2557 @@
+[
+  {
+    "id": "abate",
+    "word": "abate",
+    "partOfSpeech": "verb",
+    "meaning": "To become less strong.",
+    "example": "We waited under the tree until the rain abated."
+  },
+  {
+    "id": "abide",
+    "word": "abide",
+    "partOfSpeech": "verb",
+    "meaning": "To accept and follow something, such as a rule or promise.",
+    "example": "I said I would be home by six, and I will abide by that."
+  },
+  {
+    "id": "abundant",
+    "word": "abundant",
+    "partOfSpeech": "adjective",
+    "meaning": "Present in large amounts; more than enough.",
+    "example": "The mango tree gave us an abundant harvest this year."
+  },
+  {
+    "id": "accolade",
+    "word": "accolade",
+    "partOfSpeech": "noun",
+    "meaning": "An award or an expression of praise.",
+    "example": "The nurse never asked for accolades, only for her patients to get well."
+  },
+  {
+    "id": "accord",
+    "word": "accord",
+    "partOfSpeech": "noun",
+    "meaning": "Agreement between people.",
+    "example": "After a long talk, the two brothers were finally in accord."
+  },
+  {
+    "id": "acumen",
+    "word": "acumen",
+    "partOfSpeech": "noun",
+    "meaning": "The ability to judge well and decide quickly.",
+    "example": "Her business acumen turned a small stall into three shops."
+  },
+  {
+    "id": "adept",
+    "word": "adept",
+    "partOfSpeech": "adjective",
+    "meaning": "Very skilled at something.",
+    "example": "My uncle is adept at fixing old radios."
+  },
+  {
+    "id": "admonish",
+    "word": "admonish",
+    "partOfSpeech": "verb",
+    "meaning": "To warn or correct someone firmly but kindly.",
+    "example": "Grandma admonished us for leaving the gate open."
+  },
+  {
+    "id": "adorn",
+    "word": "adorn",
+    "partOfSpeech": "verb",
+    "meaning": "To decorate something to make it more beautiful.",
+    "example": "Fresh flowers adorned every table at the wedding."
+  },
+  {
+    "id": "adroit",
+    "word": "adroit",
+    "partOfSpeech": "adjective",
+    "meaning": "Quick and clever with the hands or the mind.",
+    "example": "With an adroit turn of the wheel, he missed the pothole."
+  },
+  {
+    "id": "affable",
+    "word": "affable",
+    "partOfSpeech": "adjective",
+    "meaning": "Friendly and easy to talk to.",
+    "example": "Our new neighbour is so affable that we talked for an hour."
+  },
+  {
+    "id": "affinity",
+    "word": "affinity",
+    "partOfSpeech": "noun",
+    "meaning": "A natural liking for or connection with someone or something.",
+    "example": "She has always had an affinity for animals."
+  },
+  {
+    "id": "affirm",
+    "word": "affirm",
+    "partOfSpeech": "verb",
+    "meaning": "To state clearly that something is true or valued.",
+    "example": "He called every Sunday to affirm how much he loved them."
+  },
+  {
+    "id": "alacrity",
+    "word": "alacrity",
+    "partOfSpeech": "noun",
+    "meaning": "Cheerful readiness to do something.",
+    "example": "She accepted the invitation with alacrity."
+  },
+  {
+    "id": "allay",
+    "word": "allay",
+    "partOfSpeech": "verb",
+    "meaning": "To make a fear or worry less strong.",
+    "example": "The doctor’s calm voice allayed our fears."
+  },
+  {
+    "id": "alleviate",
+    "word": "alleviate",
+    "partOfSpeech": "verb",
+    "meaning": "To make pain or a problem easier to bear.",
+    "example": "A short visit can alleviate someone’s loneliness."
+  },
+  {
+    "id": "aloof",
+    "word": "aloof",
+    "partOfSpeech": "adjective",
+    "meaning": "Cool and distant; not friendly.",
+    "example": "He seemed aloof at first, but he was only shy."
+  },
+  {
+    "id": "altruism",
+    "word": "altruism",
+    "partOfSpeech": "noun",
+    "meaning": "Caring about others without wanting anything back.",
+    "example": "Giving his seat to a stranger was a small act of altruism."
+  },
+  {
+    "id": "ambiguous",
+    "word": "ambiguous",
+    "partOfSpeech": "adjective",
+    "meaning": "Having more than one possible meaning.",
+    "example": "Her reply was ambiguous, so I asked what she meant."
+  },
+  {
+    "id": "ambivalent",
+    "word": "ambivalent",
+    "partOfSpeech": "adjective",
+    "meaning": "Having mixed feelings about something.",
+    "example": "I was ambivalent about moving, excited and sad at once."
+  },
+  {
+    "id": "ameliorate",
+    "word": "ameliorate",
+    "partOfSpeech": "verb",
+    "meaning": "To make something bad better.",
+    "example": "Planting trees helped ameliorate the dust in the village."
+  },
+  {
+    "id": "amenable",
+    "word": "amenable",
+    "partOfSpeech": "adjective",
+    "meaning": "Willing to accept a suggestion.",
+    "example": "If you are amenable, we could eat early tonight."
+  },
+  {
+    "id": "amiable",
+    "word": "amiable",
+    "partOfSpeech": "adjective",
+    "meaning": "Pleasant and friendly.",
+    "example": "The bus driver gave everyone an amiable smile."
+  },
+  {
+    "id": "amicable",
+    "word": "amicable",
+    "partOfSpeech": "adjective",
+    "meaning": "Friendly and without arguments.",
+    "example": "They reached an amicable agreement about the fence."
+  },
+  {
+    "id": "amity",
+    "word": "amity",
+    "partOfSpeech": "noun",
+    "meaning": "Peaceful, friendly relations.",
+    "example": "The two families have lived in amity for forty years."
+  },
+  {
+    "id": "ample",
+    "word": "ample",
+    "partOfSpeech": "adjective",
+    "meaning": "Enough, or more than enough.",
+    "example": "There is ample time for tea before the train leaves."
+  },
+  {
+    "id": "anecdote",
+    "word": "anecdote",
+    "partOfSpeech": "noun",
+    "meaning": "A short, interesting story about something that really happened.",
+    "example": "Dad told an anecdote about his first day at work."
+  },
+  {
+    "id": "apprehensive",
+    "word": "apprehensive",
+    "partOfSpeech": "adjective",
+    "meaning": "Worried that something bad may happen.",
+    "example": "She felt apprehensive before the interview."
+  },
+  {
+    "id": "apt",
+    "word": "apt",
+    "partOfSpeech": "adjective",
+    "meaning": "Just right for the situation.",
+    "example": "It was an apt gift for someone who loves to cook."
+  },
+  {
+    "id": "ardent",
+    "word": "ardent",
+    "partOfSpeech": "adjective",
+    "meaning": "Full of strong feeling.",
+    "example": "He is an ardent supporter of the local football team."
+  },
+  {
+    "id": "arduous",
+    "word": "arduous",
+    "partOfSpeech": "adjective",
+    "meaning": "Needing a lot of effort.",
+    "example": "After an arduous climb, we rested at the top."
+  },
+  {
+    "id": "articulate",
+    "word": "articulate",
+    "partOfSpeech": "adjective",
+    "meaning": "Able to express ideas clearly.",
+    "example": "Even at ten, she was an articulate speaker."
+  },
+  {
+    "id": "ascertain",
+    "word": "ascertain",
+    "partOfSpeech": "verb",
+    "meaning": "To find out for certain.",
+    "example": "Please ascertain what time the shop closes."
+  },
+  {
+    "id": "aspire",
+    "word": "aspire",
+    "partOfSpeech": "verb",
+    "meaning": "To hope strongly to do or become something.",
+    "example": "He aspires to become a teacher like his mother."
+  },
+  {
+    "id": "assiduous",
+    "word": "assiduous",
+    "partOfSpeech": "adjective",
+    "meaning": "Working with great care and steady effort.",
+    "example": "Her assiduous study earned her a place at college."
+  },
+  {
+    "id": "assuage",
+    "word": "assuage",
+    "partOfSpeech": "verb",
+    "meaning": "To make an unpleasant feeling less strong.",
+    "example": "A long hug assuaged his grief a little."
+  },
+  {
+    "id": "astute",
+    "word": "astute",
+    "partOfSpeech": "adjective",
+    "meaning": "Quick to understand a situation and use it well.",
+    "example": "That was an astute question to ask the landlord."
+  },
+  {
+    "id": "atone",
+    "word": "atone",
+    "partOfSpeech": "verb",
+    "meaning": "To do something to make up for a wrong.",
+    "example": "He tried to atone for missing her birthday by cooking dinner."
+  },
+  {
+    "id": "attentive",
+    "word": "attentive",
+    "partOfSpeech": "adjective",
+    "meaning": "Listening or watching carefully; thoughtful towards others.",
+    "example": "An attentive friend remembers the small things you say."
+  },
+  {
+    "id": "audacious",
+    "word": "audacious",
+    "partOfSpeech": "adjective",
+    "meaning": "Willing to take bold risks.",
+    "example": "It was an audacious plan, and it worked."
+  },
+  {
+    "id": "augment",
+    "word": "augment",
+    "partOfSpeech": "verb",
+    "meaning": "To add to something and make it larger.",
+    "example": "She augments her income by selling eggs."
+  },
+  {
+    "id": "auspicious",
+    "word": "auspicious",
+    "partOfSpeech": "adjective",
+    "meaning": "Suggesting that success is likely.",
+    "example": "Rain on the first day of planting felt auspicious."
+  },
+  {
+    "id": "austere",
+    "word": "austere",
+    "partOfSpeech": "adjective",
+    "meaning": "Very plain, with no comforts.",
+    "example": "The room was austere, with one chair and a bed."
+  },
+  {
+    "id": "authentic",
+    "word": "authentic",
+    "partOfSpeech": "adjective",
+    "meaning": "Real and true, not a copy.",
+    "example": "His apology sounded authentic, so she accepted it."
+  },
+  {
+    "id": "avid",
+    "word": "avid",
+    "partOfSpeech": "adjective",
+    "meaning": "Very keen on something.",
+    "example": "My sister is an avid reader."
+  },
+  {
+    "id": "balm",
+    "word": "balm",
+    "partOfSpeech": "noun",
+    "meaning": "Something that soothes or heals.",
+    "example": "Her kind letter was a balm to his tired heart."
+  },
+  {
+    "id": "banter",
+    "word": "banter",
+    "partOfSpeech": "noun",
+    "meaning": "Friendly teasing talk.",
+    "example": "The kitchen was full of laughter and banter."
+  },
+  {
+    "id": "beacon",
+    "word": "beacon",
+    "partOfSpeech": "noun",
+    "meaning": "A light or person that guides others.",
+    "example": "My teacher was a beacon to me in a hard year."
+  },
+  {
+    "id": "beckon",
+    "word": "beckon",
+    "partOfSpeech": "verb",
+    "meaning": "To call someone closer with a sign.",
+    "example": "She beckoned us inside out of the cold."
+  },
+  {
+    "id": "befriend",
+    "word": "befriend",
+    "partOfSpeech": "verb",
+    "meaning": "To become a friend to someone.",
+    "example": "On his first day, Tendai befriended the new boy."
+  },
+  {
+    "id": "benevolent",
+    "word": "benevolent",
+    "partOfSpeech": "adjective",
+    "meaning": "Kind and wanting to help.",
+    "example": "A benevolent neighbour paid for the child’s books."
+  },
+  {
+    "id": "benign",
+    "word": "benign",
+    "partOfSpeech": "adjective",
+    "meaning": "Gentle and not harmful.",
+    "example": "The dog looked fierce but was quite benign."
+  },
+  {
+    "id": "bequeath",
+    "word": "bequeath",
+    "partOfSpeech": "verb",
+    "meaning": "To leave something to someone when you die.",
+    "example": "Grandfather bequeathed his watch to my brother."
+  },
+  {
+    "id": "bereft",
+    "word": "bereft",
+    "partOfSpeech": "adjective",
+    "meaning": "Sadly without something or someone you loved.",
+    "example": "He felt bereft when his best friend moved away."
+  },
+  {
+    "id": "beseech",
+    "word": "beseech",
+    "partOfSpeech": "verb",
+    "meaning": "To beg someone earnestly.",
+    "example": "I beseech you to drive slowly tonight."
+  },
+  {
+    "id": "bestow",
+    "word": "bestow",
+    "partOfSpeech": "verb",
+    "meaning": "To give something as an honour or gift.",
+    "example": "The village bestowed its highest honour on the midwife."
+  },
+  {
+    "id": "blithe",
+    "word": "blithe",
+    "partOfSpeech": "adjective",
+    "meaning": "Happy and without worry.",
+    "example": "The children’s blithe singing filled the yard."
+  },
+  {
+    "id": "bolster",
+    "word": "bolster",
+    "partOfSpeech": "verb",
+    "meaning": "To support or strengthen.",
+    "example": "Your kind words bolstered my confidence."
+  },
+  {
+    "id": "boon",
+    "word": "boon",
+    "partOfSpeech": "noun",
+    "meaning": "Something very helpful; a blessing.",
+    "example": "The new well was a boon to the whole village."
+  },
+  {
+    "id": "brevity",
+    "word": "brevity",
+    "partOfSpeech": "noun",
+    "meaning": "The quality of being short, in time or words.",
+    "example": "Everyone thanked him for the brevity of his speech."
+  },
+  {
+    "id": "buoyant",
+    "word": "buoyant",
+    "partOfSpeech": "adjective",
+    "meaning": "Cheerful and hopeful.",
+    "example": "She was in a buoyant mood after the good news."
+  },
+  {
+    "id": "burgeon",
+    "word": "burgeon",
+    "partOfSpeech": "verb",
+    "meaning": "To grow quickly.",
+    "example": "Their friendship burgeoned over long walks home."
+  },
+  {
+    "id": "cajole",
+    "word": "cajole",
+    "partOfSpeech": "verb",
+    "meaning": "To persuade someone with gentle, repeated coaxing.",
+    "example": "We cajoled Grandpa into joining the dance."
+  },
+  {
+    "id": "camaraderie",
+    "word": "camaraderie",
+    "partOfSpeech": "noun",
+    "meaning": "Warm trust between people who spend time together.",
+    "example": "The camaraderie in the team kept everyone going."
+  },
+  {
+    "id": "candid",
+    "word": "candid",
+    "partOfSpeech": "adjective",
+    "meaning": "Honest and direct.",
+    "example": "Thank you for being so candid with me."
+  },
+  {
+    "id": "candour",
+    "word": "candour",
+    "partOfSpeech": "noun",
+    "meaning": "The quality of being honest and open.",
+    "example": "I value your candour, even when it is hard to hear."
+  },
+  {
+    "id": "catalyst",
+    "word": "catalyst",
+    "partOfSpeech": "noun",
+    "meaning": "Something that causes a change to begin.",
+    "example": "One honest talk was the catalyst for their healing."
+  },
+  {
+    "id": "cathartic",
+    "word": "cathartic",
+    "partOfSpeech": "adjective",
+    "meaning": "Releasing strong feelings in a way that brings relief.",
+    "example": "Writing the letter was cathartic, even though I never sent it."
+  },
+  {
+    "id": "chagrin",
+    "word": "chagrin",
+    "partOfSpeech": "noun",
+    "meaning": "A feeling of annoyance or embarrassment.",
+    "example": "To my chagrin, I had forgotten her name."
+  },
+  {
+    "id": "cherish",
+    "word": "cherish",
+    "partOfSpeech": "verb",
+    "meaning": "To love something and keep it dear.",
+    "example": "I cherish the letters my mother wrote me."
+  },
+  {
+    "id": "chide",
+    "word": "chide",
+    "partOfSpeech": "verb",
+    "meaning": "To scold gently.",
+    "example": "She chided him for working through lunch again."
+  },
+  {
+    "id": "circumspect",
+    "word": "circumspect",
+    "partOfSpeech": "adjective",
+    "meaning": "Careful to think before acting.",
+    "example": "Be circumspect about what you post online."
+  },
+  {
+    "id": "civility",
+    "word": "civility",
+    "partOfSpeech": "noun",
+    "meaning": "Polite behaviour.",
+    "example": "They disagreed, but with civility."
+  },
+  {
+    "id": "clarity",
+    "word": "clarity",
+    "partOfSpeech": "noun",
+    "meaning": "The quality of being clear.",
+    "example": "A short walk gave me the clarity to decide."
+  },
+  {
+    "id": "clemency",
+    "word": "clemency",
+    "partOfSpeech": "noun",
+    "meaning": "Mercy shown to someone who did wrong.",
+    "example": "The judge showed clemency because he was so young."
+  },
+  {
+    "id": "coalesce",
+    "word": "coalesce",
+    "partOfSpeech": "verb",
+    "meaning": "To come together as one.",
+    "example": "Their separate ideas coalesced into one good plan."
+  },
+  {
+    "id": "cogent",
+    "word": "cogent",
+    "partOfSpeech": "adjective",
+    "meaning": "Clear, logical and convincing.",
+    "example": "She made a cogent case for saving more each month."
+  },
+  {
+    "id": "cohesive",
+    "word": "cohesive",
+    "partOfSpeech": "adjective",
+    "meaning": "Sticking together as a whole.",
+    "example": "Shared meals helped us become a cohesive family."
+  },
+  {
+    "id": "commend",
+    "word": "commend",
+    "partOfSpeech": "verb",
+    "meaning": "To praise someone for something.",
+    "example": "The teacher commended Rudo for her patience."
+  },
+  {
+    "id": "commiserate",
+    "word": "commiserate",
+    "partOfSpeech": "verb",
+    "meaning": "To show sympathy for someone’s bad luck.",
+    "example": "We commiserated with him when his team lost."
+  },
+  {
+    "id": "compassion",
+    "word": "compassion",
+    "partOfSpeech": "noun",
+    "meaning": "Concern for others’ suffering and a wish to help.",
+    "example": "She treated every patient with compassion."
+  },
+  {
+    "id": "compelling",
+    "word": "compelling",
+    "partOfSpeech": "adjective",
+    "meaning": "So interesting or strong that you can’t ignore it.",
+    "example": "The story was so compelling that I read all night."
+  },
+  {
+    "id": "composure",
+    "word": "composure",
+    "partOfSpeech": "noun",
+    "meaning": "Calm control of your feelings.",
+    "example": "He kept his composure when the car broke down."
+  },
+  {
+    "id": "concede",
+    "word": "concede",
+    "partOfSpeech": "verb",
+    "meaning": "To admit that something is true.",
+    "example": "I had to concede that she was right."
+  },
+  {
+    "id": "conciliatory",
+    "word": "conciliatory",
+    "partOfSpeech": "adjective",
+    "meaning": "Meant to end a disagreement.",
+    "example": "He made a conciliatory call the next morning."
+  },
+  {
+    "id": "concise",
+    "word": "concise",
+    "partOfSpeech": "adjective",
+    "meaning": "Short and clear.",
+    "example": "Keep your message concise so people will read it."
+  },
+  {
+    "id": "concur",
+    "word": "concur",
+    "partOfSpeech": "verb",
+    "meaning": "To agree.",
+    "example": "The whole family concurred that it was time to rest."
+  },
+  {
+    "id": "confide",
+    "word": "confide",
+    "partOfSpeech": "verb",
+    "meaning": "To tell someone something private because you trust them.",
+    "example": "She confided her worries to her aunt."
+  },
+  {
+    "id": "congenial",
+    "word": "congenial",
+    "partOfSpeech": "adjective",
+    "meaning": "Pleasant because it suits you.",
+    "example": "We spent the evening in congenial company."
+  },
+  {
+    "id": "conscientious",
+    "word": "conscientious",
+    "partOfSpeech": "adjective",
+    "meaning": "Careful to do things properly.",
+    "example": "He is a conscientious worker who checks everything twice."
+  },
+  {
+    "id": "console",
+    "word": "console",
+    "partOfSpeech": "verb",
+    "meaning": "To comfort someone who is sad.",
+    "example": "Nothing consoled her like her brother’s voice."
+  },
+  {
+    "id": "constancy",
+    "word": "constancy",
+    "partOfSpeech": "noun",
+    "meaning": "The quality of staying loyal and unchanged.",
+    "example": "His constancy through her illness meant everything."
+  },
+  {
+    "id": "contemplate",
+    "word": "contemplate",
+    "partOfSpeech": "verb",
+    "meaning": "To think about something deeply.",
+    "example": "I sat by the river and contemplated the year ahead."
+  },
+  {
+    "id": "contentment",
+    "word": "contentment",
+    "partOfSpeech": "noun",
+    "meaning": "Quiet happiness with what you have.",
+    "example": "She felt deep contentment watching her children sleep."
+  },
+  {
+    "id": "contrite",
+    "word": "contrite",
+    "partOfSpeech": "adjective",
+    "meaning": "Truly sorry for something you did.",
+    "example": "He looked so contrite that I forgave him at once."
+  },
+  {
+    "id": "convivial",
+    "word": "convivial",
+    "partOfSpeech": "adjective",
+    "meaning": "Friendly and cheerful, especially with company.",
+    "example": "It was a convivial evening of food and music."
+  },
+  {
+    "id": "cordial",
+    "word": "cordial",
+    "partOfSpeech": "adjective",
+    "meaning": "Warm and polite.",
+    "example": "They gave us a cordial welcome."
+  },
+  {
+    "id": "corroborate",
+    "word": "corroborate",
+    "partOfSpeech": "verb",
+    "meaning": "To support a statement with more proof.",
+    "example": "Two neighbours corroborated her story."
+  },
+  {
+    "id": "courteous",
+    "word": "courteous",
+    "partOfSpeech": "adjective",
+    "meaning": "Polite and considerate.",
+    "example": "A courteous reply costs nothing."
+  },
+  {
+    "id": "covet",
+    "word": "covet",
+    "partOfSpeech": "verb",
+    "meaning": "To want very much what someone else has.",
+    "example": "Don’t covet his car; you don’t see his debts."
+  },
+  {
+    "id": "credence",
+    "word": "credence",
+    "partOfSpeech": "noun",
+    "meaning": "Belief that something is true.",
+    "example": "I wouldn’t give much credence to that rumour."
+  },
+  {
+    "id": "cultivate",
+    "word": "cultivate",
+    "partOfSpeech": "verb",
+    "meaning": "To help something grow through care.",
+    "example": "It takes time to cultivate a good friendship."
+  },
+  {
+    "id": "dauntless",
+    "word": "dauntless",
+    "partOfSpeech": "adjective",
+    "meaning": "Without fear.",
+    "example": "The dauntless little girl climbed to the very top."
+  },
+  {
+    "id": "dearth",
+    "word": "dearth",
+    "partOfSpeech": "noun",
+    "meaning": "A lack of something.",
+    "example": "There was no dearth of laughter in that house."
+  },
+  {
+    "id": "decorum",
+    "word": "decorum",
+    "partOfSpeech": "noun",
+    "meaning": "Proper, respectful behaviour.",
+    "example": "The children sat with surprising decorum."
+  },
+  {
+    "id": "deference",
+    "word": "deference",
+    "partOfSpeech": "noun",
+    "meaning": "Polite respect for someone.",
+    "example": "He lowered his voice in deference to the elders."
+  },
+  {
+    "id": "deft",
+    "word": "deft",
+    "partOfSpeech": "adjective",
+    "meaning": "Quick, neat and skilful.",
+    "example": "With deft fingers she plaited my hair."
+  },
+  {
+    "id": "deliberate",
+    "word": "deliberate",
+    "partOfSpeech": "adjective",
+    "meaning": "Done on purpose and with thought.",
+    "example": "Make a deliberate effort to call one friend a week."
+  },
+  {
+    "id": "delve",
+    "word": "delve",
+    "partOfSpeech": "verb",
+    "meaning": "To search or study deeply.",
+    "example": "She delved into the history of her family."
+  },
+  {
+    "id": "demeanour",
+    "word": "demeanour",
+    "partOfSpeech": "noun",
+    "meaning": "The way a person looks and behaves.",
+    "example": "His calm demeanour put us all at ease."
+  },
+  {
+    "id": "devout",
+    "word": "devout",
+    "partOfSpeech": "adjective",
+    "meaning": "Deeply committed, especially to a faith.",
+    "example": "My grandmother was a devout woman who prayed every dawn."
+  },
+  {
+    "id": "dexterity",
+    "word": "dexterity",
+    "partOfSpeech": "noun",
+    "meaning": "Skill in using your hands.",
+    "example": "The tailor worked with great dexterity."
+  },
+  {
+    "id": "diffident",
+    "word": "diffident",
+    "partOfSpeech": "adjective",
+    "meaning": "Shy because of a lack of confidence.",
+    "example": "He was diffident at first, but soon he was telling jokes."
+  },
+  {
+    "id": "dignity",
+    "word": "dignity",
+    "partOfSpeech": "noun",
+    "meaning": "The quality of being worthy of respect.",
+    "example": "She treated the homeless man with dignity."
+  },
+  {
+    "id": "diligent",
+    "word": "diligent",
+    "partOfSpeech": "adjective",
+    "meaning": "Working with steady care.",
+    "example": "Diligent practice made him a fine drummer."
+  },
+  {
+    "id": "discern",
+    "word": "discern",
+    "partOfSpeech": "verb",
+    "meaning": "To see or understand something that isn’t obvious.",
+    "example": "I could discern sadness behind her smile."
+  },
+  {
+    "id": "discreet",
+    "word": "discreet",
+    "partOfSpeech": "adjective",
+    "meaning": "Careful not to embarrass or share private things.",
+    "example": "Please be discreet; she hasn’t told her parents yet."
+  },
+  {
+    "id": "disparate",
+    "word": "disparate",
+    "partOfSpeech": "adjective",
+    "meaning": "Very different from each other.",
+    "example": "Our disparate tastes make for interesting dinners."
+  },
+  {
+    "id": "dispel",
+    "word": "dispel",
+    "partOfSpeech": "verb",
+    "meaning": "To make a doubt or fear go away.",
+    "example": "One phone call dispelled all my worries."
+  },
+  {
+    "id": "docile",
+    "word": "docile",
+    "partOfSpeech": "adjective",
+    "meaning": "Quiet and easy to lead.",
+    "example": "The old horse was docile with children."
+  },
+  {
+    "id": "doting",
+    "word": "doting",
+    "partOfSpeech": "adjective",
+    "meaning": "Showing a great deal of love.",
+    "example": "The doting grandfather carried her photo everywhere."
+  },
+  {
+    "id": "dulcet",
+    "word": "dulcet",
+    "partOfSpeech": "adjective",
+    "meaning": "Sweet and soothing to hear.",
+    "example": "We woke to the dulcet sound of doves."
+  },
+  {
+    "id": "earnest",
+    "word": "earnest",
+    "partOfSpeech": "adjective",
+    "meaning": "Serious and sincere.",
+    "example": "He made an earnest promise to do better."
+  },
+  {
+    "id": "ebb",
+    "word": "ebb",
+    "partOfSpeech": "verb",
+    "meaning": "To slowly grow weaker or flow away.",
+    "example": "Her anger ebbed as he explained."
+  },
+  {
+    "id": "ebullient",
+    "word": "ebullient",
+    "partOfSpeech": "adjective",
+    "meaning": "Full of energy and joy.",
+    "example": "The ebullient crowd sang all the way home."
+  },
+  {
+    "id": "eclectic",
+    "word": "eclectic",
+    "partOfSpeech": "adjective",
+    "meaning": "Taken from many different kinds.",
+    "example": "She has an eclectic music collection, from jazz to gospel."
+  },
+  {
+    "id": "edify",
+    "word": "edify",
+    "partOfSpeech": "verb",
+    "meaning": "To improve someone’s mind or character.",
+    "example": "Choose books that edify as well as entertain."
+  },
+  {
+    "id": "efface",
+    "word": "efface",
+    "partOfSpeech": "verb",
+    "meaning": "To rub out or remove.",
+    "example": "Time can’t efface the memory of that day."
+  },
+  {
+    "id": "effervescent",
+    "word": "effervescent",
+    "partOfSpeech": "adjective",
+    "meaning": "Bubbly and lively.",
+    "example": "Her effervescent laugh made everyone smile."
+  },
+  {
+    "id": "effusive",
+    "word": "effusive",
+    "partOfSpeech": "adjective",
+    "meaning": "Showing feelings freely and warmly.",
+    "example": "They were effusive in their thanks."
+  },
+  {
+    "id": "elated",
+    "word": "elated",
+    "partOfSpeech": "adjective",
+    "meaning": "Extremely happy.",
+    "example": "We were elated when the baby arrived safely."
+  },
+  {
+    "id": "eloquent",
+    "word": "eloquent",
+    "partOfSpeech": "adjective",
+    "meaning": "Speaking in a clear and moving way.",
+    "example": "His eloquent toast brought tears to her eyes."
+  },
+  {
+    "id": "elucidate",
+    "word": "elucidate",
+    "partOfSpeech": "verb",
+    "meaning": "To explain clearly.",
+    "example": "Could you elucidate the last point for us?"
+  },
+  {
+    "id": "embark",
+    "word": "embark",
+    "partOfSpeech": "verb",
+    "meaning": "To begin something new.",
+    "example": "At sixty she embarked on a new career."
+  },
+  {
+    "id": "embellish",
+    "word": "embellish",
+    "partOfSpeech": "verb",
+    "meaning": "To add details, often to make something more attractive.",
+    "example": "Uncle always embellishes his fishing stories."
+  },
+  {
+    "id": "empathy",
+    "word": "empathy",
+    "partOfSpeech": "noun",
+    "meaning": "The ability to feel what someone else feels.",
+    "example": "She listened with empathy and didn’t interrupt."
+  },
+  {
+    "id": "emulate",
+    "word": "emulate",
+    "partOfSpeech": "verb",
+    "meaning": "To try to be like someone you admire.",
+    "example": "I try to emulate my father’s patience."
+  },
+  {
+    "id": "encompass",
+    "word": "encompass",
+    "partOfSpeech": "verb",
+    "meaning": "To include many things.",
+    "example": "Her kindness encompassed everyone she met."
+  },
+  {
+    "id": "endearing",
+    "word": "endearing",
+    "partOfSpeech": "adjective",
+    "meaning": "Making people feel affection.",
+    "example": "He has an endearing habit of singing while he cooks."
+  },
+  {
+    "id": "endeavour",
+    "word": "endeavour",
+    "partOfSpeech": "verb",
+    "meaning": "To try hard to do something.",
+    "example": "I will endeavour to visit before the month ends."
+  },
+  {
+    "id": "endow",
+    "word": "endow",
+    "partOfSpeech": "verb",
+    "meaning": "To give someone a quality or gift.",
+    "example": "Nature endowed her with a beautiful voice."
+  },
+  {
+    "id": "endure",
+    "word": "endure",
+    "partOfSpeech": "verb",
+    "meaning": "To last, or to bear something hard with patience.",
+    "example": "True friendship endures through every season."
+  },
+  {
+    "id": "enhance",
+    "word": "enhance",
+    "partOfSpeech": "verb",
+    "meaning": "To make something better.",
+    "example": "A little salt enhances the flavour."
+  },
+  {
+    "id": "enigma",
+    "word": "enigma",
+    "partOfSpeech": "noun",
+    "meaning": "A person or thing that is hard to understand.",
+    "example": "My quiet grandfather was always an enigma to me."
+  },
+  {
+    "id": "enlighten",
+    "word": "enlighten",
+    "partOfSpeech": "verb",
+    "meaning": "To give someone new understanding.",
+    "example": "The talk enlightened us about how bees live."
+  },
+  {
+    "id": "enrich",
+    "word": "enrich",
+    "partOfSpeech": "verb",
+    "meaning": "To make something fuller or better.",
+    "example": "Good friends enrich our lives."
+  },
+  {
+    "id": "enthral",
+    "word": "enthral",
+    "partOfSpeech": "verb",
+    "meaning": "To hold someone’s full attention.",
+    "example": "The storyteller enthralled the whole village."
+  },
+  {
+    "id": "entreat",
+    "word": "entreat",
+    "partOfSpeech": "verb",
+    "meaning": "To ask someone very seriously.",
+    "example": "She entreated him to see a doctor."
+  },
+  {
+    "id": "ephemeral",
+    "word": "ephemeral",
+    "partOfSpeech": "adjective",
+    "meaning": "Lasting for a very short time.",
+    "example": "The sunset was ephemeral, so we stopped to watch."
+  },
+  {
+    "id": "epiphany",
+    "word": "epiphany",
+    "partOfSpeech": "noun",
+    "meaning": "A sudden moment of understanding.",
+    "example": "On the walk home I had an epiphany about my work."
+  },
+  {
+    "id": "epitome",
+    "word": "epitome",
+    "partOfSpeech": "noun",
+    "meaning": "A perfect example of something.",
+    "example": "My aunt is the epitome of generosity."
+  },
+  {
+    "id": "equanimity",
+    "word": "equanimity",
+    "partOfSpeech": "noun",
+    "meaning": "Calmness, even under pressure.",
+    "example": "He took the bad news with equanimity."
+  },
+  {
+    "id": "equitable",
+    "word": "equitable",
+    "partOfSpeech": "adjective",
+    "meaning": "Fair to everyone.",
+    "example": "We found an equitable way to share the chores."
+  },
+  {
+    "id": "erudite",
+    "word": "erudite",
+    "partOfSpeech": "adjective",
+    "meaning": "Having a great deal of knowledge from study.",
+    "example": "The erudite old man had read every book in the library."
+  },
+  {
+    "id": "espouse",
+    "word": "espouse",
+    "partOfSpeech": "verb",
+    "meaning": "To support an idea or belief.",
+    "example": "She lives by the values she espouses."
+  },
+  {
+    "id": "esteem",
+    "word": "esteem",
+    "partOfSpeech": "noun",
+    "meaning": "Respect and admiration.",
+    "example": "He is held in high esteem by his students."
+  },
+  {
+    "id": "ethereal",
+    "word": "ethereal",
+    "partOfSpeech": "adjective",
+    "meaning": "So light and delicate that it seems not of this world.",
+    "example": "Mist gave the valley an ethereal beauty."
+  },
+  {
+    "id": "etiquette",
+    "word": "etiquette",
+    "partOfSpeech": "noun",
+    "meaning": "The rules of polite behaviour.",
+    "example": "Phone etiquette matters at the dinner table."
+  },
+  {
+    "id": "euphoria",
+    "word": "euphoria",
+    "partOfSpeech": "noun",
+    "meaning": "A feeling of very great happiness.",
+    "example": "There was euphoria in the streets when the team won."
+  },
+  {
+    "id": "evince",
+    "word": "evince",
+    "partOfSpeech": "verb",
+    "meaning": "To show a feeling or quality clearly.",
+    "example": "His careful work evinced real love for the craft."
+  },
+  {
+    "id": "evoke",
+    "word": "evoke",
+    "partOfSpeech": "verb",
+    "meaning": "To bring a memory or feeling to mind.",
+    "example": "The smell of bread evokes my childhood."
+  },
+  {
+    "id": "exalt",
+    "word": "exalt",
+    "partOfSpeech": "verb",
+    "meaning": "To praise highly or raise up.",
+    "example": "The song exalts the beauty of the mountains."
+  },
+  {
+    "id": "exemplary",
+    "word": "exemplary",
+    "partOfSpeech": "adjective",
+    "meaning": "So good that others should copy it.",
+    "example": "Her honesty was exemplary."
+  },
+  {
+    "id": "exhort",
+    "word": "exhort",
+    "partOfSpeech": "verb",
+    "meaning": "To urge someone strongly to do something.",
+    "example": "The coach exhorted them not to give up."
+  },
+  {
+    "id": "exonerate",
+    "word": "exonerate",
+    "partOfSpeech": "verb",
+    "meaning": "To show that someone isn’t to blame.",
+    "example": "The new evidence exonerated him."
+  },
+  {
+    "id": "expedite",
+    "word": "expedite",
+    "partOfSpeech": "verb",
+    "meaning": "To make something happen faster.",
+    "example": "Bringing your papers will expedite the process."
+  },
+  {
+    "id": "exquisite",
+    "word": "exquisite",
+    "partOfSpeech": "adjective",
+    "meaning": "Very beautiful and delicate.",
+    "example": "She sewed an exquisite dress for the bride."
+  },
+  {
+    "id": "extol",
+    "word": "extol",
+    "partOfSpeech": "verb",
+    "meaning": "To praise with great enthusiasm.",
+    "example": "He never stops extolling his wife’s cooking."
+  },
+  {
+    "id": "exuberant",
+    "word": "exuberant",
+    "partOfSpeech": "adjective",
+    "meaning": "Full of energy and happiness.",
+    "example": "The exuberant puppy ran in circles."
+  },
+  {
+    "id": "facet",
+    "word": "facet",
+    "partOfSpeech": "noun",
+    "meaning": "One side or part of something.",
+    "example": "Patience is only one facet of good teaching."
+  },
+  {
+    "id": "fastidious",
+    "word": "fastidious",
+    "partOfSpeech": "adjective",
+    "meaning": "Very careful about details and cleanliness.",
+    "example": "He is fastidious about his tools."
+  },
+  {
+    "id": "fathom",
+    "word": "fathom",
+    "partOfSpeech": "verb",
+    "meaning": "To understand something after much thought.",
+    "example": "I can’t fathom how she does it all."
+  },
+  {
+    "id": "felicity",
+    "word": "felicity",
+    "partOfSpeech": "noun",
+    "meaning": "Great happiness.",
+    "example": "They wished the couple a life of felicity."
+  },
+  {
+    "id": "fervent",
+    "word": "fervent",
+    "partOfSpeech": "adjective",
+    "meaning": "Having very strong and sincere feeling.",
+    "example": "It is my fervent hope that you get well soon."
+  },
+  {
+    "id": "fidelity",
+    "word": "fidelity",
+    "partOfSpeech": "noun",
+    "meaning": "Loyalty to a person, promise or belief.",
+    "example": "Their fidelity to each other lasted fifty years."
+  },
+  {
+    "id": "filial",
+    "word": "filial",
+    "partOfSpeech": "adjective",
+    "meaning": "Connected with being a son or daughter.",
+    "example": "Caring for her parents was more than filial duty; it was love."
+  },
+  {
+    "id": "finesse",
+    "word": "finesse",
+    "partOfSpeech": "noun",
+    "meaning": "Skill in handling something delicate.",
+    "example": "She settled the argument with finesse."
+  },
+  {
+    "id": "fledgling",
+    "word": "fledgling",
+    "partOfSpeech": "adjective",
+    "meaning": "New and without experience.",
+    "example": "The fledgling bakery already has a queue each morning."
+  },
+  {
+    "id": "flourish",
+    "word": "flourish",
+    "partOfSpeech": "verb",
+    "meaning": "To grow or do very well.",
+    "example": "Children flourish when they feel safe."
+  },
+  {
+    "id": "foible",
+    "word": "foible",
+    "partOfSpeech": "noun",
+    "meaning": "A small, harmless weakness in someone’s character.",
+    "example": "We learn to love each other’s foibles."
+  },
+  {
+    "id": "forbearance",
+    "word": "forbearance",
+    "partOfSpeech": "noun",
+    "meaning": "Patience and self-control towards others.",
+    "example": "Thank you for your forbearance while I learned."
+  },
+  {
+    "id": "foresight",
+    "word": "foresight",
+    "partOfSpeech": "noun",
+    "meaning": "The ability to plan for what may come.",
+    "example": "Mother had the foresight to pack umbrellas."
+  },
+  {
+    "id": "forge",
+    "word": "forge",
+    "partOfSpeech": "verb",
+    "meaning": "To build something strong through effort.",
+    "example": "They forged a friendship over years of hard work."
+  },
+  {
+    "id": "forlorn",
+    "word": "forlorn",
+    "partOfSpeech": "adjective",
+    "meaning": "Sad and alone.",
+    "example": "One forlorn shoe lay by the roadside."
+  },
+  {
+    "id": "forthright",
+    "word": "forthright",
+    "partOfSpeech": "adjective",
+    "meaning": "Direct and honest.",
+    "example": "She was forthright about what she needed."
+  },
+  {
+    "id": "fortitude",
+    "word": "fortitude",
+    "partOfSpeech": "noun",
+    "meaning": "Courage in pain or trouble.",
+    "example": "He faced the long illness with fortitude."
+  },
+  {
+    "id": "foster",
+    "word": "foster",
+    "partOfSpeech": "verb",
+    "meaning": "To help something grow, or to care for someone as family.",
+    "example": "Eating together fosters closeness."
+  },
+  {
+    "id": "frugal",
+    "word": "frugal",
+    "partOfSpeech": "adjective",
+    "meaning": "Careful with money and not wasteful.",
+    "example": "Their frugal habits paid for the house."
+  },
+  {
+    "id": "fruition",
+    "word": "fruition",
+    "partOfSpeech": "noun",
+    "meaning": "The point when a plan becomes real.",
+    "example": "After ten years, her dream came to fruition."
+  },
+  {
+    "id": "galvanise",
+    "word": "galvanise",
+    "partOfSpeech": "verb",
+    "meaning": "To shock or excite people into action.",
+    "example": "The speech galvanised the town to clean the river."
+  },
+  {
+    "id": "garner",
+    "word": "garner",
+    "partOfSpeech": "verb",
+    "meaning": "To gather or earn something.",
+    "example": "His kindness garnered the respect of everyone."
+  },
+  {
+    "id": "genial",
+    "word": "genial",
+    "partOfSpeech": "adjective",
+    "meaning": "Friendly and cheerful.",
+    "example": "Our genial host made us feel at home."
+  },
+  {
+    "id": "genteel",
+    "word": "genteel",
+    "partOfSpeech": "adjective",
+    "meaning": "Polite and refined in manner.",
+    "example": "She spoke in a genteel voice."
+  },
+  {
+    "id": "glean",
+    "word": "glean",
+    "partOfSpeech": "verb",
+    "meaning": "To collect something, often bit by bit.",
+    "example": "I gleaned a few good tips from my neighbour."
+  },
+  {
+    "id": "glimmer",
+    "word": "glimmer",
+    "partOfSpeech": "noun",
+    "meaning": "A faint light or small sign of something.",
+    "example": "There was a glimmer of hope in her voice."
+  },
+  {
+    "id": "gracious",
+    "word": "gracious",
+    "partOfSpeech": "adjective",
+    "meaning": "Kind, polite and generous.",
+    "example": "He was gracious even when he lost."
+  },
+  {
+    "id": "gratify",
+    "word": "gratify",
+    "partOfSpeech": "verb",
+    "meaning": "To give someone pleasure or satisfaction.",
+    "example": "It gratified her to see the garden in bloom."
+  },
+  {
+    "id": "gratitude",
+    "word": "gratitude",
+    "partOfSpeech": "noun",
+    "meaning": "A feeling of being thankful.",
+    "example": "He wrote a note of gratitude to his old teacher."
+  },
+  {
+    "id": "gravitas",
+    "word": "gravitas",
+    "partOfSpeech": "noun",
+    "meaning": "A serious manner that earns respect.",
+    "example": "The chief spoke with warmth and gravitas."
+  },
+  {
+    "id": "gregarious",
+    "word": "gregarious",
+    "partOfSpeech": "adjective",
+    "meaning": "Enjoying the company of others.",
+    "example": "My gregarious cousin makes friends on every bus ride."
+  },
+  {
+    "id": "grit",
+    "word": "grit",
+    "partOfSpeech": "noun",
+    "meaning": "Courage and determination over a long time.",
+    "example": "It took grit to finish school while working nights."
+  },
+  {
+    "id": "guile",
+    "word": "guile",
+    "partOfSpeech": "noun",
+    "meaning": "Clever dishonesty.",
+    "example": "She is a person without guile."
+  },
+  {
+    "id": "hallowed",
+    "word": "hallowed",
+    "partOfSpeech": "adjective",
+    "meaning": "Holy, or deeply respected.",
+    "example": "They walked quietly on the hallowed ground."
+  },
+  {
+    "id": "harbinger",
+    "word": "harbinger",
+    "partOfSpeech": "noun",
+    "meaning": "A sign that something is coming.",
+    "example": "The first swallow is a harbinger of warm days."
+  },
+  {
+    "id": "hardy",
+    "word": "hardy",
+    "partOfSpeech": "adjective",
+    "meaning": "Strong enough to survive hard conditions.",
+    "example": "These hardy plants need little water."
+  },
+  {
+    "id": "harmony",
+    "word": "harmony",
+    "partOfSpeech": "noun",
+    "meaning": "Peaceful agreement, or notes that sound good together.",
+    "example": "The three sisters live in harmony."
+  },
+  {
+    "id": "haven",
+    "word": "haven",
+    "partOfSpeech": "noun",
+    "meaning": "A safe and peaceful place.",
+    "example": "Her kitchen was a haven for the whole street."
+  },
+  {
+    "id": "hearten",
+    "word": "hearten",
+    "partOfSpeech": "verb",
+    "meaning": "To make someone feel more hopeful.",
+    "example": "We were heartened by all your messages."
+  },
+  {
+    "id": "heed",
+    "word": "heed",
+    "partOfSpeech": "verb",
+    "meaning": "To pay careful attention to advice or a warning.",
+    "example": "I am glad I heeded my mother’s advice."
+  },
+  {
+    "id": "heritage",
+    "word": "heritage",
+    "partOfSpeech": "noun",
+    "meaning": "What is passed down from earlier generations.",
+    "example": "These songs are part of our heritage."
+  },
+  {
+    "id": "hinder",
+    "word": "hinder",
+    "partOfSpeech": "verb",
+    "meaning": "To make it harder for something to happen.",
+    "example": "Don’t let pride hinder you from saying sorry."
+  },
+  {
+    "id": "hospitable",
+    "word": "hospitable",
+    "partOfSpeech": "adjective",
+    "meaning": "Welcoming to guests.",
+    "example": "They are so hospitable that no one leaves hungry."
+  },
+  {
+    "id": "humane",
+    "word": "humane",
+    "partOfSpeech": "adjective",
+    "meaning": "Kind and caring towards people and animals.",
+    "example": "The farm is known for its humane treatment of animals."
+  },
+  {
+    "id": "humility",
+    "word": "humility",
+    "partOfSpeech": "noun",
+    "meaning": "Not thinking you are better than others.",
+    "example": "It takes humility to ask for help."
+  },
+  {
+    "id": "idyllic",
+    "word": "idyllic",
+    "partOfSpeech": "adjective",
+    "meaning": "Peaceful, happy and beautiful.",
+    "example": "We spent an idyllic week by the lake."
+  },
+  {
+    "id": "illuminate",
+    "word": "illuminate",
+    "partOfSpeech": "verb",
+    "meaning": "To light up, or to make something clear.",
+    "example": "Her example illuminated the whole idea."
+  },
+  {
+    "id": "immerse",
+    "word": "immerse",
+    "partOfSpeech": "verb",
+    "meaning": "To become completely involved in something.",
+    "example": "He immersed himself in learning the guitar."
+  },
+  {
+    "id": "immutable",
+    "word": "immutable",
+    "partOfSpeech": "adjective",
+    "meaning": "Never changing.",
+    "example": "Her love for them was immutable."
+  },
+  {
+    "id": "impart",
+    "word": "impart",
+    "partOfSpeech": "verb",
+    "meaning": "To pass on knowledge or a quality.",
+    "example": "He imparted his skills to the apprentices."
+  },
+  {
+    "id": "impartial",
+    "word": "impartial",
+    "partOfSpeech": "adjective",
+    "meaning": "Not favouring one side.",
+    "example": "We asked an impartial friend to decide."
+  },
+  {
+    "id": "impeccable",
+    "word": "impeccable",
+    "partOfSpeech": "adjective",
+    "meaning": "Perfect, without faults.",
+    "example": "Her timing was impeccable."
+  },
+  {
+    "id": "impede",
+    "word": "impede",
+    "partOfSpeech": "verb",
+    "meaning": "To slow something down or block it.",
+    "example": "Fallen branches impeded our progress."
+  },
+  {
+    "id": "imperative",
+    "word": "imperative",
+    "partOfSpeech": "adjective",
+    "meaning": "Extremely important.",
+    "example": "It is imperative that you take this medicine daily."
+  },
+  {
+    "id": "impetuous",
+    "word": "impetuous",
+    "partOfSpeech": "adjective",
+    "meaning": "Acting quickly without thinking.",
+    "example": "It was an impetuous decision, and he regretted it."
+  },
+  {
+    "id": "implore",
+    "word": "implore",
+    "partOfSpeech": "verb",
+    "meaning": "To beg with deep feeling.",
+    "example": "She implored him to stay one more night."
+  },
+  {
+    "id": "incisive",
+    "word": "incisive",
+    "partOfSpeech": "adjective",
+    "meaning": "Clear, sharp and direct.",
+    "example": "His incisive question went to the heart of the matter."
+  },
+  {
+    "id": "inclusive",
+    "word": "inclusive",
+    "partOfSpeech": "adjective",
+    "meaning": "Making everyone welcome.",
+    "example": "They planned an inclusive party with games for all ages."
+  },
+  {
+    "id": "indelible",
+    "word": "indelible",
+    "partOfSpeech": "adjective",
+    "meaning": "Impossible to remove or forget.",
+    "example": "That teacher left an indelible mark on me."
+  },
+  {
+    "id": "indispensable",
+    "word": "indispensable",
+    "partOfSpeech": "adjective",
+    "meaning": "So important that you can’t do without it.",
+    "example": "A good friend is indispensable."
+  },
+  {
+    "id": "indomitable",
+    "word": "indomitable",
+    "partOfSpeech": "adjective",
+    "meaning": "Impossible to defeat.",
+    "example": "She faced each setback with an indomitable spirit."
+  },
+  {
+    "id": "ineffable",
+    "word": "ineffable",
+    "partOfSpeech": "adjective",
+    "meaning": "Too great to be described in words.",
+    "example": "Holding the baby brought him ineffable joy."
+  },
+  {
+    "id": "infectious",
+    "word": "infectious",
+    "partOfSpeech": "adjective",
+    "meaning": "Quickly spreading to others.",
+    "example": "His infectious laugh filled the room."
+  },
+  {
+    "id": "ingenious",
+    "word": "ingenious",
+    "partOfSpeech": "adjective",
+    "meaning": "Very clever and original.",
+    "example": "What an ingenious way to store the chairs!"
+  },
+  {
+    "id": "ingenuous",
+    "word": "ingenuous",
+    "partOfSpeech": "adjective",
+    "meaning": "Innocent, open and trusting.",
+    "example": "The child’s ingenuous question made us think."
+  },
+  {
+    "id": "inherent",
+    "word": "inherent",
+    "partOfSpeech": "adjective",
+    "meaning": "Existing as a natural part of something.",
+    "example": "Every person has inherent worth."
+  },
+  {
+    "id": "innate",
+    "word": "innate",
+    "partOfSpeech": "adjective",
+    "meaning": "Something you are born with.",
+    "example": "She has an innate sense of rhythm."
+  },
+  {
+    "id": "inquisitive",
+    "word": "inquisitive",
+    "partOfSpeech": "adjective",
+    "meaning": "Curious and eager to learn.",
+    "example": "Inquisitive children ask a hundred questions a day."
+  },
+  {
+    "id": "insight",
+    "word": "insight",
+    "partOfSpeech": "noun",
+    "meaning": "A deep or clear understanding.",
+    "example": "The book gave me insight into my own habits."
+  },
+  {
+    "id": "instil",
+    "word": "instil",
+    "partOfSpeech": "verb",
+    "meaning": "To slowly build an idea or quality in someone.",
+    "example": "My parents instilled in us a respect for elders."
+  },
+  {
+    "id": "integrity",
+    "word": "integrity",
+    "partOfSpeech": "noun",
+    "meaning": "Honesty and strong moral principles.",
+    "example": "He had the integrity to return the extra money."
+  },
+  {
+    "id": "intrepid",
+    "word": "intrepid",
+    "partOfSpeech": "adjective",
+    "meaning": "Brave and adventurous.",
+    "example": "The intrepid hikers set off before dawn."
+  },
+  {
+    "id": "intrinsic",
+    "word": "intrinsic",
+    "partOfSpeech": "adjective",
+    "meaning": "Belonging to something by its very nature.",
+    "example": "Honest work has intrinsic value."
+  },
+  {
+    "id": "intuition",
+    "word": "intuition",
+    "partOfSpeech": "noun",
+    "meaning": "Knowing something by feeling, not by reasoning.",
+    "example": "My intuition told me she needed a call."
+  },
+  {
+    "id": "invigorate",
+    "word": "invigorate",
+    "partOfSpeech": "verb",
+    "meaning": "To fill with energy.",
+    "example": "The cold morning air invigorated us."
+  },
+  {
+    "id": "jovial",
+    "word": "jovial",
+    "partOfSpeech": "adjective",
+    "meaning": "Cheerful and friendly.",
+    "example": "The jovial shopkeeper knew everyone by name."
+  },
+  {
+    "id": "jubilant",
+    "word": "jubilant",
+    "partOfSpeech": "adjective",
+    "meaning": "Full of joy because of a success.",
+    "example": "The jubilant family danced in the yard."
+  },
+  {
+    "id": "judicious",
+    "word": "judicious",
+    "partOfSpeech": "adjective",
+    "meaning": "Showing good judgement.",
+    "example": "A judicious word at the right time can end a quarrel."
+  },
+  {
+    "id": "juxtapose",
+    "word": "juxtapose",
+    "partOfSpeech": "verb",
+    "meaning": "To place two things side by side to compare them.",
+    "example": "The photos juxtapose the old street and the new one."
+  },
+  {
+    "id": "kindle",
+    "word": "kindle",
+    "partOfSpeech": "verb",
+    "meaning": "To start a fire or a feeling.",
+    "example": "One good teacher kindled his love of science."
+  },
+  {
+    "id": "kinship",
+    "word": "kinship",
+    "partOfSpeech": "noun",
+    "meaning": "A family tie, or a feeling of closeness.",
+    "example": "I felt a kinship with her from the first day."
+  },
+  {
+    "id": "knack",
+    "word": "knack",
+    "partOfSpeech": "noun",
+    "meaning": "A natural skill for doing something.",
+    "example": "Grandpa has a knack for calming babies."
+  },
+  {
+    "id": "laconic",
+    "word": "laconic",
+    "partOfSpeech": "adjective",
+    "meaning": "Using very few words.",
+    "example": "His laconic reply was simply, “Done.”"
+  },
+  {
+    "id": "languid",
+    "word": "languid",
+    "partOfSpeech": "adjective",
+    "meaning": "Slow and relaxed.",
+    "example": "We spent a languid afternoon in the shade."
+  },
+  {
+    "id": "laud",
+    "word": "laud",
+    "partOfSpeech": "verb",
+    "meaning": "To praise.",
+    "example": "The paper lauded the young doctor’s work."
+  },
+  {
+    "id": "lavish",
+    "word": "lavish",
+    "partOfSpeech": "adjective",
+    "meaning": "Very generous or rich.",
+    "example": "They laid out a lavish meal for the visitors."
+  },
+  {
+    "id": "legacy",
+    "word": "legacy",
+    "partOfSpeech": "noun",
+    "meaning": "What a person leaves behind for others.",
+    "example": "Her kindness is her greatest legacy."
+  },
+  {
+    "id": "lenient",
+    "word": "lenient",
+    "partOfSpeech": "adjective",
+    "meaning": "Not strict when punishing or judging.",
+    "example": "The teacher was lenient because the bus was late."
+  },
+  {
+    "id": "levity",
+    "word": "levity",
+    "partOfSpeech": "noun",
+    "meaning": "Humour or a lack of seriousness.",
+    "example": "A little levity helped us through the long meeting."
+  },
+  {
+    "id": "lithe",
+    "word": "lithe",
+    "partOfSpeech": "adjective",
+    "meaning": "Able to bend and move easily.",
+    "example": "The lithe dancer seemed to float."
+  },
+  {
+    "id": "lucid",
+    "word": "lucid",
+    "partOfSpeech": "adjective",
+    "meaning": "Clear and easy to understand.",
+    "example": "She gave a lucid account of what happened."
+  },
+  {
+    "id": "lull",
+    "word": "lull",
+    "partOfSpeech": "verb",
+    "meaning": "To calm someone, often to sleep.",
+    "example": "The sound of rain lulled him to sleep."
+  },
+  {
+    "id": "luminous",
+    "word": "luminous",
+    "partOfSpeech": "adjective",
+    "meaning": "Shining with soft light.",
+    "example": "The moon was luminous over the fields."
+  },
+  {
+    "id": "magnanimous",
+    "word": "magnanimous",
+    "partOfSpeech": "adjective",
+    "meaning": "Generous and forgiving, especially to a rival.",
+    "example": "She was magnanimous in victory and praised the other team."
+  },
+  {
+    "id": "maxim",
+    "word": "maxim",
+    "partOfSpeech": "noun",
+    "meaning": "A short saying that gives a rule for life.",
+    "example": "His favourite maxim was to measure twice and cut once."
+  },
+  {
+    "id": "meander",
+    "word": "meander",
+    "partOfSpeech": "verb",
+    "meaning": "To wander slowly with no fixed direction.",
+    "example": "The path meanders along the river."
+  },
+  {
+    "id": "mellow",
+    "word": "mellow",
+    "partOfSpeech": "adjective",
+    "meaning": "Soft, relaxed and pleasant.",
+    "example": "Dad has grown mellow with age."
+  },
+  {
+    "id": "memento",
+    "word": "memento",
+    "partOfSpeech": "noun",
+    "meaning": "Something kept to remember a person or event.",
+    "example": "She kept the ticket as a memento of their first trip."
+  },
+  {
+    "id": "mentor",
+    "word": "mentor",
+    "partOfSpeech": "noun",
+    "meaning": "An experienced person who guides someone.",
+    "example": "My first manager became a lifelong mentor."
+  },
+  {
+    "id": "mercurial",
+    "word": "mercurial",
+    "partOfSpeech": "adjective",
+    "meaning": "Changing mood often and quickly.",
+    "example": "The weather was mercurial, sunny then stormy."
+  },
+  {
+    "id": "meticulous",
+    "word": "meticulous",
+    "partOfSpeech": "adjective",
+    "meaning": "Very careful about every detail.",
+    "example": "He kept meticulous notes of every harvest."
+  },
+  {
+    "id": "mettle",
+    "word": "mettle",
+    "partOfSpeech": "noun",
+    "meaning": "Courage to carry on when things are hard.",
+    "example": "That long winter tested their mettle."
+  },
+  {
+    "id": "mirth",
+    "word": "mirth",
+    "partOfSpeech": "noun",
+    "meaning": "Laughter and happiness.",
+    "example": "The room rang with mirth."
+  },
+  {
+    "id": "mitigate",
+    "word": "mitigate",
+    "partOfSpeech": "verb",
+    "meaning": "To make something less harmful.",
+    "example": "Good drains mitigate the risk of flooding."
+  },
+  {
+    "id": "mollify",
+    "word": "mollify",
+    "partOfSpeech": "verb",
+    "meaning": "To calm someone who is angry.",
+    "example": "A sincere apology mollified her."
+  },
+  {
+    "id": "muse",
+    "word": "muse",
+    "partOfSpeech": "verb",
+    "meaning": "To think about something quietly.",
+    "example": "She mused about what to cook for the visitors."
+  },
+  {
+    "id": "myriad",
+    "word": "myriad",
+    "partOfSpeech": "noun",
+    "meaning": "A very large number.",
+    "example": "A myriad of stars shone above the farm."
+  },
+  {
+    "id": "nascent",
+    "word": "nascent",
+    "partOfSpeech": "adjective",
+    "meaning": "Just beginning to develop.",
+    "example": "Their nascent business needs patience."
+  },
+  {
+    "id": "nimble",
+    "word": "nimble",
+    "partOfSpeech": "adjective",
+    "meaning": "Quick and light in movement or thought.",
+    "example": "The goat’s nimble feet found every ledge."
+  },
+  {
+    "id": "nostalgia",
+    "word": "nostalgia",
+    "partOfSpeech": "noun",
+    "meaning": "A warm, slightly sad longing for the past.",
+    "example": "The old song filled us with nostalgia."
+  },
+  {
+    "id": "nuance",
+    "word": "nuance",
+    "partOfSpeech": "noun",
+    "meaning": "A very small difference in meaning or feeling.",
+    "example": "Listen for the nuance in how she says “fine”."
+  },
+  {
+    "id": "nurture",
+    "word": "nurture",
+    "partOfSpeech": "verb",
+    "meaning": "To care for something and help it grow.",
+    "example": "Good parents nurture their children’s gifts."
+  },
+  {
+    "id": "oblivious",
+    "word": "oblivious",
+    "partOfSpeech": "adjective",
+    "meaning": "Not noticing what is happening.",
+    "example": "He was oblivious to the noise around him."
+  },
+  {
+    "id": "obstinate",
+    "word": "obstinate",
+    "partOfSpeech": "adjective",
+    "meaning": "Refusing to change your mind.",
+    "example": "The obstinate donkey would not move."
+  },
+  {
+    "id": "onerous",
+    "word": "onerous",
+    "partOfSpeech": "adjective",
+    "meaning": "Heavy and hard to carry out.",
+    "example": "Sharing an onerous task makes it lighter."
+  },
+  {
+    "id": "pacify",
+    "word": "pacify",
+    "partOfSpeech": "verb",
+    "meaning": "To make someone calm.",
+    "example": "He pacified the crying baby with a song."
+  },
+  {
+    "id": "palpable",
+    "word": "palpable",
+    "partOfSpeech": "adjective",
+    "meaning": "So strong that you can almost touch it.",
+    "example": "The joy in the room was palpable."
+  },
+  {
+    "id": "panacea",
+    "word": "panacea",
+    "partOfSpeech": "noun",
+    "meaning": "Something believed to solve every problem.",
+    "example": "Money helps, but it isn’t a panacea."
+  },
+  {
+    "id": "paragon",
+    "word": "paragon",
+    "partOfSpeech": "noun",
+    "meaning": "A perfect example of a good quality.",
+    "example": "My neighbour is a paragon of patience."
+  },
+  {
+    "id": "pensive",
+    "word": "pensive",
+    "partOfSpeech": "adjective",
+    "meaning": "Deep in thought, often a little sadly.",
+    "example": "She looked pensive as the train pulled away."
+  },
+  {
+    "id": "perceptive",
+    "word": "perceptive",
+    "partOfSpeech": "adjective",
+    "meaning": "Good at noticing and understanding things.",
+    "example": "A perceptive friend sees when you are tired."
+  },
+  {
+    "id": "perennial",
+    "word": "perennial",
+    "partOfSpeech": "adjective",
+    "meaning": "Lasting or coming back year after year.",
+    "example": "Finding time is a perennial problem."
+  },
+  {
+    "id": "perpetuate",
+    "word": "perpetuate",
+    "partOfSpeech": "verb",
+    "meaning": "To make something continue.",
+    "example": "Telling the stories perpetuates his memory."
+  },
+  {
+    "id": "perseverance",
+    "word": "perseverance",
+    "partOfSpeech": "noun",
+    "meaning": "Continuing to try in spite of difficulty.",
+    "example": "Perseverance got her through nursing school."
+  },
+  {
+    "id": "philanthropy",
+    "word": "philanthropy",
+    "partOfSpeech": "noun",
+    "meaning": "Helping others, often by giving money.",
+    "example": "Her philanthropy built two schools."
+  },
+  {
+    "id": "placate",
+    "word": "placate",
+    "partOfSpeech": "verb",
+    "meaning": "To make someone less angry.",
+    "example": "He placated his sister by sharing his cake."
+  },
+  {
+    "id": "placid",
+    "word": "placid",
+    "partOfSpeech": "adjective",
+    "meaning": "Calm and peaceful.",
+    "example": "The lake was placid in the early morning."
+  },
+  {
+    "id": "plausible",
+    "word": "plausible",
+    "partOfSpeech": "adjective",
+    "meaning": "Seeming likely to be true.",
+    "example": "His reason for being late sounded plausible."
+  },
+  {
+    "id": "plethora",
+    "word": "plethora",
+    "partOfSpeech": "noun",
+    "meaning": "A very large amount of something.",
+    "example": "We had a plethora of tomatoes this summer."
+  },
+  {
+    "id": "poignant",
+    "word": "poignant",
+    "partOfSpeech": "adjective",
+    "meaning": "Causing a deep feeling of sadness or tenderness.",
+    "example": "The farewell was a poignant moment."
+  },
+  {
+    "id": "poise",
+    "word": "poise",
+    "partOfSpeech": "noun",
+    "meaning": "Calm confidence.",
+    "example": "She answered every question with poise."
+  },
+  {
+    "id": "pragmatic",
+    "word": "pragmatic",
+    "partOfSpeech": "adjective",
+    "meaning": "Dealing with things in a practical way.",
+    "example": "We need a pragmatic plan, not a perfect one."
+  },
+  {
+    "id": "precarious",
+    "word": "precarious",
+    "partOfSpeech": "adjective",
+    "meaning": "Not safe or steady.",
+    "example": "The ladder looked precarious."
+  },
+  {
+    "id": "precocious",
+    "word": "precocious",
+    "partOfSpeech": "adjective",
+    "meaning": "Clever at an unusually young age.",
+    "example": "The precocious child was reading at three."
+  },
+  {
+    "id": "prodigious",
+    "word": "prodigious",
+    "partOfSpeech": "adjective",
+    "meaning": "Amazingly large or great.",
+    "example": "She has a prodigious memory for birthdays."
+  },
+  {
+    "id": "profound",
+    "word": "profound",
+    "partOfSpeech": "adjective",
+    "meaning": "Very deep or strong.",
+    "example": "His words had a profound effect on me."
+  },
+  {
+    "id": "prolific",
+    "word": "prolific",
+    "partOfSpeech": "adjective",
+    "meaning": "Producing a lot.",
+    "example": "She was a prolific writer of letters."
+  },
+  {
+    "id": "propensity",
+    "word": "propensity",
+    "partOfSpeech": "noun",
+    "meaning": "A natural tendency to behave in a certain way.",
+    "example": "I have a propensity to talk when I am nervous."
+  },
+  {
+    "id": "prudent",
+    "word": "prudent",
+    "partOfSpeech": "adjective",
+    "meaning": "Wise and careful about the future.",
+    "example": "It is prudent to save a little every month."
+  },
+  {
+    "id": "quaint",
+    "word": "quaint",
+    "partOfSpeech": "adjective",
+    "meaning": "Attractive in an old-fashioned way.",
+    "example": "We stayed in a quaint cottage by the sea."
+  },
+  {
+    "id": "quell",
+    "word": "quell",
+    "partOfSpeech": "verb",
+    "meaning": "To stop or calm something.",
+    "example": "Deep breaths helped her quell her nerves."
+  },
+  {
+    "id": "radiant",
+    "word": "radiant",
+    "partOfSpeech": "adjective",
+    "meaning": "Shining with light or happiness.",
+    "example": "The bride was radiant."
+  },
+  {
+    "id": "rapport",
+    "word": "rapport",
+    "partOfSpeech": "noun",
+    "meaning": "An easy, friendly understanding between people.",
+    "example": "The nurse quickly built a rapport with him."
+  },
+  {
+    "id": "reassure",
+    "word": "reassure",
+    "partOfSpeech": "verb",
+    "meaning": "To take away someone’s worry.",
+    "example": "He called to reassure us that he had arrived."
+  },
+  {
+    "id": "reciprocate",
+    "word": "reciprocate",
+    "partOfSpeech": "verb",
+    "meaning": "To give back what you receive.",
+    "example": "They had us to dinner, and we want to reciprocate."
+  },
+  {
+    "id": "reconcile",
+    "word": "reconcile",
+    "partOfSpeech": "verb",
+    "meaning": "To become friendly again after a quarrel.",
+    "example": "The sisters reconciled after ten silent years."
+  },
+  {
+    "id": "redolent",
+    "word": "redolent",
+    "partOfSpeech": "adjective",
+    "meaning": "Strongly suggesting or smelling of something.",
+    "example": "The kitchen was redolent of cinnamon."
+  },
+  {
+    "id": "rejuvenate",
+    "word": "rejuvenate",
+    "partOfSpeech": "verb",
+    "meaning": "To make someone feel young or fresh again.",
+    "example": "A week at home rejuvenated him."
+  },
+  {
+    "id": "relish",
+    "word": "relish",
+    "partOfSpeech": "verb",
+    "meaning": "To enjoy something very much.",
+    "example": "I relish our quiet mornings together."
+  },
+  {
+    "id": "reminisce",
+    "word": "reminisce",
+    "partOfSpeech": "verb",
+    "meaning": "To talk happily about the past.",
+    "example": "The old friends reminisced until midnight."
+  },
+  {
+    "id": "remorse",
+    "word": "remorse",
+    "partOfSpeech": "noun",
+    "meaning": "Deep regret for something you did wrong.",
+    "example": "He felt remorse for his harsh words."
+  },
+  {
+    "id": "replenish",
+    "word": "replenish",
+    "partOfSpeech": "verb",
+    "meaning": "To fill something up again.",
+    "example": "Rest replenishes your strength."
+  },
+  {
+    "id": "repose",
+    "word": "repose",
+    "partOfSpeech": "noun",
+    "meaning": "A state of rest and calm.",
+    "example": "After lunch came an hour of repose."
+  },
+  {
+    "id": "resilient",
+    "word": "resilient",
+    "partOfSpeech": "adjective",
+    "meaning": "Able to recover after difficulty.",
+    "example": "Children are more resilient than we think."
+  },
+  {
+    "id": "resolute",
+    "word": "resolute",
+    "partOfSpeech": "adjective",
+    "meaning": "Firm and determined.",
+    "example": "She was resolute about finishing the course."
+  },
+  {
+    "id": "resonate",
+    "word": "resonate",
+    "partOfSpeech": "verb",
+    "meaning": "To feel true or meaningful to someone.",
+    "example": "The sermon resonated with many of us."
+  },
+  {
+    "id": "respite",
+    "word": "respite",
+    "partOfSpeech": "noun",
+    "meaning": "A short rest from something hard.",
+    "example": "A neighbour’s visit gave the carer some respite."
+  },
+  {
+    "id": "reticent",
+    "word": "reticent",
+    "partOfSpeech": "adjective",
+    "meaning": "Not saying much about your feelings.",
+    "example": "He is reticent about his time in the war."
+  },
+  {
+    "id": "reverence",
+    "word": "reverence",
+    "partOfSpeech": "noun",
+    "meaning": "Deep respect.",
+    "example": "She spoke of her teacher with reverence."
+  },
+  {
+    "id": "robust",
+    "word": "robust",
+    "partOfSpeech": "adjective",
+    "meaning": "Strong and healthy.",
+    "example": "At eighty he was still robust."
+  },
+  {
+    "id": "sagacious",
+    "word": "sagacious",
+    "partOfSpeech": "adjective",
+    "meaning": "Wise, with good judgement.",
+    "example": "We took the problem to our sagacious aunt."
+  },
+  {
+    "id": "salient",
+    "word": "salient",
+    "partOfSpeech": "adjective",
+    "meaning": "Most important or easy to notice.",
+    "example": "He repeated the salient points at the end."
+  },
+  {
+    "id": "sanguine",
+    "word": "sanguine",
+    "partOfSpeech": "adjective",
+    "meaning": "Hopeful that things will go well.",
+    "example": "She is sanguine about her chances."
+  },
+  {
+    "id": "savour",
+    "word": "savour",
+    "partOfSpeech": "verb",
+    "meaning": "To enjoy something slowly and fully.",
+    "example": "Savour the last days of the holiday."
+  },
+  {
+    "id": "serendipity",
+    "word": "serendipity",
+    "partOfSpeech": "noun",
+    "meaning": "Finding something good by chance.",
+    "example": "It was serendipity that we sat next to each other."
+  },
+  {
+    "id": "serene",
+    "word": "serene",
+    "partOfSpeech": "adjective",
+    "meaning": "Calm and peaceful.",
+    "example": "The garden is serene at dawn."
+  },
+  {
+    "id": "solace",
+    "word": "solace",
+    "partOfSpeech": "noun",
+    "meaning": "Comfort in a time of sadness.",
+    "example": "He found solace in music."
+  },
+  {
+    "id": "solicitous",
+    "word": "solicitous",
+    "partOfSpeech": "adjective",
+    "meaning": "Showing care and concern for someone.",
+    "example": "The neighbours were solicitous after the fire."
+  },
+  {
+    "id": "solidarity",
+    "word": "solidarity",
+    "partOfSpeech": "noun",
+    "meaning": "Support and unity within a group.",
+    "example": "We stood with them in solidarity."
+  },
+  {
+    "id": "sonorous",
+    "word": "sonorous",
+    "partOfSpeech": "adjective",
+    "meaning": "Having a deep, rich sound.",
+    "example": "His sonorous voice filled the hall."
+  },
+  {
+    "id": "steadfast",
+    "word": "steadfast",
+    "partOfSpeech": "adjective",
+    "meaning": "Loyal and not changing.",
+    "example": "She was steadfast in her care for him."
+  },
+  {
+    "id": "stoic",
+    "word": "stoic",
+    "partOfSpeech": "adjective",
+    "meaning": "Bearing pain without complaint.",
+    "example": "He was stoic about his injury."
+  },
+  {
+    "id": "sublime",
+    "word": "sublime",
+    "partOfSpeech": "adjective",
+    "meaning": "So beautiful that it fills you with wonder.",
+    "example": "The view from the hill was sublime."
+  },
+  {
+    "id": "succinct",
+    "word": "succinct",
+    "partOfSpeech": "adjective",
+    "meaning": "Said clearly in few words.",
+    "example": "Her succinct answer saved us all time."
+  },
+  {
+    "id": "succour",
+    "word": "succour",
+    "partOfSpeech": "noun",
+    "meaning": "Help given to someone in need.",
+    "example": "The church gave succour to the flood victims."
+  },
+  {
+    "id": "tactful",
+    "word": "tactful",
+    "partOfSpeech": "adjective",
+    "meaning": "Careful not to upset people.",
+    "example": "There is a tactful way to say no."
+  },
+  {
+    "id": "temperate",
+    "word": "temperate",
+    "partOfSpeech": "adjective",
+    "meaning": "Mild and not extreme.",
+    "example": "He gave a temperate reply to an angry letter."
+  },
+  {
+    "id": "tenacious",
+    "word": "tenacious",
+    "partOfSpeech": "adjective",
+    "meaning": "Not giving up easily.",
+    "example": "The tenacious student asked until she understood."
+  },
+  {
+    "id": "thrive",
+    "word": "thrive",
+    "partOfSpeech": "verb",
+    "meaning": "To grow strong and do well.",
+    "example": "Friendships thrive on regular calls."
+  },
+  {
+    "id": "tranquil",
+    "word": "tranquil",
+    "partOfSpeech": "adjective",
+    "meaning": "Quiet and peaceful.",
+    "example": "We found a tranquil spot for lunch."
+  },
+  {
+    "id": "transcend",
+    "word": "transcend",
+    "partOfSpeech": "verb",
+    "meaning": "To go beyond a limit.",
+    "example": "Kindness transcends language."
+  },
+  {
+    "id": "ubiquitous",
+    "word": "ubiquitous",
+    "partOfSpeech": "adjective",
+    "meaning": "Found everywhere.",
+    "example": "Mobile phones are now ubiquitous."
+  },
+  {
+    "id": "unassuming",
+    "word": "unassuming",
+    "partOfSpeech": "adjective",
+    "meaning": "Modest and not wanting attention.",
+    "example": "The unassuming man turned out to be the chief surgeon."
+  },
+  {
+    "id": "unwavering",
+    "word": "unwavering",
+    "partOfSpeech": "adjective",
+    "meaning": "Steady and never weakening.",
+    "example": "I am grateful for your unwavering support."
+  },
+  {
+    "id": "uplift",
+    "word": "uplift",
+    "partOfSpeech": "verb",
+    "meaning": "To make someone feel happier or more hopeful.",
+    "example": "Her visit uplifted the whole ward."
+  },
+  {
+    "id": "valiant",
+    "word": "valiant",
+    "partOfSpeech": "adjective",
+    "meaning": "Brave and determined.",
+    "example": "He made a valiant effort to finish the race."
+  },
+  {
+    "id": "venerable",
+    "word": "venerable",
+    "partOfSpeech": "adjective",
+    "meaning": "Respected because of age or wisdom.",
+    "example": "A venerable baobab stands at the crossroads."
+  },
+  {
+    "id": "verdant",
+    "word": "verdant",
+    "partOfSpeech": "adjective",
+    "meaning": "Green with plants.",
+    "example": "After the rains the hills were verdant."
+  },
+  {
+    "id": "versatile",
+    "word": "versatile",
+    "partOfSpeech": "adjective",
+    "meaning": "Able to do many different things.",
+    "example": "Maize flour is a versatile ingredient."
+  },
+  {
+    "id": "vigilant",
+    "word": "vigilant",
+    "partOfSpeech": "adjective",
+    "meaning": "Watching carefully for danger.",
+    "example": "Stay vigilant when you cross the road."
+  },
+  {
+    "id": "vivacious",
+    "word": "vivacious",
+    "partOfSpeech": "adjective",
+    "meaning": "Lively and full of spirit.",
+    "example": "My vivacious aunt is always first to dance."
+  },
+  {
+    "id": "whimsical",
+    "word": "whimsical",
+    "partOfSpeech": "adjective",
+    "meaning": "Playful and a little unusual.",
+    "example": "She drew whimsical animals on every card."
+  },
+  {
+    "id": "wistful",
+    "word": "wistful",
+    "partOfSpeech": "adjective",
+    "meaning": "Sad in a gentle way, wishing for something.",
+    "example": "He gave a wistful look at his old school."
+  },
+  {
+    "id": "zealous",
+    "word": "zealous",
+    "partOfSpeech": "adjective",
+    "meaning": "Showing great energy for a cause.",
+    "example": "She is a zealous champion of girls’ education."
+  },
+  {
+    "id": "zenith",
+    "word": "zenith",
+    "partOfSpeech": "noun",
+    "meaning": "The highest or most successful point.",
+    "example": "The sun reached its zenith as we stopped for lunch."
+  },
+  {
+    "id": "zest",
+    "word": "zest",
+    "partOfSpeech": "noun",
+    "meaning": "Great enthusiasm and enjoyment.",
+    "example": "Grandma has a real zest for life."
+  }
+]

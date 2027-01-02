@@ -1,0 +1,504 @@
+The quotes import-books.mjs looks up, one on each line under its book's number:
+passage | what it may be saying | the work it is from, if the book holds several
+The passage must be word for word. We write the explanation ourselves.
+
+## 11
+it's no use going back to yesterday, because I was a different person then. | We change every day, so there is no need to keep living in the past.
+
+## 15
+I know not all that may be coming, but be it what it will, I'll go to it laughing. | We can't know what is ahead, but we can choose the spirit we meet it with.
+
+## 23
+You have seen how a man was made a slave; you shall see how a slave was made a man. | No one can take away a person's dignity for good. Douglass fought to win his back.
+
+## 26
+The mind is its own place, and in itself Can make a Heaven of Hell, a Hell of Heaven. | How we think can turn a hard place into a good one, or ruin a good one.
+
+## 33
+It is to the credit of human nature that, except where its selfishness is brought into play, it loves more readily than it hates. | Most people would rather love than hate when they get the chance.
+
+## 45
+isn't it nice to think that tomorrow is a new day with no mistakes in it yet? | Whatever went wrong today, tomorrow gives you a fresh start.
+It's been my experience that you can nearly always enjoy things if you make up your mind firmly that you will. | Enjoying something is partly a choice you make before it begins.
+Kindred spirits are not so scarce as I used to think. | There are more people who understand you than you might think.
+I'm so glad I live in a world where there are Octobers. | Notice the seasons and small things that make you glad to be alive.
+Isn't it splendid to think of all the things there are to find out about? | The world is full of things to learn, and that is a reason to be glad.
+Next to trying and winning, the best thing is trying and failing. | Failing at something worthwhile still beats never trying.
+looking forward to things is half the pleasure of them | Let yourself enjoy the waiting, not only the day itself.
+
+## 46
+I will honour Christmas in my heart, and try to keep it all the year. | The warmth and generosity of Christmas can last all year if we choose to keep it.
+there is nothing in the world so irresistibly contagious as laughter and good-humour. | Good humour spreads from person to person, so yours can lift a whole room.
+no space of regret can make amends for one life's opportunity misused! | Regret can't give back a chance we missed, so use the one in front of you.
+Mankind was my business. | Caring for people is the most important work we have.
+it is good to be children sometimes, and never better than at Christmas | It does us good to play and be silly now and then.
+
+## 47
+I believe the nicest and sweetest days are not those on which anything very splendid or wonderful or exciting happens but just those that bring simple little pleasures, following one another softly, like pearls slipping off a string. | The best days are often quiet ones, made of small pleasures.
+We should regret our mistakes and learn from them, but never carry them forward into the future with us. | Learn from what went wrong, then put it down.
+
+## 51
+Humor is the spiciest condiment in the feast of existence. | Laughter adds flavour to life, even on ordinary days.
+
+## 55
+True courage is in facing danger when you are afraid | Being brave doesn't mean having no fear. It means going on with it.
+Experience is the only thing that brings knowledge, and the longer you are on earth the more experience you are sure to get. | Be patient with yourself. Living teaches us as we go.
+There is no place like home. | Nothing else feels like the place where you are loved.
+
+## 84
+nothing contributes so much to tranquillise the mind as a steady purpose | Having one clear aim can settle a restless mind.
+
+## 100
+They do not love that do not show their love. | Love needs to be shown. People can't feel what we keep hidden. | The Two Gentlemen of Verona
+Love sought is good, but given unsought is better. | It is good to be loved when you ask for it, and even better when it comes freely. | Twelfth Night
+I can no other answer make but thanks, And thanks, and ever thanks | Sometimes a heartfelt thank you is all we can give, and it is enough. | Twelfth Night
+How far that little candle throws his beams! So shines a good deed in a naughty world. | One small good deed can shine a long way in a dark place. | The Merchant of Venice
+I count myself in nothing else so happy As in a soul rememb'ring my good friends | Remembering good friends is a kind of happiness on its own. | Richard II
+Love all, trust a few, Do wrong to none. | Be kind to everyone, choose carefully whom you rely on, and harm no one. | All’s Well That Ends Well
+My bounty is as boundless as the sea, My love as deep; the more I give to thee, The more I have, for both are infinite. | Love doesn't run out. Giving it away leaves you with more. | Romeo and Juliet
+Love looks not with the eyes, but with the mind | Love sees who a person is, not only how they look. | A Midsummer Night’s Dream
+Love comforteth like sunshine after rain | Being loved after a hard time feels like the sun coming out. | Venus and Adonis
+Our doubts are traitors, And make us lose the good we oft might win By fearing to attempt. | Doubt can cost us good things simply because we never try. | Measure for Measure
+The quality of mercy is not strain'd, It droppeth as the gentle rain from heaven Upon the place beneath. | Mercy can't be forced. It falls freely, like rain. | The Merchant of Venice
+This above all: to thine own self be true | Be honest with yourself first, and honesty with others will follow. | Hamlet
+there is nothing either good or bad but thinking makes it so | How we think about something shapes how it feels. | Hamlet
+Give every man thine ear, but few thy voice | Listen to everyone, and be careful with what you say. | Hamlet
+Sweet are the uses of adversity | Hard times can leave us with something good. | As You Like It
+The fool doth think he is wise, but the wise man knows himself to be a fool. | The wiser we get, the more we see how much we don't know. | As You Like It
+love is not love Which alters when it alteration finds | Real love stays when people and circumstances change. | Sonnet 116
+Better three hours too soon than a minute too late. | Being early is a way to show you care. | The Merry Wives of Windsor
+A friend should bear his friend's infirmities | Good friends are patient with each other's weaknesses. | Julius Caesar
+Knowledge the wing wherewith we fly to heaven | Learning lifts us higher than we could go without it. | Henry VI, Part 2
+Speak low, if you speak love. | Love doesn't need to be loud. Say it gently. | Much Ado About Nothing
+How poor are they that have not patience! What wound did ever heal but by degrees? | Healing takes time, so be patient with it. | Othello
+He is well paid that is well satisfied | Feeling good about what you did is a reward in itself. | The Merchant of Venice
+'Tis not enough to help the feeble up, But to support him after. | Real help doesn't stop after the first hand up. | Timon of Athens
+Have more than thou showest, Speak less than thou knowest | You don't need to show off all you have or say all you know. | King Lear
+
+## 102
+Courage is resistance to fear, mastery of fear--not absence of fear. | Brave people feel afraid too. They act anyway.
+Habit is habit, and not to be flung out of the window by any man, but coaxed down-stairs a step at a time. | Change a habit gently, one small step after another.
+Nothing so needs reforming as other people's habits. | A joke with a point: we notice others' faults much faster than our own.
+
+## 113
+Where you tend a rose, my lad, A thistle cannot grow. | Fill your life with good things and the bad ones have less room to grow.
+thoughts--just mere thoughts--are as powerful as electric batteries--as good for one as sunlight is, or as bad for one as poison. | What you keep thinking about can heal you or harm you.
+At first people refuse to believe that a strange new thing can be done, then they begin to hope it can be done, then they see it can be done--then it is done and all the world wonders why it was not done centuries ago. | New ideas always look impossible before they look obvious.
+
+## 141
+We have all a better guide in ourselves, if we would attend to it, than any other person can be. | You often know what is right already, if you stop and listen to yourself.
+if one scheme of happiness fails, human nature turns to another | When one plan for happiness fails, we can find another.
+
+## 145
+What do we live for, if it is not to make life less difficult to each other? | We are here to make things a little easier for each other.
+the growing good of the world is partly dependent on unhistoric acts | The world gets better through quiet, good acts that nobody writes about.
+people are almost always better than their neighbors think they are | Most people are kinder than their reputation, so give them a chance.
+it is a narrow mind which cannot look at a subject from various points of view. | Try to see things the way someone else sees them.
+
+## 146
+If Nature has made you for a giver, your hands are born open, and so is your heart | Some people are natural givers. Their hands follow their hearts.
+
+## 158
+There is no charm equal to tenderness of heart | A soft, caring heart is more attractive than any other quality.
+If I loved you less, I might be able to talk about it more. | The deepest feelings can be the hardest to put into words.
+It is such a happiness when good people get together | Time with good company is one of life's simple joys.
+
+## 161
+It is not time or opportunity that is to determine intimacy;--it is disposition alone. | Closeness depends on how well two people fit, not on how long they have known each other.
+Know your own happiness. You want nothing but patience--or give it a more fascinating name, call it hope. | Know what makes you happy, and be patient while it comes.
+I wish as well as every body else to be perfectly happy; but, like every body else it must be in my own way. | Everyone wants to be happy, but happiness looks different for each of us.
+
+## 174
+Nowadays people know the price of everything and the value of nothing. | What something costs and what it is worth are not the same.
+
+## 205
+If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them. | Big dreams are fine. The next step is the practical work that holds them up.
+Goodness is the only investment that never fails. | Doing good always pays back in some way.
+Could a greater miracle take place than for us to look through each other's eyes for an instant? | Seeing life through someone else's eyes, even briefly, can change how we treat them.
+I had three chairs in my house; one for solitude, two for friendship, three for society. | A good life has room for time alone, for close friends and for company.
+Only that day dawns to which we are awake. | A day only counts if we are awake to it and paying attention.
+However mean your life is, meet it and live it; do not shun it and call it hard names. | Face the life you have with courage instead of hiding from it or cursing it.
+To affect the quality of the day, that is the highest of arts. | You can make a day better by the spirit you bring to it.
+Our life is frittered away by detail. | Small details can eat up our time, so keep life simple.
+Things do not change; we change. | When life feels different, it may be because we have grown.
+If a man does not keep pace with his companions, perhaps it is because he hears a different drummer. | People move through life in their own way, and that deserves respect.
+Rather than love, than money, than fame, give me truth. | Honesty is worth more than anything that looks good from outside.
+Heaven is under our feet as well as over our heads. | There is wonder right where you are standing.
+a man is rich in proportion to the number of things which he can afford to let alone. | The less you need, the freer and richer you are.
+Time is but the stream I go a-fishing in. | Time keeps flowing. What matters is what we draw from it.
+Love your life, poor as it is. | Even a hard life has things in it worth loving.
+if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours. | Start living towards what you hope for, and more becomes possible.
+Public opinion is a weak tyrant compared with our own private opinion. | What you think of yourself shapes your life more than what others think.
+It is never too late to give up our prejudices. | You can let go of an unfair belief at any age.
+Books are the treasured wealth of the world | Books keep the best of what people have learned and pass it on.
+
+## 216
+He who lightly promises is sure to keep but little faith | Be slow to promise, so the promises you make are ones you can keep.
+the journey of a thousand li commenced with a single step. | Even the longest journey starts with one small step, so take it.
+He who knows other men is discerning; he who knows himself is intelligent. | Understanding others is useful, but understanding yourself goes deeper.
+He who is satisfied with his lot is rich | Being content with what you have is its own kind of wealth.
+All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small. | Deal with things while they are small, before they grow hard.
+He who overcomes others is strong; he who overcomes himself is mighty. | Mastering your own temper and habits takes more strength than beating someone else.
+The softest thing in the world dashes against and overcomes the hardest | Gentleness can succeed where force fails, as water wears down stone.
+Let it be still, and it will gradually become clear. | When things are confused, waiting quietly can help you see.
+
+## 271
+if we see cruelty or wrong that we have the power to stop, and do nothing, we make ourselves sharers in the guilt. | If you can stop something cruel, looking away makes you part of it.
+there is no religion without love | Faith that doesn't make us kinder has missed the point.
+
+## 289
+there is nothing--absolute nothing--half so much worth doing as simply messing about in boats. | Time spent on something you simply enjoy isn't wasted.
+
+## 507
+Our deeds determine us, as much as we determine our deeds | Our choices shape us, just as we shape our choices.
+
+## 514
+I'm not afraid of storms, for I'm learning how to sail my ship. | Troubles are less frightening when you see them as practice.
+love is a great beautifier. | Loving and being loved brings out the beauty in people.
+love is the only thing that we can carry with us when we go, and it makes the end so easy. | In the end love is what stays with us, more than anything we own.
+Have regular hours for work and play, make each day both useful and pleasant, and prove that you understand the worth of time by employing it well. | Balance work and rest, and use your time in a way you will be glad of.
+conceit spoils the finest genius. | Talent is easily ruined by thinking too highly of yourself.
+I do think that families are the most beautiful things in all the world! | The people we belong to are a gift worth noticing.
+Work is wholesome, and there is plenty for everyone. | Useful work is good for us, and there is always some to share.
+
+## 575
+a man that studieth revenge, keeps his own wounds green, which otherwise would heal, and do well. | Holding on to revenge keeps your own hurt from healing.
+Reading maketh a full man; conference a ready man; and writing an exact man. | Reading fills the mind, talking sharpens it and writing makes it clear.
+A wise man will make more opportunities, than he finds. | Don't only wait for a chance. You can often create one.
+prosperity doth best discover vice, but adversity doth best discover virtue. | Easy times show our faults, and hard times show our strengths.
+in taking revenge, a man is but even with his enemy; but in passing it over, he is superior | Getting even makes you equal. Forgiving makes you bigger.
+GOD Almighty first planted a garden. And indeed it is the purest of human pleasures. | Growing things is one of the oldest and simplest joys.
+
+## 580
+There are dark shadows on the earth, but its lights are stronger in the contrast. | Hard times can make the good ones shine more.
+
+## 599
+The world is a looking-glass, and gives back to every man the reflection of his own face. | The world often treats us the way we treat it. Smile, and it smiles back.
+
+## 652
+Few things are impossible to diligence and skill. | With practice and steady effort, most things can be done.
+Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful. | We need both a good heart and a good understanding.
+
+## 766
+never do tomorrow what you can do today. Procrastination is the thief of time. Collar him! | Don't put it off. If you can do it today, do it.
+It's in vain, Trot, to recall the past, unless it works some influence upon the present. | Look back to learn something for today, not to stay there.
+trifles make the sum of life. | Life is mostly made of little things, so they are worth doing well.
+
+## 768
+Proud people breed sad sorrows for themselves. | Pride can cost us the very things we want most.
+Whatever our souls are made of, his and mine are the same | Some people feel like home because you understand each other so deeply.
+
+## 935
+Labour is not only a necessity and a duty, but a blessing | Having useful work to do is something to be thankful for.
+he who never made a mistake never made a discovery | Mistakes are part of finding something new.
+The shortest way to do many things is to do only one thing at once | Give one task your full attention, then move to the next.
+To wait patiently, however, men must work cheerfully. | Waiting is easier when your hands and mind are busy with good work.
+
+## 967
+The pain of parting is nothing to the joy of meeting again. | Goodbyes hurt, but seeing each other again is worth it.
+
+## 969
+all our talents increase in the using, and every faculty, both good and bad, strengthens by exercise | Whatever you practise grows, so practise what is good.
+
+## 1023
+Constancy in love is a good thing, but it means nothing, and is nothing, without constancy in every kind of effort. | Being faithful shows in everything we do, not only in what we feel.
+
+## 1260
+I would always rather be happy than dignified | Being happy matters more than looking impressive.
+Life appears to me too short to be spent in nursing animosity or registering wrongs. | Life is too short to hold grudges.
+Conventionality is not morality. | Following custom isn't the same as doing right.
+I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself. | When no one is there to support you, be a good friend to yourself.
+Even for me life had its gleams of sunshine. | Even in a hard season there are bright moments to notice.
+
+## 1322
+Behold, I do not give lectures or a little charity, When I give I give myself. | The best thing you can offer someone is yourself, not just your advice or money.
+I am larger, better than I thought, I did not know I held so much goodness. | There is more good in you than you may have realised.
+Not I, not any one else can travel that road for you, You must travel it for yourself. | Others can walk beside you, but your life is yours to live.
+I exist as I am, that is enough | You don't have to prove your worth. You are enough.
+Henceforth I ask not good-fortune, I myself am good-fortune | Stop waiting for luck and trust what you already carry.
+a mouse is miracle enough | Even the smallest living thing is amazing if you stop to look.
+
+## 1342
+Think only of the past as its remembrance gives you pleasure. | Let the past bring you pleasure, and leave the rest of it behind.
+Vanity and pride are different things, though the words are often used synonymously. | Respecting yourself isn't the same as needing others to admire you.
+Till this moment, I never knew myself. | Seeing that we were wrong can teach us who we are.
+My courage always rises with every attempt to intimidate me. | Pressure can bring out a strength you didn't expect.
+
+## 1400
+Take nothing on its looks; take everything on evidence. There's no better rule. | Don't judge by how things look. Find out what is true.
+Heaven knows we need never be ashamed of our tears, for they are rain upon the blinding dust of earth, overlying our hard hearts. | Crying is nothing to be ashamed of. It can soften us.
+suffering has been stronger than all other teaching, and has taught me to understand what your heart used to be. | Pain can teach us to understand what someone else once felt.
+
+## 1934
+I was angry with my friend: I told my wrath, my wrath did end. | Talking honestly with a friend can end anger before it grows.
+
+## 1998
+one must still have chaos in one, to give birth to a dancing star. | Something beautiful can come out of a messy, unsettled time.
+
+## 2376
+success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed. | Success is better measured by what you overcame than by where you ended up.
+those who are happiest are those who do the most for others | Helping other people is one of the surest ways to be happy.
+there is as much dignity in tilling a field as in writing a poem. | All honest work deserves respect, whatever kind it is.
+Few things help an individual more than to place responsibility upon him, and to let him know that you trust him. | Trusting people with something important helps them grow.
+No man who continues to add something to the material, intellectual, and moral well-being of the place in which he lives is long left without proper reward. | Keep making your community better, and good will come back to you.
+I would permit no man, no matter what his colour might be, to narrow and degrade my soul by making me hate him. | Hatred harms the one who carries it, so don't let anyone put it in you.
+I have begun everything with the idea that I could succeed | Starting with belief gives the work a fair chance.
+
+## 2397
+One can never consent to creep when one feels an impulse to soar. | Once you feel you could do more, it is hard to settle for less.
+Everything has its wonders, even darkness and silence, and I learn, whatever state I may be in, therein to be content. | There is something good to find in every situation, even a dark one.
+the best and most beautiful things in the world cannot be seen nor even touched, but just felt in the heart. | The things that matter most can't be seen or held, only felt.
+my friends have made the story of my life. | Our lives are shaped by the friends who share them.
+knowledge is happiness | Learning something true can be a deep joy.
+literature is my Utopia. | In books, no one is shut out, and everyone is welcome.
+
+## 2428
+Hope springs eternal in the human breast | People keep hoping, even when times are hard.
+Act well your part, there all the honour lies. | Whatever your role is, the honour comes from doing it well.
+An honest man's the noblest work of God | Simple honesty is one of the finest things a person can have.
+Just as the twig is bent, the tree's inclined. | What we learn when we are young shapes how we grow.
+
+## 2808
+In the face of a true friend a man sees as it were a second self. | A true friend knows you so well that it is like meeting another you.
+Such friendship enhances prosperity, and relieves adversity of its burden by halving and sharing it. | Friendship makes the good times better and the hard times lighter.
+nothing inspires love, nothing conciliates affection, like virtue. | Good character draws people in more than anything else.
+Fire and water themselves, to use a common expression, are not of more universal use than friendship. | We need friends every day, just as we need water and warmth.
+friendship can only exist between good men. | To have good friends, work on being a good person.
+
+## 2895
+Grief can take care of itself; but to get the full value of a joy you must have somebody to divide it with. | Good news is better when you share it with someone.
+
+## 2944
+the only way to have a friend is to be one. | If you want good friends, start by being one.
+A friend is a person with whom I may be sincere. Before him I may think aloud. | With a real friend you can be honest and say what you think.
+a friend may well be reckoned the masterpiece of nature. | A friend is one of the finest things life can give us.
+We have a great deal more kindness than is ever spoken. | We feel more kindness than we say, so say a little more of it.
+Nothing great was ever achieved without enthusiasm. | Great things get done by people who care a lot about them.
+Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles. | Real peace comes from inside, from living by what you believe.
+Trust thyself: every heart vibrates to that iron string. | Believe in yourself. Your own sense of things is worth hearing.
+Happy is the house that shelters a friend! | A home where friends are welcome is a happy home.
+What I must do is all that concerns me, not what the people think. | Do what you know is right without worrying what others will say.
+A foolish consistency is the hobgoblin of little minds | It is fine to change your mind when you learn something new.
+Insist on yourself; never imitate. | You have something of your own to offer, so don't be a copy.
+Better be a nettle in the side of your friend than his echo. | A friend who tells you the truth is worth more than one who always agrees.
+The essence of friendship is entireness, a total magnanimity and trust. | Friendship asks us to be generous and to trust completely.
+All mankind love a lover. | Seeing someone in love makes the rest of us happy too.
+It is easy in the world to live after the world's opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude. | The hard and lovely thing is to stay yourself, kindly, among other people.
+For every thing you have missed, you have gained something else; and for every thing you gain, you lose something. | Every loss brings something, and every gain costs something.
+Though we travel the world over to find the beautiful, we must carry it with us, or we find it not. | Beauty depends on how we look as much as on where we go.
+Our strength grows out of our weakness. | The places where we struggle are often where we learn to be strong.
+Let us be silent,--so we may hear the whisper of the gods. | Quiet lets us hear what matters most.
+the ancestor of every action is a thought. | What we do begins with what we let ourselves think about.
+
+## 2945
+The only gift is a portion of thyself. | A gift means most when there is something of you in it.
+Rings and other jewels are not gifts, but apologies for gifts. | Expensive presents can't take the place of your time and care.
+The reward of a thing well done, is to have done it. | Doing something well is satisfying, even if no one rewards you for it.
+To fill the hour,--that is happiness | Happiness can be as simple as using the present hour well.
+Since our office is with moments, let us husband them. | We only ever live in moments, so use them carefully.
+Five minutes of today are worth as much to me as five minutes in the next millennium. | Today is as valuable as any day to come.
+The years teach much which the days never know. | Some lessons only make sense when we look back over a long time.
+Patience and patience, we shall win at the last. | Keep going gently. Good things can take longer than we hope.
+
+## 3296
+our heart is restless, until it repose in Thee. | Augustine says our deepest longing only finds rest in God.
+
+## 3330
+Recompense injury with justice, and recompense kindness with kindness. | Treat those who hurt you fairly, and those who help you kindly.
+What you do not want done to yourself, do not do to others. | Before you act, ask how you would feel if it were done to you.
+The superior man is modest in his speech, but exceeds in his actions. | Let what you do say more than what you claim.
+To see what is right and not to do it is want of courage. | Knowing what is right isn't enough. It takes courage to do it.
+Is it not delightful to have friends coming from distant quarters? | It is a joy when friends make the effort to visit.
+I will not be afflicted at men's not knowing me; I will be afflicted that I do not know men. | Try to understand others before worrying whether they notice you.
+He who speaks without modesty will find it difficult to make his words good. | Big talk is hard to live up to, so speak modestly.
+If a man take no thought about what is distant, he will find sorrow near at hand. | Think ahead a little, or trouble may catch you by surprise.
+He who requires much from himself and little from others, will keep himself from being the object of resentment. | Expect a lot of yourself and be gentle with others, and people won't resent you.
+To have faults and not to reform them,--this, indeed, should be pronounced having faults. | Having faults is normal. The real mistake is not trying to fix them.
+When we see men of worth, we should think of equalling them | When you meet a good person, let them inspire you.
+They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it. | Knowing something is good, loving it is better, and enjoying it is best of all.
+Learning without thought is labour lost; thought without learning is perilous. | We need both: to study, and to think about what we study.
+The cautious seldom err. | Taking a little care first saves a lot of trouble later.
+Virtue is not left to stand alone. He who practises it will have neighbors. | Live well and you will find good people beside you.
+When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it;--this is knowledge. | Being wise includes saying "I don't know" when you don't.
+The firm, the enduring, the simple, and the modest are near to virtue. | Goodness tends to be steady and quiet, not showy.
+The man of virtue makes the difficulty to be overcome his first business, and success only a subsequent consideration | Put your effort into the hard part, and let the result follow.
+By nature, men are nearly alike; by practice, they get to be wide apart. | We start out much the same. Our habits are what make us different.
+The reason why the ancients did not readily give utterance to their words, was that they feared lest their actions should not come up to them. | Speak carefully, so you can live up to what you say.
+He acts before he speaks, and afterwards speaks according to his actions. | Do the thing first, then talk about it.
+With coarse rice to eat, with water to drink, and my bended arm for a pillow;--I have still joy in the midst of these things. | Joy doesn't depend on comfort. It can live in a very simple life.
+
+## 3794
+How much better is it to join kind words to kind actions, and to enhance the value of our gifts by a civil and gracious commendation of them! | A kind word makes a kind act mean much more.
+How sweet, how precious is a gift, when he who gives does not permit himself to be thanked, and when while he gives he forgets that he has given! | The sweetest gifts are given quietly and then forgotten by the giver.
+He who intends to be grateful, let him think how he shall repay a kindness while he is receiving it. | When someone helps you, start thinking about how you can help them back.
+Do not grow weary, perform your duty, and act as becomes a good man. | Keep doing your part, even when you are tired of trying.
+Even wild beasts feel kindness, nor is there any animal so savage that good treatment will not tame it and win love from it. | Gentleness can reach almost anyone, even those who seem hard.
+No one writes down his gifts in a ledger, or like a grasping creditor demands repayment to the day and hour. | Don't keep a list of what people owe you for your kindness.
+There is no benefit so great that spitefulness can pick no holes in it, none so paltry that it cannot be made more of by friendly interpretation. | Receive small kindnesses warmly, and don't look for faults in big ones.
+It does not matter what the gift was, unless it be given and received with good will | The spirit behind a gift matters more than the gift.
+
+## 4507
+The strong, calm man is always loved and revered. | People trust and love someone who stays calm and steady.
+Dream lofty dreams, and as you dream, so shall you become. | Aim high, because the dreams you hold on to help shape you.
+He who has conquered doubt and fear has conquered failure. | Beating doubt and fear is half the work of beating failure.
+As he thinks, so he is; as he continues to think, so he remains. | Our usual thoughts shape us, so changing them can change us.
+Cherish your visions; cherish your ideals | Hold on to your hopes and the values behind them.
+CALMNESS of mind is one of the beautiful jewels of wisdom. | Staying calm is a sign of wisdom, and it can be learned.
+Self-control is strength; Right Thought is mastery; Calmness is power. | Real power begins with governing yourself.
+THE dreamers are the saviours of the world. | The world moves forward because some people imagine something better.
+The oak sleeps in the acorn; the bird waits in the egg | Great things begin small and hidden, so give them time.
+
+## 6524
+By plucking her petals you do not gather the beauty of the flower. | Some beauty is lost when we try to own it or take it apart.
+We come nearest to the great when we are great in humility. | The humbler we are, the closer we come to real greatness.
+If you shed tears when you miss the sun, you also miss the stars. | If you only grieve for what is gone, you may miss the good that is still here.
+Let life be beautiful like summer flowers and death like autumn leaves. | Live fully while you can, and let the end come gently and naturally.
+He who wants to do good knocks at the gate; he who loves finds the gate open. | Doing good out of duty is hard work, but love makes it come easily.
+Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way. | Don't cling to the good moments. Keep going and you will meet more.
+God grows weary of great kingdoms, but never of little flowers. | Power fades, but small and lovely things never stop mattering.
+Love is life in its fulness like the cup with its wine. | Love is what fills a life, as wine fills a cup.
+Kicks only raise dust and not crops from the earth. | Anger and force stir things up but don't help anything grow.
+The leaf becomes flower when it loves. | Love helps us become the best version of ourselves.
+We live in this world when we love it. | We only feel truly at home in the world when we love it.
+Be still, my heart, these great trees are prayers. | Stop for a moment near something living and let it calm you.
+They throw their shadows before them who carry their lantern on their back. | Keep your light in front of you. If you leave it behind, you walk in your own shadow.
+If you shut your door to all errors truth will be shut out. | If you never risk being wrong, you will never find out what is true.
+We read the world wrong and say that it deceives us. | When life disappoints us, it may be our reading of it that needs another look.
+The bird wishes it were a cloud. The cloud wishes it were a bird. | We often want the life someone else has, while they may be wanting ours.
+Every child comes with the message that God is not yet discouraged of man. | Each new life is a sign of hope, whatever state the world is in.
+The great earth makes herself hospitable with the help of the grass. | Small, humble things are often what make a place feel welcoming.
+Rest belongs to the work as the eyelids to the eyes. | Rest isn't the opposite of work. It is part of doing it well.
+What you are you do not see, what you see is your shadow. | It is hard to see ourselves clearly, so the people close to us can help.
+The sparrow is sorry for the peacock at the burden of its tail. | What looks like a blessing can also be a weight, and a simple life has its freedom.
+Never be afraid of the moments--thus sings the voice of the everlasting. | Don't fear the time passing. Each moment is part of something larger.
+The roots below the earth claim no rewards for making the branches fruitful. | The best help is often hidden and asks for no credit.
+Roots are the branches down in the earth. Branches are roots in the air. | What people see and what holds them up are two parts of the same life.
+When we rejoice in our fulness, then we can part with our fruits with joy. | Giving comes easily when we first notice how much we already have.
+A mind all logic is like a knife all blade. It makes the hand bleed that uses it. | Being right isn't enough. Without warmth, clever thinking can hurt you and others.
+The stars are not afraid to appear like fireflies. | You don't need to look important to be great.
+Life finds its wealth by the claims of the world, and its worth by the claims of love. | Work may fill our days, but loving people is what gives them value.
+Man does not reveal himself in his history, he struggles up through it. | Your past isn't the whole of you. You are still growing through it.
+Life has become richer by the love that has been lost. | Even love that ends leaves us with more than we had before it.
+Man is a born child, his power is the power of growth. | We are never finished. Our real strength is that we can keep learning.
+
+## 6688
+We could never have loved the earth so well if we had had no childhood in it | The places we knew as children stay dear to us all our lives.
+
+## 7164
+Where the mind is without fear and the head is held high | A hope for a place where people can think freely and live with dignity.
+
+## 8545
+Life is short and we have never too much time for gladdening the hearts of those who are traveling the dark journey with us. Oh, be swift to love, make haste to be kind! | We don't have long together, so be quick to love and be kind.
+Kindness is the principle of tact, and respect for others the first condition of savoir-vivre. | Good manners start with kindness and respect for other people.
+The man who insists upon seeing with perfect clearness before he decides, never decides. | You will never know everything first, so at some point you have to choose.
+Learn to limit yourself, to content yourself with some definite thing, and some definite work | Choosing one thing and staying with it brings peace.
+Every life is a profession of faith, and exercises an inevitable and silent propaganda. | The way you live is always teaching someone something.
+to hope always, like God; to love always--this is duty. | Keep hoping and keep loving. That is the work.
+Order means light and peace | A little order in your day can bring calm.
+
+## 9105
+We promise according to our hopes; we perform according to our fears. | We promise when we are hopeful, but fear often decides what we actually do.
+However rare true love is, true friendship is rarer. | A true friend is even rarer than true love, so value the ones you have.
+Perfect valour is to do without witnesses what one would do before all the world. | Real courage is doing the right thing when nobody will ever know.
+Before strongly desiring anything we should examine what happiness he has who possesses it. | Look at whether the thing you want has made its owners happy.
+Absence extinguishes small passions and increases great ones, as the wind will blow out a candle, and blow in a fire. | Distance shows how strong a love is. Weak feelings fade and deep ones grow.
+We should not judge of a man's merit by his great abilities, but by the use he makes of them. | Talent matters less than what you do with it.
+Quarrels would not last long if the fault was only on one side. | Most long arguments need both people to own their part.
+We easily forget those faults which are known only to ourselves. | It is worth remembering the mistakes that no one else has seen.
+If we had no faults we should not take so much pleasure in noting those of others. | Enjoying someone's faults may be a hint about our own.
+Few are sufficiently wise to prefer censure which is useful to praise which is treacherous. | Honest criticism helps more than flattery, even though it is harder to hear.
+
+## 12242
+If I can stop one heart from breaking, I shall not live in vain | Helping even one person makes a life worthwhile.
+We never know how high we are Till we are called to rise | Hard moments can show us strength we didn't know we had.
+There is no frigate like a book To take us lands away | A book can carry you further than any ship.
+Not knowing when the dawn will come I open every door | Good things can arrive without warning, so stay open to them.
+
+## 15877
+Be not ashamed to be helped; for it is thy business to do thy duty like a soldier in the assault on a town. | Asking for help isn't shameful. It helps you get the job done.
+It is peculiar to man to love even those who do wrong. | People are able to love even those who have wronged them.
+Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts. | The thoughts you repeat slowly colour who you are, so choose them well.
+No longer talk at all about the kind of man that a good man ought to be, but be such. | Don't spend your time discussing goodness. Just be good.
+If it is not right, do not do it: if it is not true, do not say it. | A simple rule: do only what is right and say only what is true.
+When thou wishest to delight thyself, think of the virtues of those who live with thee | To cheer yourself up, think of what you admire in the people around you.
+Do not act as if thou wert going to live ten thousand years. | Life is short, so don't put off what matters.
+Men exist for the sake of one another. Teach them then, or bear with them. | We are here for each other, so help people learn or be patient with them.
+Think not so much of what thou hast not as of what thou hast | Be grateful for what you have before counting what you lack.
+Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig. | There is goodness inside you, and it keeps coming if you keep looking.
+That which is not good for the swarm, neither is it good for the bee. | What hurts the group hurts each person in it too.
+very little indeed is necessary for living a happy life. | It takes very little to be happy.
+nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul | You can find calm inside yourself, without going anywhere.
+Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things. | You will meet tomorrow's problems with the same good sense you have today.
+Adapt thyself to the things with which thy lot has been cast | Work with the life you have been given instead of fighting it.
+He often acts unjustly who does not do a certain thing; not only he who does a certain thing. | Staying silent or doing nothing can also be a wrong.
+Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil. | Peace often comes from doing fewer things and doing them well.
+How easy it is to repel and to wipe away every impression which is troublesome or unsuitable, and immediately to be in all tranquillity. | You can let a troubling thought pass and come back to calm.
+The art of life is more like the wrestler's art than the dancer's | Life rarely follows the steps we planned, so be ready to meet surprises.
+
+## 16739
+I wonder why it is that we are not all kinder than we are? | It costs us little to be kinder, so why not start today?
+there is no happiness in having or in getting, but only in giving. | Happiness comes less from getting things and more from giving.
+You will find as you look back upon your life that the moments that stand out, the moments when you have really lived, are the moments when you have done things in a spirit of love. | The moments you remember most will be the ones when you acted out of love.
+To love abundantly is to live abundantly, and to love forever is to live forever. | The more you love, the more fully you live.
+Life is not a holiday, but an education. | Hard days make more sense when we see life as a place to learn.
+Without distinction, without calculation, without procrastination, love. | Love everyone, don't keep count, and don't put it off.
+Lose no chance of giving pleasure | Take every small chance to make someone happy.
+
+## 18269
+The heart has its reasons, which reason does not know. | Feelings can be true even when we can't explain them.
+Man is but a reed, the most feeble thing in nature; but he is a thinking reed. | We are fragile, but our minds make us remarkable.
+
+## 19942
+let us cultivate our garden. | Look after the part of the world that is in your care.
+
+## 20203
+Resolve to perform what you ought; perform without fail what you resolve. | Decide to do what you should, and then really do what you decided.
+Human felicity is produced not so much by great pieces of good fortune that seldom happen, as by little advantages that occur every day. | Happiness is built from small good things each day more than from rare big luck.
+Speak not but what may benefit others or yourself; avoid trifling conversation. | Before you speak, ask if it will do anyone good.
+Let all your things have their places; let each part of your business have its time. | A place for each thing and a time for each task makes life calmer.
+Be not disturbed at trifles, or at accidents common or unavoidable. | Save your energy. Small annoyances and accidents happen to everyone.
+think innocently and justly | Assume the best of people, and be fair to them in your own mind.
+He that has once done you a kindness will be more ready to do you another, than he whom you yourself have obliged. | Let people help you. It can bring them closer to you.
+
+## 31622
+although the world is full of suffering, it is full also of the overcoming of it. | There is a lot of pain in the world, and also a lot of people getting through it.
+No pessimist ever discovered the secrets of the stars, or sailed to an uncharted land, or opened a new heaven to the human spirit. | You need hope to discover anything new.
+Optimism is the faith that leads to achievement; nothing can be done without hope. | Hope gives us the strength to begin and to keep going.
+The highest result of education is tolerance. | Learning should make us more accepting of other people.
+I love the good that others do; for their activity is an assurance that whether I can help or not, the true and the good will stand sure. | Be glad when others do good, because you don't have to fix everything alone.
+My share in the work of the world may be limited; but the fact that it is work makes it precious. | Your part may be small, but it still matters.
+I demand that the world be good, and lo, it obeys. | When we look for good in the world, we start to find it.
+
+## 45109
+Men are disturbed not by things, but by the views which they take of things. | It is often our view of a thing that upsets us, more than the thing itself.
+Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well. | You can't control everything that happens, but accepting it brings peace.
+Never proclaim yourself a philosopher, nor make much talk among the ignorant about your principles, but show them by actions. | Let people see what you believe from how you live.
+If you would improve, be content to be thought foolish and dull with regard to externals. | To grow, you have to care less about how you look to others.
+
+## 58585
+You give but little when you give of your possessions. It is when you give of yourself that you truly give. | Money is a small gift. Your time and attention are the real ones.
+Work is love made visible. | When you work with care, people can feel your love in what you make.
+Your friend is your needs answered. | A good friend gives you what your heart was missing.
+let there be spaces in your togetherness | Even close couples need some space to be themselves.
+in the sweetness of friendship let there be laughter, and sharing of pleasures. | Friendship isn't only for serious times. Laugh and have fun together.
+in the dew of little things the heart finds its morning and is refreshed. | Small joys refresh the heart, so look out for them.
+let your best be for your friend. | Give your friends your best, not just what is left over.
+The deeper that sorrow carves into your being, the more joy you can contain. | Great sadness can make room in us for great joy.
+It is well to give when asked, but it is better to give unasked, through understanding | Notice what someone needs and help before they have to ask.
+Love gives naught but itself and takes naught but from itself. | Love isn't a trade. It gives itself and asks for nothing else.
+Your daily life is your temple and your religion. | What you do each day shows what you truly believe.
+You pray in your distress and in your need; would that you might pray also in the fullness of your joy and in your days of abundance. | Be as quick to give thanks in good times as you are to ask for help in hard ones.
+forget not that the earth delights to feel your bare feet and the winds long to play with your hair. | Go outside and enjoy the simple pleasure of being alive.
+Beauty is eternity gazing at itself in a mirror. | When something beautiful stops us, we glimpse what lasts.
+Your joy is your sorrow unmasked. | The things that make us happiest and saddest often come from the same place.
+think not you can direct the course of love, for love, if it finds you worthy, directs your course. | Love can't be managed like a project. Let it change you.
+There are those who give with joy, and that joy is their reward. | When you love to give, the giving itself is enough.
+Your reason and your passion are the rudder and the sails of your seafaring soul. | You need feeling to move you and good sense to steer you.
+And let there be no purpose in friendship save the deepening of the spirit. | A true friend is not a means to something. The friendship is the point.
+Love one another, but make not a bond of love | Love should hold people close without tying them down.
+
+## 64576
+Mankind is born for mutual assistance, anger for mutual ruin | We do better helping each other than fighting.
+The greatest remedy for anger is delay | When you are angry, wait before you act.
+courage loves a lofty path. | Courage often means choosing the harder and better way.
+Fire tries gold, misfortune tries brave men. | Trouble tests us, and shows what we are made of.
