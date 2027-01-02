@@ -6,7 +6,7 @@ import { inboxCount } from '@/captures/store';
 import { AppText } from '@/components/app-text';
 import { PressScale } from '@/components/press-scale';
 import { useLive } from '@/db/use-live';
-import { colors, radius, shadows, spacing } from '@/theme';
+import { colors, gradients, radius, shadows, spacing } from '@/theme';
 
 export function InboxButton() {
   const { data: count = 0 } = useLive(inboxCount);
@@ -39,10 +39,10 @@ const styles = StyleSheet.create({
     minHeight: 48,
     paddingHorizontal: 12,
     borderRadius: radius.full,
-    backgroundColor: colors.navy,
+    backgroundImage: gradients.glass,
     borderWidth: 1,
     borderColor: colors.hairline,
-    boxShadow: shadows.card,
+    boxShadow: shadows.glass,
   },
   count: { fontVariant: ['tabular-nums'] },
 });

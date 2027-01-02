@@ -1,5 +1,242 @@
 [
-  { "id": "placeholder-lesson-1", "title": "Placeholder lesson 1", "body": "This is where the lesson goes. It will be two to four sentences, written or reviewed by you.", "action": "Placeholder action 1" },
-  { "id": "placeholder-lesson-2", "title": "Placeholder lesson 2", "body": "This is where the lesson goes. It will be two to four sentences, written or reviewed by you.", "action": "Placeholder action 2" },
-  { "id": "placeholder-lesson-3", "title": "Placeholder lesson 3", "body": "This is where the lesson goes. It will be two to four sentences, written or reviewed by you.", "action": "Placeholder action 3" }
+  {
+    "id": "g20203-do-what-you-said-you-would",
+    "title": "Do what you said you would",
+    "body": "Resolve to perform what you ought; perform without fail what you resolve.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "action": "Pick one promise you have already made and finish it before Sunday."
+  },
+  {
+    "id": "g3794-give-before-they-ask",
+    "title": "Give before they ask",
+    "body": "We ought, therefore, to divine every man’s wishes, and when we have discovered them, to set him free from the hard necessity of asking; you may be sure that a benefit which comes unasked will be delightful and will not be forgotten.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "action": "Do one thing for someone before they have to ask."
+  },
+  {
+    "id": "g3794-give-something-that-lasts",
+    "title": "Give something that lasts",
+    "body": "Few remain grateful after the present is gone: many more remember their presents only while they make use of them. If possible, I should like my present not to be consumed; let it remain in existence, let it stick to my friend and share his life.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "action": "Write down one lasting gift someone you love would use every week."
+  },
+  {
+    "id": "g3794-don-t-make-them-chase-you",
+    "title": "Don’t make them chase you",
+    "body": "Nothing is more heartbreaking than to be forced to beg for the very thing which you already have been promised.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "action": "Ask someone close to you if they are still waiting on you for anything."
+  },
+  {
+    "id": "g8545-don-t-wait-to-be-kind",
+    "title": "Don’t wait to be kind",
+    "body": "Oh, do not let us wait to be just or pitiful or demonstrative toward those we love until they or we are struck down by illness or threatened with death! Life is short and we have never too much time for gladdening the hearts of those who are traveling the dark journey with us.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "action": "Tell one person today what they mean to you."
+  },
+  {
+    "id": "g16739-do-it-now",
+    "title": "Do it now",
+    "body": "I shall pass through this world but once. Any good thing, therefore, that I can do, or any kindness that I can show to any human being, let me do it now. Let me not defer it or neglect it, for I shall not pass this way again.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "action": "Choose the kindness you keep putting off and do it today."
+  },
+  {
+    "id": "g16739-happiness-you-can-give",
+    "title": "Happiness you can give",
+    "body": "What God has put in our power is the happiness of those about us, and that is largely to be secured by our being kind to them.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "action": "Do one small thing that makes someone’s day easier at home."
+  },
+  {
+    "id": "g15877-notice-the-good-in-them",
+    "title": "Notice the good in them",
+    "body": "When thou wishest to delight thyself, think of the virtues of those who live with thee; for instance, the activity of one, and the modesty of another, and the liberality of a third, and some other good quality of a fourth.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "action": "Name one good quality in each person you live with, and tell them."
+  },
+  {
+    "id": "g15877-give-without-keeping-score",
+    "title": "Give without keeping score",
+    "body": "One man, when he has done a service to another, is ready to set it down to his account as a favor conferred. Another is not ready to do this, but still in his own mind he thinks of the man as his debtor, and he knows what he has done. A third in a manner does not even know what he has done, but he is like a vine which has produced grapes, and seeks for nothing more after it has once produced its proper fruit.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "action": "Do something helpful and don’t mention it to anyone."
+  },
+  {
+    "id": "g15877-stand-like-the-rock",
+    "title": "Stand like the rock",
+    "body": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "action": "When something upsets you this week, take three slow breaths before you answer."
+  },
+  {
+    "id": "g64576-let-anger-wait",
+    "title": "Let anger wait",
+    "body": "The greatest remedy for anger is delay: beg anger to grant you this at the first, not in order that it may pardon the offence, but that it may form a right judgment about it: if it delays, it will come to an end.",
+    "author": "Seneca",
+    "source": "Minor Dialogues, translated by Aubrey Stewart",
+    "action": "If you feel angry, wait an hour before you reply."
+  },
+  {
+    "id": "g45109-pick-the-right-handle",
+    "title": "Pick the right handle",
+    "body": "Everything has two handles: one by which it may be borne, another by which it cannot. If your brother acts unjustly, do not lay hold on the affair by the handle of his injustice, for by that it cannot be borne, but rather by the opposite—that he is your brother, that he was brought up with you.",
+    "author": "Epictetus",
+    "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
+    "action": "Think of someone who hurt you, and remember one good thing you share."
+  },
+  {
+    "id": "g3330-ask-yourself-three-things",
+    "title": "Ask yourself three things",
+    "body": "I daily examine myself on three points:—whether, in transacting business for others, I may have been not faithful;—whether, in intercourse with friends, I may have been not sincere;—whether I may have not mastered and practised the instructions of my teacher.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "action": "Tonight, ask yourself if you kept your word today."
+  },
+  {
+    "id": "g3330-learn-from-everyone",
+    "title": "Learn from everyone",
+    "body": "When I walk along with two others, they may serve me as my teachers. I will select their good qualities and follow them, their bad qualities and avoid them.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "action": "Copy one good habit from someone you spend time with."
+  },
+  {
+    "id": "g216-start-with-one-step",
+    "title": "Start with one step",
+    "body": "The tree which fills the arms grew from the tiniest sprout; the tower of nine storeys rose from a (small) heap of earth; the journey of a thousand li commenced with a single step.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "action": "Spend ten minutes on the task that feels too big."
+  },
+  {
+    "id": "g2808-share-your-good-news",
+    "title": "Share your good news",
+    "body": "What can be more delightful than to have some one to whom you can say everything with the same absolute confidence as to yourself? Is not prosperity robbed of half its value if you have no one to share your joy?",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "action": "Call a friend and share one good thing that happened."
+  },
+  {
+    "id": "g575-talk-to-a-friend",
+    "title": "Talk to a friend",
+    "body": "There is no man, that imparteth his joys to his friend, but he joyeth the more; and no man that imparteth his griefs to his friend, but he grieveth the less.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "action": "Ask a friend how they are really doing, and listen to the whole answer."
+  },
+  {
+    "id": "g2945-give-part-of-yourself",
+    "title": "Give part of yourself",
+    "body": "The only gift is a portion of thyself. Thou must bleed for me. Therefore the poet brings his poem; the shepherd, his lamb; the farmer, corn; the miner, a gem; the sailor, coral and shells; the painter, his picture; the girl, a handkerchief of her own sewing.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "action": "Make something for someone instead of buying it."
+  },
+  {
+    "id": "g2944-say-the-kind-thing-aloud",
+    "title": "Say the kind thing aloud",
+    "body": "We have a great deal more kindness than is ever spoken.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "action": "Say out loud one kind thing you have only been thinking."
+  },
+  {
+    "id": "g2376-be-happy-for-others",
+    "title": "Be happy for others",
+    "body": "I began learning that those who are happiest are those who do the most for others. This lesson I have tried to carry with me ever since.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "action": "Give someone an hour of your time this week."
+  },
+  {
+    "id": "g4507-tend-your-mind",
+    "title": "Tend your mind",
+    "body": "Man’s mind may be likened to a garden, which may be intelligently cultivated or allowed to run wild; but whether cultivated or neglected, it must, and will, bring forth.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "action": "Swap ten minutes of scrolling for something that feeds your mind."
+  },
+  {
+    "id": "g31622-look-for-the-best",
+    "title": "Look for the best",
+    "body": "I try to increase the power God has given me to see the best in everything and every one, and make that Best a part of my life.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "action": "Find something good in a person you find difficult."
+  },
+  {
+    "id": "g2397-keep-trying",
+    "title": "Keep trying",
+    "body": "There were so many difficulties in the way, so many discouragements; but I kept on trying, knowing that patience and perseverance would win in the end.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "action": "Go back to one thing you gave up on and try once more."
+  },
+  {
+    "id": "g21-show-them-don-t-tell-them",
+    "title": "Show them, don’t tell them",
+    "body": "A Crab said to her son, “Why do you walk so one-sided, my child? It is far more becoming to go straight forward.” The young Crab replied: “Quite true, dear Mother; and if you will show me the straight way, I will promise to walk in it.” The Mother tried in vain, and submitted without remonstrance to the reproof of her child. Example is more powerful than precept.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Pick one thing you ask of others and do it yourself first."
+  },
+  {
+    "id": "g21-help-first-advise-later",
+    "title": "Help first, advise later",
+    "body": "A Boy bathing in a river was in danger of being drowned. He called out to a passing traveler for help, but instead of holding out a helping hand, the man stood by unconcernedly, and scolded the boy for his imprudence. “Oh, sir!” cried the youth, “pray help me now and scold me afterwards.” Counsel without help is useless.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "When someone brings you a problem, ask how you can help before you advise."
+  },
+  {
+    "id": "g21-see-your-own-faults-first",
+    "title": "See your own faults first",
+    "body": "Hence it is that men are quick to see the faults of others, and yet are often blind to their own failings.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Say sorry for one thing that was your fault."
+  },
+  {
+    "id": "g21-don-t-try-to-do-it",
+    "title": "Don’t try to do it all at once",
+    "body": "A Boy put his hand into a pitcher full of filberts. He grasped as many as he could possibly hold, but when he tried to pull out his hand, he was prevented from doing so by the neck of the pitcher. Unwilling to lose his filberts, and yet unable to withdraw his hand, he burst into tears and bitterly lamented his disappointment. A bystander said to him, “Be satisfied with half the quantity, and you will readily draw out your hand.” Do not attempt too much at once.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Take one thing off your list so you can do the rest well."
+  },
+  {
+    "id": "g21-notice-who-shelters-you",
+    "title": "Notice who shelters you",
+    "body": "Two Travelers, worn out by the heat of the summer’s sun, laid themselves down at noon under the widespreading branches of a Plane-Tree. As they rested under its shade, one of the Travelers said to the other, “What a singularly useless tree is the Plane! It bears no fruit, and is not of the least service to man.” The Plane-Tree, interrupting him, said, “You ungrateful fellows! Do you, while receiving benefits from me and resting under my shade, dare to describe me as useless, and unprofitable?” Some men underrate their best blessings.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Thank someone for a thing they do so often that you stopped noticing."
+  },
+  {
+    "id": "g21-be-ready-yourself",
+    "title": "Be ready yourself",
+    "body": "A Traveler about to set out on a journey saw his Dog stand at the door stretching himself. He asked him sharply: “Why do you stand there gaping? Everything is ready but you, so come with me instantly.” The Dog, wagging his tail, replied: “O, master! I am quite ready; it is you for whom I am waiting.” The loiterer often blames delay on his more active friend.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Be ready ten minutes early for someone."
+  },
+  {
+    "id": "g21-small-help-counts",
+    "title": "Small help counts",
+    "body": "An Ant went to the bank of a river to quench its thirst, and being carried away by the rush of the stream, was on the point of drowning. A Dove sitting on a tree overhanging the water plucked a leaf and let it fall into the stream close to her. The Ant climbed onto it and floated in safety to the bank.",
+    "author": "Aesop",
+    "source": "Three Hundred Aesop’s Fables, translated by George Fyler Townsend",
+    "action": "Offer a small bit of help to someone who can’t repay you."
+  }
 ]

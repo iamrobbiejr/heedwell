@@ -1,7 +1,1115 @@
 [
-  { "id": "placeholder-quote-1", "text": "Placeholder quote 1. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
-  { "id": "placeholder-quote-2", "text": "Placeholder quote 2. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
-  { "id": "placeholder-quote-3", "text": "Placeholder quote 3. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
-  { "id": "placeholder-quote-4", "text": "Placeholder quote 4. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false },
-  { "id": "placeholder-quote-5", "text": "Placeholder quote 5. A checked quote will go here.", "author": "Placeholder author", "source": "Placeholder", "verified": false }
+  {
+    "id": "g45-isn-t-it-nice-to-think",
+    "text": "Isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-it-s-been-my-experience-that",
+    "text": "It’s been my experience that you can nearly always enjoy things if you make up your mind firmly that you will.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-kindred-spirits-are-not-so-scarce",
+    "text": "Kindred spirits are not so scarce as I used to think.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g45-i-m-so-glad-i-live",
+    "text": "I’m so glad I live in a world where there are Octobers.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Green Gables",
+    "verified": true
+  },
+  {
+    "id": "g46-i-will-honour-christmas-in-my",
+    "text": "I will honour Christmas in my heart, and try to keep it all the year.",
+    "author": "Charles Dickens",
+    "source": "A Christmas Carol",
+    "verified": true
+  },
+  {
+    "id": "g46-there-is-nothing-in-the-world",
+    "text": "There is nothing in the world so irresistibly contagious as laughter and good-humour.",
+    "author": "Charles Dickens",
+    "source": "A Christmas Carol",
+    "verified": true
+  },
+  {
+    "id": "g46-no-space-of-regret-can-make",
+    "text": "No space of regret can make amends for one life’s opportunity misused!",
+    "author": "Charles Dickens",
+    "source": "A Christmas Carol",
+    "verified": true
+  },
+  {
+    "id": "g47-i-believe-the-nicest-and-sweetest",
+    "text": "I believe the nicest and sweetest days are not those on which anything very splendid or wonderful or exciting happens but just those that bring simple little pleasures, following one another softly, like pearls slipping off a string.",
+    "author": "L. M. Montgomery",
+    "source": "Anne of Avonlea",
+    "verified": true
+  },
+  {
+    "id": "g100-they-do-not-love-that-do",
+    "text": "They do not love that do not show their love.",
+    "author": "William Shakespeare",
+    "source": "The Two Gentlemen of Verona",
+    "verified": true
+  },
+  {
+    "id": "g100-love-sought-is-good-but-given",
+    "text": "Love sought is good, but given unsought is better.",
+    "author": "William Shakespeare",
+    "source": "Twelfth Night",
+    "verified": true
+  },
+  {
+    "id": "g100-i-can-no-other-answer-make",
+    "text": "I can no other answer make but thanks, And thanks, and ever thanks.",
+    "author": "William Shakespeare",
+    "source": "Twelfth Night",
+    "verified": true
+  },
+  {
+    "id": "g100-how-far-that-little-candle-throws",
+    "text": "How far that little candle throws his beams! So shines a good deed in a naughty world.",
+    "author": "William Shakespeare",
+    "source": "The Merchant of Venice",
+    "verified": true
+  },
+  {
+    "id": "g100-i-count-myself-in-nothing-else",
+    "text": "I count myself in nothing else so happy As in a soul rememb’ring my good friends.",
+    "author": "William Shakespeare",
+    "source": "Richard II",
+    "verified": true
+  },
+  {
+    "id": "g100-love-all-trust-a-few-do",
+    "text": "Love all, trust a few, Do wrong to none.",
+    "author": "William Shakespeare",
+    "source": "All’s Well That Ends Well",
+    "verified": true
+  },
+  {
+    "id": "g100-my-bounty-is-as-boundless-as",
+    "text": "My bounty is as boundless as the sea, My love as deep; the more I give to thee, The more I have, for both are infinite.",
+    "author": "William Shakespeare",
+    "source": "Romeo and Juliet",
+    "verified": true
+  },
+  {
+    "id": "g100-love-looks-not-with-the-eyes",
+    "text": "Love looks not with the eyes, but with the mind.",
+    "author": "William Shakespeare",
+    "source": "A Midsummer Night’s Dream",
+    "verified": true
+  },
+  {
+    "id": "g100-love-comforteth-like-sunshine-after-rain",
+    "text": "Love comforteth like sunshine after rain.",
+    "author": "William Shakespeare",
+    "source": "Venus and Adonis",
+    "verified": true
+  },
+  {
+    "id": "g113-where-you-tend-a-rose-my",
+    "text": "Where you tend a rose, my lad, A thistle cannot grow.",
+    "author": "Frances Hodgson Burnett",
+    "source": "The Secret Garden",
+    "verified": true
+  },
+  {
+    "id": "g141-we-have-all-a-better-guide",
+    "text": "We have all a better guide in ourselves, if we would attend to it, than any other person can be.",
+    "author": "Jane Austen",
+    "source": "Mansfield Park",
+    "verified": true
+  },
+  {
+    "id": "g145-what-do-we-live-for-if",
+    "text": "What do we live for, if it is not to make life less difficult to each other?",
+    "author": "George Eliot",
+    "source": "Middlemarch",
+    "verified": true
+  },
+  {
+    "id": "g145-the-growing-good-of-the-world",
+    "text": "The growing good of the world is partly dependent on unhistoric acts.",
+    "author": "George Eliot",
+    "source": "Middlemarch",
+    "verified": true
+  },
+  {
+    "id": "g145-people-are-almost-always-better-than",
+    "text": "People are almost always better than their neighbors think they are.",
+    "author": "George Eliot",
+    "source": "Middlemarch",
+    "verified": true
+  },
+  {
+    "id": "g158-there-is-no-charm-equal-to",
+    "text": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "source": "Emma",
+    "verified": true
+  },
+  {
+    "id": "g158-if-i-loved-you-less-i",
+    "text": "If I loved you less, I might be able to talk about it more.",
+    "author": "Jane Austen",
+    "source": "Emma",
+    "verified": true
+  },
+  {
+    "id": "g161-it-is-not-time-or-opportunity",
+    "text": "It is not time or opportunity that is to determine intimacy;—it is disposition alone.",
+    "author": "Jane Austen",
+    "source": "Sense and Sensibility",
+    "verified": true
+  },
+  {
+    "id": "g161-know-your-own-happiness-you-want",
+    "text": "Know your own happiness. You want nothing but patience—or give it a more fascinating name, call it hope.",
+    "author": "Jane Austen",
+    "source": "Sense and Sensibility",
+    "verified": true
+  },
+  {
+    "id": "g205-if-you-have-built-castles-in",
+    "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-goodness-is-the-only-investment-that",
+    "text": "Goodness is the only investment that never fails.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-could-a-greater-miracle-take-place",
+    "text": "Could a greater miracle take place than for us to look through each other’s eyes for an instant?",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-i-had-three-chairs-in-my",
+    "text": "I had three chairs in my house; one for solitude, two for friendship, three for society.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-only-that-day-dawns-to-which",
+    "text": "Only that day dawns to which we are awake.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-however-mean-your-life-is-meet",
+    "text": "However mean your life is, meet it and live it; do not shun it and call it hard names.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-to-affect-the-quality-of-the",
+    "text": "To affect the quality of the day, that is the highest of arts.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g205-our-life-is-frittered-away-by",
+    "text": "Our life is frittered away by detail.",
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "verified": true
+  },
+  {
+    "id": "g216-he-who-lightly-promises-is-sure",
+    "text": "He who lightly promises is sure to keep but little faith.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-the-journey-of-a-thousand-li",
+    "text": "The journey of a thousand li commenced with a single step.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-he-who-knows-other-men-is",
+    "text": "He who knows other men is discerning; he who knows himself is intelligent.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-he-who-is-satisfied-with-his",
+    "text": "He who is satisfied with his lot is rich.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g216-all-difficult-things-in-the-world",
+    "text": "All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small.",
+    "author": "Laozi",
+    "source": "The Tao Teh King, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g507-our-deeds-determine-us-as-much",
+    "text": "Our deeds determine us, as much as we determine our deeds.",
+    "author": "George Eliot",
+    "source": "Adam Bede",
+    "verified": true
+  },
+  {
+    "id": "g514-i-m-not-afraid-of-storms",
+    "text": "I’m not afraid of storms, for I’m learning how to sail my ship.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-love-is-a-great-beautifier",
+    "text": "Love is a great beautifier.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-love-is-the-only-thing-that",
+    "text": "Love is the only thing that we can carry with us when we go, and it makes the end so easy.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-have-regular-hours-for-work-and",
+    "text": "Have regular hours for work and play, make each day both useful and pleasant, and prove that you understand the worth of time by employing it well.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g514-conceit-spoils-the-finest-genius",
+    "text": "Conceit spoils the finest genius.",
+    "author": "Louisa May Alcott",
+    "source": "Little Women",
+    "verified": true
+  },
+  {
+    "id": "g575-a-man-that-studieth-revenge-keeps",
+    "text": "A man that studieth revenge, keeps his own wounds green, which otherwise would heal, and do well.",
+    "author": "Francis Bacon",
+    "source": "Essays",
+    "verified": true
+  },
+  {
+    "id": "g766-never-do-tomorrow-what-you-can",
+    "text": "Never do tomorrow what you can do today. Procrastination is the thief of time. Collar him!",
+    "author": "Charles Dickens",
+    "source": "David Copperfield",
+    "verified": true
+  },
+  {
+    "id": "g1260-i-would-always-rather-be-happy",
+    "text": "I would always rather be happy than dignified.",
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "verified": true
+  },
+  {
+    "id": "g1260-life-appears-to-me-too-short",
+    "text": "Life appears to me too short to be spent in nursing animosity or registering wrongs.",
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "verified": true
+  },
+  {
+    "id": "g1322-behold-i-do-not-give-lectures",
+    "text": "Behold, I do not give lectures or a little charity, When I give I give myself.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1322-i-am-larger-better-than-i",
+    "text": "I am larger, better than I thought, I did not know I held so much goodness.",
+    "author": "Walt Whitman",
+    "source": "Leaves of Grass",
+    "verified": true
+  },
+  {
+    "id": "g1342-think-only-of-the-past-as",
+    "text": "Think only of the past as its remembrance gives you pleasure.",
+    "author": "Jane Austen",
+    "source": "Pride and Prejudice",
+    "verified": true
+  },
+  {
+    "id": "g1400-take-nothing-on-its-looks-take",
+    "text": "Take nothing on its looks; take everything on evidence. There’s no better rule.",
+    "author": "Charles Dickens",
+    "source": "Great Expectations",
+    "verified": true
+  },
+  {
+    "id": "g2376-success-is-to-be-measured-not",
+    "text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-those-who-are-happiest-are-those",
+    "text": "Those who are happiest are those who do the most for others.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-there-is-as-much-dignity-in",
+    "text": "There is as much dignity in tilling a field as in writing a poem.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2376-few-things-help-an-individual-more",
+    "text": "Few things help an individual more than to place responsibility upon him, and to let him know that you trust him.",
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "verified": true
+  },
+  {
+    "id": "g2397-one-can-never-consent-to-creep",
+    "text": "One can never consent to creep when one feels an impulse to soar.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2397-everything-has-its-wonders-even-darkness",
+    "text": "Everything has its wonders, even darkness and silence, and I learn, whatever state I may be in, therein to be content.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2397-the-best-and-most-beautiful-things",
+    "text": "The best and most beautiful things in the world cannot be seen nor even touched, but just felt in the heart.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2397-my-friends-have-made-the-story",
+    "text": "My friends have made the story of my life.",
+    "author": "Helen Keller",
+    "source": "The Story of My Life",
+    "verified": true
+  },
+  {
+    "id": "g2428-hope-springs-eternal-in-the-human",
+    "text": "Hope springs eternal in the human breast.",
+    "author": "Alexander Pope",
+    "source": "An Essay on Man",
+    "verified": true
+  },
+  {
+    "id": "g2428-act-well-your-part-there-all",
+    "text": "Act well your part, there all the honour lies.",
+    "author": "Alexander Pope",
+    "source": "An Essay on Man",
+    "verified": true
+  },
+  {
+    "id": "g2808-in-the-face-of-a-true",
+    "text": "In the face of a true friend a man sees as it were a second self.",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "verified": true
+  },
+  {
+    "id": "g2808-such-friendship-enhances-prosperity-and-relieves",
+    "text": "Such friendship enhances prosperity, and relieves adversity of its burden by halving and sharing it.",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "verified": true
+  },
+  {
+    "id": "g2808-nothing-inspires-love-nothing-conciliates-affection",
+    "text": "Nothing inspires love, nothing conciliates affection, like virtue.",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "verified": true
+  },
+  {
+    "id": "g2808-fire-and-water-themselves-to-use",
+    "text": "Fire and water themselves, to use a common expression, are not of more universal use than friendship.",
+    "author": "Cicero",
+    "source": "On Friendship, translated by E. S. Shuckburgh",
+    "verified": true
+  },
+  {
+    "id": "g2944-the-only-way-to-have-a",
+    "text": "The only way to have a friend is to be one.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-a-friend-is-a-person-with",
+    "text": "A friend is a person with whom I may be sincere. Before him I may think aloud.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-a-friend-may-well-be-reckoned",
+    "text": "A friend may well be reckoned the masterpiece of nature.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-we-have-a-great-deal-more",
+    "text": "We have a great deal more kindness than is ever spoken.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-nothing-great-was-ever-achieved-without",
+    "text": "Nothing great was ever achieved without enthusiasm.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-nothing-can-bring-you-peace-but",
+    "text": "Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-trust-thyself-every-heart-vibrates-to",
+    "text": "Trust thyself: every heart vibrates to that iron string.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-happy-is-the-house-that-shelters",
+    "text": "Happy is the house that shelters a friend!",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2944-what-i-must-do-is-all",
+    "text": "What I must do is all that concerns me, not what the people think.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: First Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-the-only-gift-is-a-portion",
+    "text": "The only gift is a portion of thyself.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-rings-and-other-jewels-are-not",
+    "text": "Rings and other jewels are not gifts, but apologies for gifts.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-the-reward-of-a-thing-well",
+    "text": "The reward of a thing well done, is to have done it.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g2945-to-fill-the-hour-that-is",
+    "text": "To fill the hour,—that is happiness.",
+    "author": "Ralph Waldo Emerson",
+    "source": "Essays: Second Series",
+    "verified": true
+  },
+  {
+    "id": "g3330-recompense-injury-with-justice-and-recompense",
+    "text": "Recompense injury with justice, and recompense kindness with kindness.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-what-you-do-not-want-done",
+    "text": "What you do not want done to yourself, do not do to others.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-the-superior-man-is-modest-in",
+    "text": "The superior man is modest in his speech, but exceeds in his actions.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-to-see-what-is-right-and",
+    "text": "To see what is right and not to do it is want of courage.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-is-it-not-delightful-to-have",
+    "text": "Is it not delightful to have friends coming from distant quarters?",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-i-will-not-be-afflicted-at",
+    "text": "I will not be afflicted at men’s not knowing me; I will be afflicted that I do not know men.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-he-who-speaks-without-modesty-will",
+    "text": "He who speaks without modesty will find it difficult to make his words good.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-if-a-man-take-no-thought",
+    "text": "If a man take no thought about what is distant, he will find sorrow near at hand.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-he-who-requires-much-from-himself",
+    "text": "He who requires much from himself and little from others, will keep himself from being the object of resentment.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-to-have-faults-and-not-to",
+    "text": "To have faults and not to reform them,—this, indeed, should be pronounced having faults.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-when-we-see-men-of-worth",
+    "text": "When we see men of worth, we should think of equalling them.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3330-they-who-know-the-truth-are",
+    "text": "They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.",
+    "author": "Confucius",
+    "source": "The Analects, translated by James Legge",
+    "verified": true
+  },
+  {
+    "id": "g3794-how-much-better-is-it-to",
+    "text": "How much better is it to join kind words to kind actions, and to enhance the value of our gifts by a civil and gracious commendation of them!",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-how-sweet-how-precious-is-a",
+    "text": "How sweet, how precious is a gift, when he who gives does not permit himself to be thanked, and when while he gives he forgets that he has given!",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-he-who-intends-to-be-grateful",
+    "text": "He who intends to be grateful, let him think how he shall repay a kindness while he is receiving it.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-do-not-grow-weary-perform-your",
+    "text": "Do not grow weary, perform your duty, and act as becomes a good man.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-even-wild-beasts-feel-kindness-nor",
+    "text": "Even wild beasts feel kindness, nor is there any animal so savage that good treatment will not tame it and win love from it.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g3794-no-one-writes-down-his-gifts",
+    "text": "No one writes down his gifts in a ledger, or like a grasping creditor demands repayment to the day and hour.",
+    "author": "Seneca",
+    "source": "On Benefits, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g4507-the-strong-calm-man-is-always",
+    "text": "The strong, calm man is always loved and revered.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-dream-lofty-dreams-and-as-you",
+    "text": "Dream lofty dreams, and as you dream, so shall you become.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g4507-he-who-has-conquered-doubt-and",
+    "text": "He who has conquered doubt and fear has conquered failure.",
+    "author": "James Allen",
+    "source": "As a Man Thinketh",
+    "verified": true
+  },
+  {
+    "id": "g6524-by-plucking-her-petals-you-do",
+    "text": "By plucking her petals you do not gather the beauty of the flower.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-we-come-nearest-to-the-great",
+    "text": "We come nearest to the great when we are great in humility.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-if-you-shed-tears-when-you",
+    "text": "If you shed tears when you miss the sun, you also miss the stars.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-let-life-be-beautiful-like-summer",
+    "text": "Let life be beautiful like summer flowers and death like autumn leaves.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-he-who-wants-to-do-good",
+    "text": "He who wants to do good knocks at the gate; he who loves finds the gate open.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-do-not-linger-to-gather-flowers",
+    "text": "Do not linger to gather flowers to keep them, but walk on, for flowers will keep themselves blooming all your way.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-god-grows-weary-of-great-kingdoms",
+    "text": "God grows weary of great kingdoms, but never of little flowers.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-love-is-life-in-its-fulness",
+    "text": "Love is life in its fulness like the cup with its wine.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-kicks-only-raise-dust-and-not",
+    "text": "Kicks only raise dust and not crops from the earth.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-the-leaf-becomes-flower-when-it",
+    "text": "The leaf becomes flower when it loves.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-we-live-in-this-world-when",
+    "text": "We live in this world when we love it.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-be-still-my-heart-these-great",
+    "text": "Be still, my heart, these great trees are prayers.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-they-throw-their-shadows-before-them",
+    "text": "They throw their shadows before them who carry their lantern on their back.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g6524-if-you-shut-your-door-to",
+    "text": "If you shut your door to all errors truth will be shut out.",
+    "author": "Rabindranath Tagore",
+    "source": "Stray Birds",
+    "verified": true
+  },
+  {
+    "id": "g8545-life-is-short-and-we-have",
+    "text": "Life is short and we have never too much time for gladdening the hearts of those who are traveling the dark journey with us. Oh, be swift to love, make haste to be kind!",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g8545-kindness-is-the-principle-of-tact",
+    "text": "Kindness is the principle of tact, and respect for others the first condition of savoir-vivre.",
+    "author": "Henri-Frédéric Amiel",
+    "source": "Journal, translated by Mrs. Humphry Ward",
+    "verified": true
+  },
+  {
+    "id": "g9105-we-promise-according-to-our-hopes",
+    "text": "We promise according to our hopes; we perform according to our fears.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g9105-however-rare-true-love-is-true",
+    "text": "However rare true love is, true friendship is rarer.",
+    "author": "François de La Rochefoucauld",
+    "source": "Maxims, translated by J. W. Willis Bund and J. Hain Friswell",
+    "verified": true
+  },
+  {
+    "id": "g15877-be-not-ashamed-to-be-helped",
+    "text": "Be not ashamed to be helped; for it is thy business to do thy duty like a soldier in the assault on a town.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-it-is-peculiar-to-man-to",
+    "text": "It is peculiar to man to love even those who do wrong.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-such-as-are-thy-habitual-thoughts",
+    "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-no-longer-talk-at-all-about",
+    "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-if-it-is-not-right-do",
+    "text": "If it is not right, do not do it: if it is not true, do not say it.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-when-thou-wishest-to-delight-thyself",
+    "text": "When thou wishest to delight thyself, think of the virtues of those who live with thee.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-do-not-act-as-if-thou",
+    "text": "Do not act as if thou wert going to live ten thousand years.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-men-exist-for-the-sake-of",
+    "text": "Men exist for the sake of one another. Teach them then, or bear with them.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-think-not-so-much-of-what",
+    "text": "Think not so much of what thou hast not as of what thou hast.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-look-within-within-is-the-fountain",
+    "text": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-that-which-is-not-good-for",
+    "text": "That which is not good for the swarm, neither is it good for the bee.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g15877-very-little-indeed-is-necessary-for",
+    "text": "Very little indeed is necessary for living a happy life.",
+    "author": "Marcus Aurelius",
+    "source": "Thoughts, translated by George Long",
+    "verified": true
+  },
+  {
+    "id": "g16739-i-wonder-why-it-is-that",
+    "text": "I wonder why it is that we are not all kinder than we are?",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-there-is-no-happiness-in-having",
+    "text": "There is no happiness in having or in getting, but only in giving.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-you-will-find-as-you-look",
+    "text": "You will find as you look back upon your life that the moments that stand out, the moments when you have really lived, are the moments when you have done things in a spirit of love.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g16739-to-love-abundantly-is-to-live",
+    "text": "To love abundantly is to live abundantly, and to love forever is to live forever.",
+    "author": "Henry Drummond",
+    "source": "The Greatest Thing in the World",
+    "verified": true
+  },
+  {
+    "id": "g18269-the-heart-has-its-reasons-which",
+    "text": "The heart has its reasons, which reason does not know.",
+    "author": "Blaise Pascal",
+    "source": "Pensées, translated by W. F. Trotter",
+    "verified": true
+  },
+  {
+    "id": "g20203-resolve-to-perform-what-you-ought",
+    "text": "Resolve to perform what you ought; perform without fail what you resolve.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g20203-human-felicity-is-produced-not-so",
+    "text": "Human felicity is produced not so much by great pieces of good fortune that seldom happen, as by little advantages that occur every day.",
+    "author": "Benjamin Franklin",
+    "source": "Autobiography",
+    "verified": true
+  },
+  {
+    "id": "g31622-although-the-world-is-full-of",
+    "text": "Although the world is full of suffering, it is full also of the overcoming of it.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-no-pessimist-ever-discovered-the-secrets",
+    "text": "No pessimist ever discovered the secrets of the stars, or sailed to an uncharted land, or opened a new heaven to the human spirit.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-optimism-is-the-faith-that-leads",
+    "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-the-highest-result-of-education-is",
+    "text": "The highest result of education is tolerance.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g31622-i-love-the-good-that-others",
+    "text": "I love the good that others do; for their activity is an assurance that whether I can help or not, the true and the good will stand sure.",
+    "author": "Helen Keller",
+    "source": "Optimism",
+    "verified": true
+  },
+  {
+    "id": "g45109-men-are-disturbed-not-by-things",
+    "text": "Men are disturbed not by things, but by the views which they take of things.",
+    "author": "Epictetus",
+    "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
+    "verified": true
+  },
+  {
+    "id": "g45109-demand-not-that-events-should-happen",
+    "text": "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.",
+    "author": "Epictetus",
+    "source": "The Enchiridion, translated by Thomas Wentworth Higginson",
+    "verified": true
+  },
+  {
+    "id": "g58585-you-give-but-little-when-you",
+    "text": "You give but little when you give of your possessions. It is when you give of yourself that you truly give.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-work-is-love-made-visible",
+    "text": "Work is love made visible.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-your-friend-is-your-needs-answered",
+    "text": "Your friend is your needs answered.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-let-there-be-spaces-in-your",
+    "text": "Let there be spaces in your togetherness.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-in-the-sweetness-of-friendship-let",
+    "text": "In the sweetness of friendship let there be laughter, and sharing of pleasures.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-in-the-dew-of-little-things",
+    "text": "In the dew of little things the heart finds its morning and is refreshed.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-let-your-best-be-for-your",
+    "text": "Let your best be for your friend.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-the-deeper-that-sorrow-carves-into",
+    "text": "The deeper that sorrow carves into your being, the more joy you can contain.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-it-is-well-to-give-when",
+    "text": "It is well to give when asked, but it is better to give unasked, through understanding.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-love-gives-naught-but-itself-and",
+    "text": "Love gives naught but itself and takes naught but from itself.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g58585-your-daily-life-is-your-temple",
+    "text": "Your daily life is your temple and your religion.",
+    "author": "Kahlil Gibran",
+    "source": "The Prophet",
+    "verified": true
+  },
+  {
+    "id": "g64576-mankind-is-born-for-mutual-assistance",
+    "text": "Mankind is born for mutual assistance, anger for mutual ruin.",
+    "author": "Seneca",
+    "source": "Minor Dialogues, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g64576-the-greatest-remedy-for-anger-is",
+    "text": "The greatest remedy for anger is delay.",
+    "author": "Seneca",
+    "source": "Minor Dialogues, translated by Aubrey Stewart",
+    "verified": true
+  },
+  {
+    "id": "g64576-courage-loves-a-lofty-path",
+    "text": "Courage loves a lofty path.",
+    "author": "Seneca",
+    "source": "Minor Dialogues, translated by Aubrey Stewart",
+    "verified": true
+  }
 ]

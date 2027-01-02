@@ -3,6 +3,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
+import { Backdrop } from '@/components/backdrop';
 import { Card } from '@/components/card';
 import { PressScale } from '@/components/press-scale';
 import { usePicks } from '@/picks/use-picks';
@@ -22,6 +23,7 @@ export function Home({ saved }: { saved?: string }) {
 
   return (
     <View style={styles.screen}>
+      <Backdrop variant="home" />
       <ScrollView
         contentContainerStyle={[
           styles.content,
@@ -48,11 +50,13 @@ export function Home({ saved }: { saved?: string }) {
 
         {picks && (
           <>
-            <Card key={picks.quote.id} label="Quote of the day">
-              <AppText variant="heading" selectable>
+            <Card key={picks.quote.id} label="Quote of the day" tinted>
+              <AppText variant="quote" selectable>
                 {picks.quote.text}
               </AppText>
-              <AppText>{picks.quote.author}</AppText>
+              <AppText>
+                {picks.quote.author}, {picks.quote.source}
+              </AppText>
             </Card>
 
             <Card key={picks.scripture.id} label="Scripture of the week">
@@ -67,6 +71,9 @@ export function Home({ saved }: { saved?: string }) {
             <Card key={picks.lesson.id} label="Life lesson of the week">
               <AppText variant="heading">{picks.lesson.title}</AppText>
               <AppText selectable>{picks.lesson.body}</AppText>
+              <AppText variant="label">
+                {picks.lesson.author}, {picks.lesson.source}
+              </AppText>
               <View style={styles.inset}>
                 <AppText variant="label">This week</AppText>
                 <AppText variant="strong">{picks.lesson.action}</AppText>
@@ -104,7 +111,9 @@ const styles = StyleSheet.create({
   },
   greeting: { flex: 1 },
   inset: {
-    backgroundColor: colors.noir,
+    backgroundColor: colors.recess,
+    borderWidth: 1,
+    borderColor: colors.hairline,
     borderRadius: radius.md,
     borderCurve: 'continuous',
     paddingHorizontal: spacing.md,

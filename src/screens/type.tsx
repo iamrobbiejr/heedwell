@@ -10,7 +10,6 @@ import { haptics } from '@/components/haptics';
 import { Screen } from '@/components/screen';
 import { TextField } from '@/components/text-field';
 import { dataChanged } from '@/db/use-live';
-import { colors } from '@/theme';
 
 export function TypeCapture() {
   const db = useSQLiteContext();
@@ -53,5 +52,5 @@ export function TypeCapture() {
 }
 
 const styles = StyleSheet.create({
-  input: { minHeight: 140, textAlignVertical: 'top', backgroundColor: colors.navy },
+  input: { minHeight: 140, textAlignVertical: 'top' },
 });

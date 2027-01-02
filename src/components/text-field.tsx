@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
     fontSize: type.strong.fontSize,
     color: type.strong.color,
     minHeight: 48,
-    backgroundColor: colors.noir,
+    backgroundColor: colors.recess,
     borderColor: colors.hairline,
     borderWidth: 1,
     borderRadius: radius.md,

@@ -3,7 +3,7 @@ import { StyleSheet, View } from 'react-native';
 import Animated, { useReducedMotion } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
-import { colors, radius } from '@/theme';
+import { gradients, radius } from '@/theme';
 
 const SIZE = 200;
 const SILENCE_DB = -50;
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     width: SIZE,
     height: SIZE,
     borderRadius: radius.full,
-    backgroundColor: colors.navy,
+    backgroundImage: gradients.glassTinted,
   },
   time: { fontVariant: ['tabular-nums'] },
 });

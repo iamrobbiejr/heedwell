@@ -3,7 +3,7 @@ import { lessons, quotes, scriptures } from '.';
 const lists: [string, readonly object[], string[]][] = [
   ['quotes', quotes, ['id', 'text', 'author', 'source']],
   ['scriptures', scriptures, ['id', 'reference', 'text', 'translation']],
-  ['lessons', lessons, ['id', 'title', 'body', 'action']],
+  ['lessons', lessons, ['id', 'title', 'body', 'author', 'source', 'action']],
 ];
 
 describe.each(lists)('%s', (_name, entries, fields) => {
@@ -26,9 +26,6 @@ describe.each(lists)('%s', (_name, entries, fields) => {
   });
 });
 
-it('marks every quote as verified or as a placeholder', () => {
-  for (const quote of quotes) {
-    expect(typeof quote.verified).toBe('boolean');
-    if (!quote.verified) expect(quote.text).toMatch(/^Placeholder/);
-  }
+it('ships only quotes checked against their source', () => {
+  expect(quotes.filter((quote) => !quote.verified)).toEqual([]);
 });

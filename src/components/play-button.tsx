@@ -57,7 +57,7 @@ const styles = StyleSheet.create({
     minHeight: 48,
     paddingHorizontal: spacing.md,
     borderRadius: radius.full,
-    backgroundColor: colors.noir,
+    backgroundColor: colors.recess,
     borderWidth: 1,
     borderColor: colors.hairline,
   },

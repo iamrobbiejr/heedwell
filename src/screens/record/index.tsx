@@ -6,9 +6,10 @@ import { BackHandler, Linking, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
+import { Backdrop } from '@/components/backdrop';
 import { Button } from '@/components/button';
 import { PressScale } from '@/components/press-scale';
-import { colors, radius, shadows, spacing } from '@/theme';
+import { colors, gradients, radius, shadows, spacing } from '@/theme';
 
 import { LevelRing } from './level-ring';
 import { useRecording } from './use-recording';
@@ -45,6 +46,7 @@ export function Record() {
   if (status === 'denied' || status === 'failed') {
     return (
       <View style={[styles.screen, padding]}>
+      <Backdrop variant="home" />
         <View style={styles.middle}>
           <AppText variant="heading" style={styles.centred}>
             {status === 'denied' ? 'The microphone is off for Heedwell' : 'Recording didn’t start'}
@@ -70,6 +72,7 @@ export function Record() {
 
   return (
     <View style={[styles.screen, padding]}>
+      <Backdrop variant="home" />
       <View style={styles.middle}>
         <LevelRing recorder={recorder} />
         <AppText accessibilityLiveRegion="polite">
@@ -110,8 +113,8 @@ const styles = StyleSheet.create({
     width: 84,
     height: 84,
     borderRadius: radius.full,
-    backgroundColor: colors.cobalt,
-    boxShadow: shadows.floating,
+    backgroundImage: gradients.action,
+    boxShadow: shadows.action,
     alignItems: 'center',
     justifyContent: 'center',
   },

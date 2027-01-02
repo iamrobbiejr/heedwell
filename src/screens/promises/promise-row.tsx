@@ -23,7 +23,9 @@ export function PromiseRow({ promise, now }: { promise: PromiseItem; now: number
 
 const styles = StyleSheet.create({
   row: {
-    backgroundColor: colors.noir,
+    backgroundColor: colors.recess,
+    borderWidth: 1,
+    borderColor: colors.hairline,
     borderRadius: radius.md,
     borderCurve: 'continuous',
     paddingHorizontal: spacing.md,

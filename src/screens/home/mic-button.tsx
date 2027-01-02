@@ -6,7 +6,7 @@ import Animated, { FadeIn, FadeOut } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
 import { PressScale } from '@/components/press-scale';
-import { colors, motion, radius, shadows, spacing } from '@/theme';
+import { colors, gradients, motion, radius, shadows, spacing } from '@/theme';
 
 const MESSAGE = 'Saved to your Inbox';
 const SIZE = 68;
@@ -62,8 +62,8 @@ const styles = StyleSheet.create({
     width: SIZE,
     height: SIZE,
     borderRadius: radius.full,
-    backgroundColor: colors.cobalt,
-    boxShadow: shadows.floating,
+    backgroundImage: gradients.action,
+    boxShadow: shadows.action,
     alignItems: 'center',
     justifyContent: 'center',
   },
